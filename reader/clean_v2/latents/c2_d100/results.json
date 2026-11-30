@@ -1,0 +1,1590 @@
+{
+ "head@dev": {
+  "head | all vocabulary words": {
+   "real": 0.4233,
+   "real_ci": [
+    0.4,
+    0.447
+   ],
+   "shift": 0.2255,
+   "shift_ci": [
+    0.207,
+    0.248
+   ],
+   "diff": 0.1979,
+   "diff_ci": [
+    0.173,
+    0.225
+   ],
+   "n": 5368,
+   "sentences": 1643
+  },
+  "head | words in sentences": {
+   "real": 0.4233,
+   "real_ci": [
+    0.4,
+    0.447
+   ],
+   "shift": 0.2255,
+   "shift_ci": [
+    0.207,
+    0.248
+   ],
+   "diff": 0.1979,
+   "diff_ci": [
+    0.173,
+    0.225
+   ],
+   "n": 5368,
+   "sentences": 1643
+  },
+  "head | whole 4-9-word sentences": {
+   "real": 0.3738,
+   "real_ci": [
+    0.345,
+    0.402
+   ],
+   "shift": 0.2189,
+   "shift_ci": [
+    0.196,
+    0.245
+   ],
+   "diff": 0.1548,
+   "diff_ci": [
+    0.113,
+    0.193
+   ],
+   "n": 1886,
+   "sentences": 891
+  },
+  "head | MOCHATIMIT": {
+   "real": 0.4051,
+   "real_ci": [
+    0.353,
+    0.467
+   ],
+   "shift": 0.2109,
+   "shift_ci": [
+    0.182,
+    0.27
+   ],
+   "diff": 0.1942,
+   "diff_ci": [
+    0.11,
+    0.256
+   ],
+   "n": 504,
+   "sentences": 214
+  },
+  "head | Sherlock1": {
+   "real": 0.4145,
+   "real_ci": [
+    0.378,
+    0.471
+   ],
+   "shift": 0.2926,
+   "shift_ci": [
+    0.249,
+    0.332
+   ],
+   "diff": 0.1219,
+   "diff_ci": [
+    0.076,
+    0.195
+   ],
+   "n": 1292,
+   "sentences": 191
+  },
+  "head | TIMIT": {
+   "real": 0.4002,
+   "real_ci": [
+    0.374,
+    0.426
+   ],
+   "shift": 0.2052,
+   "shift_ci": [
+    0.187,
+    0.228
+   ],
+   "diff": 0.1949,
+   "diff_ci": [
+    0.167,
+    0.223
+   ],
+   "n": 3572,
+   "sentences": 1238
+  }
+ },
+ "t2@dev": {
+  "chosen_lambda": {
+   "all words | word vectors": 100000.0,
+   "all words | 50-way word outputs": 100.0,
+   "content words only | word vectors": 30000.0,
+   "content words only | 50-way word outputs": 1.0
+  },
+  "t2 | all words | word vectors": {
+   "real": 0.5932,
+   "real_ci": [
+    0.566,
+    0.618
+   ],
+   "shift": 0.5015,
+   "shift_ci": [
+    0.473,
+    0.527
+   ],
+   "diff": 0.0917,
+   "diff_ci": [
+    0.062,
+    0.121
+   ],
+   "sentences": 515
+  },
+  "t2 | all words | 50-way word outputs": {
+   "real": 0.5827,
+   "real_ci": [
+    0.556,
+    0.608
+   ],
+   "shift": 0.4978,
+   "shift_ci": [
+    0.471,
+    0.524
+   ],
+   "diff": 0.0849,
+   "diff_ci": [
+    0.053,
+    0.116
+   ],
+   "sentences": 515
+  },
+  "t2 | all words | vectors minus word outputs": {
+   "delta": 0.0105,
+   "ci": [
+    -0.006,
+    0.027
+   ]
+  },
+  "t2 | content words only | word vectors": {
+   "real": 0.5793,
+   "real_ci": [
+    0.55,
+    0.606
+   ],
+   "shift": 0.5033,
+   "shift_ci": [
+    0.475,
+    0.531
+   ],
+   "diff": 0.076,
+   "diff_ci": [
+    0.045,
+    0.108
+   ],
+   "sentences": 461
+  },
+  "t2 | content words only | 50-way word outputs": {
+   "real": 0.5674,
+   "real_ci": [
+    0.541,
+    0.593
+   ],
+   "shift": 0.506,
+   "shift_ci": [
+    0.477,
+    0.536
+   ],
+   "diff": 0.0614,
+   "diff_ci": [
+    0.029,
+    0.094
+   ],
+   "sentences": 461
+  },
+  "t2 | content words only | vectors minus word outputs": {
+   "delta": 0.0119,
+   "ci": [
+    -0.006,
+    0.029
+   ]
+  }
+ },
+ "t1@dev": {
+  "chosen_steps": {
+   "-1": 2000,
+   "1": 1000,
+   "2": 2000
+  },
+  "t1 | offset -1 | identity of the target only": {
+   "real": 0.6904,
+   "real_ci": [
+    0.664,
+    0.72
+   ],
+   "shift": 0.6904,
+   "shift_ci": [
+    0.664,
+    0.72
+   ],
+   "diff": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "n": 5177,
+   "sentences": 1640
+  },
+  "t1 | offset -1 | MEG only": {
+   "real": 0.3313,
+   "real_ci": [
+    0.316,
+    0.349
+   ],
+   "shift": 0.2124,
+   "shift_ci": [
+    0.201,
+    0.226
+   ],
+   "diff": 0.1188,
+   "diff_ci": [
+    0.1,
+    0.139
+   ],
+   "n": 5177,
+   "sentences": 1640
+  },
+  "t1 | offset -1 | MEG + identity": {
+   "real": 0.7237,
+   "real_ci": [
+    0.699,
+    0.754
+   ],
+   "shift": 0.6462,
+   "shift_ci": [
+    0.623,
+    0.674
+   ],
+   "diff": 0.0775,
+   "diff_ci": [
+    0.058,
+    0.099
+   ],
+   "n": 5177,
+   "sentences": 1640
+  },
+  "t1 | offset -1 | MEG adds over identity": {
+   "delta": 0.0333,
+   "ci": [
+    0.018,
+    0.05
+   ]
+  },
+  "t1 | offset +1 | identity of the target only": {
+   "real": 0.6566,
+   "real_ci": [
+    0.636,
+    0.689
+   ],
+   "shift": 0.6566,
+   "shift_ci": [
+    0.636,
+    0.689
+   ],
+   "diff": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "n": 4582,
+   "sentences": 1569
+  },
+  "t1 | offset +1 | MEG only": {
+   "real": 0.307,
+   "real_ci": [
+    0.291,
+    0.333
+   ],
+   "shift": 0.1993,
+   "shift_ci": [
+    0.188,
+    0.215
+   ],
+   "diff": 0.1078,
+   "diff_ci": [
+    0.086,
+    0.137
+   ],
+   "n": 4582,
+   "sentences": 1569
+  },
+  "t1 | offset +1 | MEG + identity": {
+   "real": 0.7116,
+   "real_ci": [
+    0.69,
+    0.749
+   ],
+   "shift": 0.6475,
+   "shift_ci": [
+    0.624,
+    0.688
+   ],
+   "diff": 0.0641,
+   "diff_ci": [
+    0.044,
+    0.088
+   ],
+   "n": 4582,
+   "sentences": 1569
+  },
+  "t1 | offset +1 | MEG adds over identity": {
+   "delta": 0.055,
+   "ci": [
+    0.035,
+    0.075
+   ]
+  },
+  "t1 | offset +2 | identity of the target only": {
+   "real": 0.4618,
+   "real_ci": [
+    0.431,
+    0.489
+   ],
+   "shift": 0.4618,
+   "shift_ci": [
+    0.431,
+    0.489
+   ],
+   "diff": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "n": 4056,
+   "sentences": 1510
+  },
+  "t1 | offset +2 | MEG only": {
+   "real": 0.2735,
+   "real_ci": [
+    0.261,
+    0.294
+   ],
+   "shift": 0.2214,
+   "shift_ci": [
+    0.209,
+    0.24
+   ],
+   "diff": 0.052,
+   "diff_ci": [
+    0.034,
+    0.071
+   ],
+   "n": 4056,
+   "sentences": 1510
+  },
+  "t1 | offset +2 | MEG + identity": {
+   "real": 0.5495,
+   "real_ci": [
+    0.515,
+    0.579
+   ],
+   "shift": 0.4714,
+   "shift_ci": [
+    0.441,
+    0.495
+   ],
+   "diff": 0.0781,
+   "diff_ci": [
+    0.05,
+    0.116
+   ],
+   "n": 4056,
+   "sentences": 1510
+  },
+  "t1 | offset +2 | MEG adds over identity": {
+   "delta": 0.0877,
+   "ci": [
+    0.055,
+    0.122
+   ]
+  }
+ },
+ "ctx@dev": {
+  "ctx | per-word head (reference)": {
+   "real": 0.4233,
+   "real_ci": [
+    0.4,
+    0.447
+   ],
+   "shift": 0.2255,
+   "shift_ci": [
+    0.207,
+    0.248
+   ],
+   "diff": 0.1979,
+   "diff_ci": [
+    0.173,
+    0.225
+   ],
+   "n": 5368,
+   "sentences": 1643,
+   "gap_r_real": 0.233,
+   "gap_r_shift": 0.017
+  },
+  "ctx | no overlap, with position": {
+   "real": 0.4755,
+   "real_ci": [
+    0.451,
+    0.5
+   ],
+   "shift": 0.3028,
+   "shift_ci": [
+    0.286,
+    0.323
+   ],
+   "diff": 0.1726,
+   "diff_ci": [
+    0.141,
+    0.2
+   ],
+   "n": 5368,
+   "sentences": 1643,
+   "curve": [
+    [
+     1000,
+     0.4689,
+     0.2969
+    ],
+    [
+     2000,
+     0.4648,
+     0.3041
+    ],
+    [
+     3000,
+     0.4746,
+     0.2866
+    ],
+    [
+     4000,
+     0.4673,
+     0.2935
+    ],
+    [
+     5000,
+     0.4741,
+     0.2995
+    ],
+    [
+     6000,
+     0.4755,
+     0.3028
+    ]
+   ],
+   "gap_r_real": 0.295,
+   "gap_r_shift": 0.079,
+   "gain_over_head": {
+    "delta": -0.0253,
+    "ci": [
+     -0.049,
+     -0.001
+    ]
+   }
+  },
+  "ctx | no overlap, with position | whole 4-9": {
+   "real": 0.4218,
+   "real_ci": [
+    0.393,
+    0.453
+   ],
+   "shift": 0.2954,
+   "shift_ci": [
+    0.266,
+    0.327
+   ],
+   "diff": 0.1264,
+   "diff_ci": [
+    0.082,
+    0.166
+   ],
+   "n": 1886,
+   "sentences": 891
+  },
+  "ctx | no overlap, no position": {
+   "real": 0.4532,
+   "real_ci": [
+    0.429,
+    0.477
+   ],
+   "shift": 0.2633,
+   "shift_ci": [
+    0.244,
+    0.287
+   ],
+   "diff": 0.19,
+   "diff_ci": [
+    0.164,
+    0.213
+   ],
+   "n": 5368,
+   "sentences": 1643,
+   "curve": [
+    [
+     1000,
+     0.4494,
+     0.2584
+    ],
+    [
+     2000,
+     0.453,
+     0.2583
+    ],
+    [
+     3000,
+     0.4441,
+     0.257
+    ],
+    [
+     4000,
+     0.4463,
+     0.27
+    ],
+    [
+     5000,
+     0.4505,
+     0.2616
+    ],
+    [
+     6000,
+     0.4532,
+     0.2633
+    ]
+   ],
+   "gap_r_real": 0.276,
+   "gap_r_shift": 0.065,
+   "gain_over_head": {
+    "delta": -0.0079,
+    "ci": [
+     -0.028,
+     0.012
+    ]
+   }
+  },
+  "ctx | no overlap, no position | whole 4-9": {
+   "real": 0.4185,
+   "real_ci": [
+    0.39,
+    0.451
+   ],
+   "shift": 0.2547,
+   "shift_ci": [
+    0.227,
+    0.283
+   ],
+   "diff": 0.1639,
+   "diff_ci": [
+    0.127,
+    0.198
+   ],
+   "n": 1886,
+   "sentences": 891
+  },
+  "ctx | ordinary (overlap), no position": {
+   "real": 0.5201,
+   "real_ci": [
+    0.498,
+    0.548
+   ],
+   "shift": 0.2961,
+   "shift_ci": [
+    0.279,
+    0.316
+   ],
+   "diff": 0.224,
+   "diff_ci": [
+    0.194,
+    0.253
+   ],
+   "n": 5368,
+   "sentences": 1643,
+   "curve": [
+    [
+     1000,
+     0.4652,
+     0.2349
+    ],
+    [
+     2000,
+     0.5143,
+     0.2806
+    ],
+    [
+     3000,
+     0.5121,
+     0.3008
+    ],
+    [
+     4000,
+     0.5086,
+     0.2941
+    ],
+    [
+     5000,
+     0.5162,
+     0.2953
+    ],
+    [
+     6000,
+     0.5201,
+     0.2961
+    ]
+   ],
+   "gap_r_real": 0.697,
+   "gap_r_shift": 0.635,
+   "gain_over_head": {
+    "delta": 0.0261,
+    "ci": [
+     -0.001,
+     0.057
+    ]
+   }
+  },
+  "ctx | ordinary (overlap), no position | whole 4-9": {
+   "real": 0.495,
+   "real_ci": [
+    0.459,
+    0.53
+   ],
+   "shift": 0.3105,
+   "shift_ci": [
+    0.285,
+    0.34
+   ],
+   "diff": 0.1845,
+   "diff_ci": [
+    0.137,
+    0.23
+   ],
+   "n": 1886,
+   "sentences": 891
+  }
+ },
+ "t3@dev": {
+  "t3 | MEG neighbour identity": {
+   "top1_on_vocab_words": 0.1889,
+   "share_of_words_in_vocab": 0.323,
+   "effective_acc": 0.061
+  },
+  "t3 | neighbour identity correct 0.00": {
+   "text_only": 0.2827,
+   "meg_plus_text": 0.4086,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.4256,
+    "0.25": 0.4235,
+    "0.5": 0.4231,
+    "0.75": 0.4181,
+    "1.0": 0.4086
+   },
+   "weight": 0.1,
+   "meg_plus_text_tuned": 0.4256
+  },
+  "t3 | neighbour identity correct 0.05": {
+   "text_only": 0.2968,
+   "meg_plus_text": 0.4119,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.4274,
+    "0.25": 0.4262,
+    "0.5": 0.4188,
+    "0.75": 0.4113,
+    "1.0": 0.4119
+   },
+   "weight": 0.1,
+   "meg_plus_text_tuned": 0.4274
+  },
+  "t3 | neighbour identity correct 0.10": {
+   "text_only": 0.3075,
+   "meg_plus_text": 0.422,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.4293,
+    "0.25": 0.4286,
+    "0.5": 0.4264,
+    "0.75": 0.4184,
+    "1.0": 0.422
+   },
+   "weight": 0.1,
+   "meg_plus_text_tuned": 0.4293
+  },
+  "t3 | neighbour identity correct 0.20": {
+   "text_only": 0.3469,
+   "meg_plus_text": 0.4373,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.4326,
+    "0.25": 0.4344,
+    "0.5": 0.4417,
+    "0.75": 0.4403,
+    "1.0": 0.4373
+   },
+   "weight": 0.5,
+   "meg_plus_text_tuned": 0.4417
+  },
+  "t3 | neighbour identity correct 0.40": {
+   "text_only": 0.4846,
+   "meg_plus_text": 0.4999,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.4424,
+    "0.25": 0.4679,
+    "0.5": 0.4887,
+    "0.75": 0.4926,
+    "1.0": 0.4999
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.4999
+  },
+  "t3 | neighbour identity correct 0.60": {
+   "text_only": 0.6152,
+   "meg_plus_text": 0.6025,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.4642,
+    "0.25": 0.5053,
+    "0.5": 0.5528,
+    "0.75": 0.5849,
+    "1.0": 0.6025
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.6025
+  },
+  "t3 | neighbour identity correct 0.80": {
+   "text_only": 0.7319,
+   "meg_plus_text": 0.724,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.4954,
+    "0.25": 0.577,
+    "0.5": 0.6557,
+    "0.75": 0.7013,
+    "1.0": 0.724
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.724
+  },
+  "t3 | neighbour identity correct 1.00": {
+   "text_only": 0.8744,
+   "meg_plus_text": 0.8589,
+   "meg_head": 0.4233,
+   "by_weight": {
+    "0.0": 0.4233,
+    "0.1": 0.5702,
+    "0.25": 0.7069,
+    "0.5": 0.8123,
+    "0.75": 0.848,
+    "1.0": 0.8589
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.8589
+  }
+ },
+ "head@test": {
+  "head | all vocabulary words": {
+   "real": 0.3838,
+   "real_ci": [
+    0.36,
+    0.408
+   ],
+   "shift": 0.2199,
+   "shift_ci": [
+    0.203,
+    0.237
+   ],
+   "diff": 0.1639,
+   "diff_ci": [
+    0.136,
+    0.192
+   ],
+   "n": 3897,
+   "sentences": 808
+  },
+  "head | words in sentences": {
+   "real": 0.3838,
+   "real_ci": [
+    0.36,
+    0.408
+   ],
+   "shift": 0.2199,
+   "shift_ci": [
+    0.203,
+    0.237
+   ],
+   "diff": 0.1639,
+   "diff_ci": [
+    0.136,
+    0.192
+   ],
+   "n": 3897,
+   "sentences": 808
+  },
+  "head | whole 4-9-word sentences": {
+   "real": 0.396,
+   "real_ci": [
+    0.36,
+    0.445
+   ],
+   "shift": 0.2191,
+   "shift_ci": [
+    0.182,
+    0.263
+   ],
+   "diff": 0.1769,
+   "diff_ci": [
+    0.128,
+    0.231
+   ],
+   "n": 908,
+   "sentences": 374
+  },
+  "head | MOCHATIMIT": {
+   "real": 0.3933,
+   "real_ci": [
+    0.346,
+    0.466
+   ],
+   "shift": 0.2009,
+   "shift_ci": [
+    0.173,
+    0.267
+   ],
+   "diff": 0.1923,
+   "diff_ci": [
+    0.111,
+    0.263
+   ],
+   "n": 518,
+   "sentences": 218
+  },
+  "head | Sherlock1": {
+   "real": 0.4576,
+   "real_ci": [
+    0.421,
+    0.518
+   ],
+   "shift": 0.2262,
+   "shift_ci": [
+    0.205,
+    0.271
+   ],
+   "diff": 0.2314,
+   "diff_ci": [
+    0.183,
+    0.287
+   ],
+   "n": 1354,
+   "sentences": 165
+  },
+  "head | TheMoth": {
+   "real": 0.3093,
+   "real_ci": [
+    0.277,
+    0.347
+   ],
+   "shift": 0.1928,
+   "shift_ci": [
+    0.172,
+    0.22
+   ],
+   "diff": 0.1165,
+   "diff_ci": [
+    0.079,
+    0.153
+   ],
+   "n": 2025,
+   "sentences": 425
+  }
+ },
+ "t2@test": {
+  "chosen_lambda": {
+   "all words | word vectors": 100000.0,
+   "all words | 50-way word outputs": 100.0,
+   "content words only | word vectors": 30000.0,
+   "content words only | 50-way word outputs": 1.0
+  },
+  "t2 | all words | word vectors": {
+   "real": 0.5468,
+   "real_ci": [
+    0.516,
+    0.577
+   ],
+   "shift": 0.5123,
+   "shift_ci": [
+    0.48,
+    0.544
+   ],
+   "diff": 0.0345,
+   "diff_ci": [
+    0.006,
+    0.062
+   ],
+   "sentences": 352
+  },
+  "t2 | all words | 50-way word outputs": {
+   "real": 0.5488,
+   "real_ci": [
+    0.517,
+    0.579
+   ],
+   "shift": 0.521,
+   "shift_ci": [
+    0.489,
+    0.551
+   ],
+   "diff": 0.0278,
+   "diff_ci": [
+    -0.004,
+    0.059
+   ],
+   "sentences": 352
+  },
+  "t2 | all words | vectors minus word outputs": {
+   "delta": -0.002,
+   "ci": [
+    -0.019,
+    0.015
+   ]
+  },
+  "t2 | content words only | word vectors": {
+   "real": 0.5331,
+   "real_ci": [
+    0.496,
+    0.571
+   ],
+   "shift": 0.5136,
+   "shift_ci": [
+    0.477,
+    0.552
+   ],
+   "diff": 0.0195,
+   "diff_ci": [
+    -0.014,
+    0.049
+   ],
+   "sentences": 274
+  },
+  "t2 | content words only | 50-way word outputs": {
+   "real": 0.5308,
+   "real_ci": [
+    0.494,
+    0.569
+   ],
+   "shift": 0.5198,
+   "shift_ci": [
+    0.486,
+    0.557
+   ],
+   "diff": 0.011,
+   "diff_ci": [
+    -0.018,
+    0.042
+   ],
+   "sentences": 274
+  },
+  "t2 | content words only | vectors minus word outputs": {
+   "delta": 0.0023,
+   "ci": [
+    -0.018,
+    0.022
+   ]
+  }
+ },
+ "t3@test": {
+  "t3 | MEG neighbour identity": {
+   "top1_on_vocab_words": 0.1452,
+   "share_of_words_in_vocab": 0.3972,
+   "effective_acc": 0.0577
+  },
+  "t3 | neighbour identity correct 0.00": {
+   "text_only": 0.2448,
+   "meg_plus_text": 0.3505,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.379,
+    "0.25": 0.3726,
+    "0.5": 0.3551,
+    "0.75": 0.3571,
+    "1.0": 0.3505
+   },
+   "weight": 0.1,
+   "meg_plus_text_tuned": 0.379
+  },
+  "t3 | neighbour identity correct 0.05": {
+   "text_only": 0.2435,
+   "meg_plus_text": 0.3544,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.3789,
+    "0.25": 0.3685,
+    "0.5": 0.357,
+    "0.75": 0.3561,
+    "1.0": 0.3544
+   },
+   "weight": 0.1,
+   "meg_plus_text_tuned": 0.3789
+  },
+  "t3 | neighbour identity correct 0.10": {
+   "text_only": 0.2576,
+   "meg_plus_text": 0.3465,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.3799,
+    "0.25": 0.3676,
+    "0.5": 0.3637,
+    "0.75": 0.3527,
+    "1.0": 0.3465
+   },
+   "weight": 0.1,
+   "meg_plus_text_tuned": 0.3799
+  },
+  "t3 | neighbour identity correct 0.20": {
+   "text_only": 0.313,
+   "meg_plus_text": 0.3814,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.384,
+    "0.25": 0.3788,
+    "0.5": 0.3821,
+    "0.75": 0.3796,
+    "1.0": 0.3814
+   },
+   "weight": 0.5,
+   "meg_plus_text_tuned": 0.3821
+  },
+  "t3 | neighbour identity correct 0.40": {
+   "text_only": 0.4349,
+   "meg_plus_text": 0.4715,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.4069,
+    "0.25": 0.41,
+    "0.5": 0.423,
+    "0.75": 0.4567,
+    "1.0": 0.4715
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.4715
+  },
+  "t3 | neighbour identity correct 0.60": {
+   "text_only": 0.5719,
+   "meg_plus_text": 0.5678,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.4261,
+    "0.25": 0.4672,
+    "0.5": 0.5218,
+    "0.75": 0.5527,
+    "1.0": 0.5678
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.5678
+  },
+  "t3 | neighbour identity correct 0.80": {
+   "text_only": 0.7198,
+   "meg_plus_text": 0.6998,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.4606,
+    "0.25": 0.5441,
+    "0.5": 0.653,
+    "0.75": 0.6852,
+    "1.0": 0.6998
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.6998
+  },
+  "t3 | neighbour identity correct 1.00": {
+   "text_only": 0.8572,
+   "meg_plus_text": 0.8504,
+   "meg_head": 0.3838,
+   "by_weight": {
+    "0.0": 0.3838,
+    "0.1": 0.5335,
+    "0.25": 0.7131,
+    "0.5": 0.8091,
+    "0.75": 0.8361,
+    "1.0": 0.8504
+   },
+   "weight": 1.0,
+   "meg_plus_text_tuned": 0.8504
+  }
+ },
+ "t1@test": {
+  "chosen_steps": {},
+  "t1 | offset -1 | identity of the target only": {
+   "real": 0.668,
+   "real_ci": [
+    0.64,
+    0.698
+   ],
+   "shift": 0.668,
+   "shift_ci": [
+    0.64,
+    0.698
+   ],
+   "diff": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "n": 3750,
+   "sentences": 780
+  },
+  "t1 | offset -1 | MEG only": {
+   "real": 0.3138,
+   "real_ci": [
+    0.294,
+    0.334
+   ],
+   "shift": 0.2176,
+   "shift_ci": [
+    0.205,
+    0.231
+   ],
+   "diff": 0.0962,
+   "diff_ci": [
+    0.072,
+    0.12
+   ],
+   "n": 3750,
+   "sentences": 780
+  },
+  "t1 | offset -1 | MEG + identity": {
+   "real": 0.691,
+   "real_ci": [
+    0.663,
+    0.72
+   ],
+   "shift": 0.6391,
+   "shift_ci": [
+    0.613,
+    0.667
+   ],
+   "diff": 0.0519,
+   "diff_ci": [
+    0.031,
+    0.076
+   ],
+   "n": 3750,
+   "sentences": 780
+  },
+  "t1 | offset -1 | MEG adds over identity": {
+   "delta": 0.023,
+   "ci": [
+    -0.003,
+    0.05
+   ]
+  },
+  "t1 | offset +1 | identity of the target only": {
+   "real": 0.6595,
+   "real_ci": [
+    0.631,
+    0.689
+   ],
+   "shift": 0.6595,
+   "shift_ci": [
+    0.631,
+    0.689
+   ],
+   "diff": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "n": 3387,
+   "sentences": 738
+  },
+  "t1 | offset +1 | MEG only": {
+   "real": 0.2853,
+   "real_ci": [
+    0.267,
+    0.305
+   ],
+   "shift": 0.2111,
+   "shift_ci": [
+    0.196,
+    0.228
+   ],
+   "diff": 0.0742,
+   "diff_ci": [
+    0.048,
+    0.098
+   ],
+   "n": 3387,
+   "sentences": 738
+  },
+  "t1 | offset +1 | MEG + identity": {
+   "real": 0.7166,
+   "real_ci": [
+    0.688,
+    0.745
+   ],
+   "shift": 0.6766,
+   "shift_ci": [
+    0.649,
+    0.705
+   ],
+   "diff": 0.04,
+   "diff_ci": [
+    0.016,
+    0.063
+   ],
+   "n": 3387,
+   "sentences": 738
+  },
+  "t1 | offset +1 | MEG adds over identity": {
+   "delta": 0.0571,
+   "ci": [
+    0.037,
+    0.08
+   ]
+  },
+  "t1 | offset +2 | identity of the target only": {
+   "real": 0.4119,
+   "real_ci": [
+    0.38,
+    0.443
+   ],
+   "shift": 0.4119,
+   "shift_ci": [
+    0.38,
+    0.443
+   ],
+   "diff": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "n": 3045,
+   "sentences": 678
+  },
+  "t1 | offset +2 | MEG only": {
+   "real": 0.2477,
+   "real_ci": [
+    0.229,
+    0.269
+   ],
+   "shift": 0.2178,
+   "shift_ci": [
+    0.202,
+    0.235
+   ],
+   "diff": 0.0299,
+   "diff_ci": [
+    0.004,
+    0.058
+   ],
+   "n": 3045,
+   "sentences": 678
+  },
+  "t1 | offset +2 | MEG + identity": {
+   "real": 0.4615,
+   "real_ci": [
+    0.43,
+    0.495
+   ],
+   "shift": 0.4098,
+   "shift_ci": [
+    0.379,
+    0.442
+   ],
+   "diff": 0.0518,
+   "diff_ci": [
+    0.02,
+    0.083
+   ],
+   "n": 3045,
+   "sentences": 678
+  },
+  "t1 | offset +2 | MEG adds over identity": {
+   "delta": 0.0496,
+   "ci": [
+    0.021,
+    0.08
+   ]
+  }
+ },
+ "ctx@test": {
+  "ctx | per-word head (reference)": {
+   "real": 0.3838,
+   "real_ci": [
+    0.36,
+    0.408
+   ],
+   "shift": 0.2199,
+   "shift_ci": [
+    0.203,
+    0.237
+   ],
+   "diff": 0.1639,
+   "diff_ci": [
+    0.136,
+    0.192
+   ],
+   "n": 3897,
+   "sentences": 808,
+   "gap_r_real": 0.29,
+   "gap_r_shift": 0.168
+  },
+  "ctx | no overlap, with position": {
+   "real": 0.4267,
+   "real_ci": [
+    0.401,
+    0.453
+   ],
+   "shift": 0.2451,
+   "shift_ci": [
+    0.229,
+    0.263
+   ],
+   "diff": 0.1816,
+   "diff_ci": [
+    0.153,
+    0.212
+   ],
+   "n": 3897,
+   "sentences": 808,
+   "curve": [
+    [
+     1000,
+     0.4256,
+     0.262
+    ],
+    [
+     2000,
+     0.4367,
+     0.2545
+    ],
+    [
+     3000,
+     0.4143,
+     0.2565
+    ],
+    [
+     4000,
+     0.4286,
+     0.2502
+    ],
+    [
+     5000,
+     0.4266,
+     0.2478
+    ],
+    [
+     6000,
+     0.4267,
+     0.2451
+    ]
+   ],
+   "gap_r_real": 0.325,
+   "gap_r_shift": 0.184,
+   "gain_over_head": {
+    "delta": 0.0177,
+    "ci": [
+     -0.01,
+     0.045
+    ]
+   }
+  },
+  "ctx | no overlap, with position | whole 4-9": {
+   "real": 0.4474,
+   "real_ci": [
+    0.409,
+    0.505
+   ],
+   "shift": 0.2717,
+   "shift_ci": [
+    0.237,
+    0.32
+   ],
+   "diff": 0.1757,
+   "diff_ci": [
+    0.117,
+    0.233
+   ],
+   "n": 908,
+   "sentences": 374
+  },
+  "ctx | no overlap, no position": {
+   "real": 0.4159,
+   "real_ci": [
+    0.391,
+    0.443
+   ],
+   "shift": 0.2388,
+   "shift_ci": [
+    0.222,
+    0.256
+   ],
+   "diff": 0.1771,
+   "diff_ci": [
+    0.148,
+    0.208
+   ],
+   "n": 3897,
+   "sentences": 808,
+   "curve": [
+    [
+     1000,
+     0.4254,
+     0.2486
+    ],
+    [
+     2000,
+     0.4118,
+     0.2359
+    ],
+    [
+     3000,
+     0.42,
+     0.2416
+    ],
+    [
+     4000,
+     0.4195,
+     0.2479
+    ],
+    [
+     5000,
+     0.4109,
+     0.2429
+    ],
+    [
+     6000,
+     0.4159,
+     0.2388
+    ]
+   ],
+   "gap_r_real": 0.323,
+   "gap_r_shift": 0.186,
+   "gain_over_head": {
+    "delta": 0.0132,
+    "ci": [
+     -0.012,
+     0.039
+    ]
+   }
+  },
+  "ctx | no overlap, no position | whole 4-9": {
+   "real": 0.4151,
+   "real_ci": [
+    0.381,
+    0.469
+   ],
+   "shift": 0.2487,
+   "shift_ci": [
+    0.22,
+    0.295
+   ],
+   "diff": 0.1664,
+   "diff_ci": [
+    0.118,
+    0.219
+   ],
+   "n": 908,
+   "sentences": 374
+  },
+  "ctx | ordinary (overlap), no position": {
+   "real": 0.458,
+   "real_ci": [
+    0.435,
+    0.484
+   ],
+   "shift": 0.3181,
+   "shift_ci": [
+    0.3,
+    0.338
+   ],
+   "diff": 0.1399,
+   "diff_ci": [
+    0.112,
+    0.167
+   ],
+   "n": 3897,
+   "sentences": 808,
+   "curve": [
+    [
+     1000,
+     0.4038,
+     0.2419
+    ],
+    [
+     2000,
+     0.4484,
+     0.2769
+    ],
+    [
+     3000,
+     0.4612,
+     0.3142
+    ],
+    [
+     4000,
+     0.462,
+     0.3087
+    ],
+    [
+     5000,
+     0.4564,
+     0.3178
+    ],
+    [
+     6000,
+     0.458,
+     0.3181
+    ]
+   ],
+   "gap_r_real": 0.718,
+   "gap_r_shift": 0.676,
+   "gain_over_head": {
+    "delta": -0.024,
+    "ci": [
+     -0.058,
+     0.013
+    ]
+   }
+  },
+  "ctx | ordinary (overlap), no position | whole 4-9": {
+   "real": 0.4431,
+   "real_ci": [
+    0.404,
+    0.501
+   ],
+   "shift": 0.2998,
+   "shift_ci": [
+    0.261,
+    0.35
+   ],
+   "diff": 0.1433,
+   "diff_ci": [
+    0.095,
+    0.198
+   ],
+   "n": 908,
+   "sentences": 374
+  }
+ }
+}

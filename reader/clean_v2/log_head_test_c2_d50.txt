@@ -1,0 +1,6 @@
+head | all vocabulary words                    real 0.336 [0.318, 0.355]  shifted 0.241  diff +0.095 [0.069, 0.123]  n=3897
+head | words in sentences                      real 0.336 [0.318, 0.355]  shifted 0.241  diff +0.095 [0.069, 0.123]  n=3897
+head | whole 4-9-word sentences                real 0.325 [0.293, 0.371]  shifted 0.226  diff +0.099 [0.053, 0.149]  n=908
+head | MOCHATIMIT                              real 0.252 [0.22, 0.328]  shifted 0.153  diff +0.099 [0.04, 0.165]  n=518
+head | Sherlock1                               real 0.382 [0.353, 0.441]  shifted 0.239  diff +0.143 [0.093, 0.209]  n=1354
+head | TheMoth                                 real 0.295 [0.271, 0.326]  shifted 0.240  diff +0.055 [0.013, 0.102]  n=2025

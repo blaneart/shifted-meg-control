@@ -1,0 +1,9 @@
+t3 | MEG names a vocabulary word correctly (top-1) 0.145; 0.397 of words are in the vocabulary -> exact neighbour identity available for about 0.058 of neighbours
+t3 | neighbours known with accuracy 0.00: text model alone 0.245  + MEG head 0.350  (MEG head alone 0.384)
+t3 | neighbours known with accuracy 0.05: text model alone 0.243  + MEG head 0.354  (MEG head alone 0.384)
+t3 | neighbours known with accuracy 0.10: text model alone 0.258  + MEG head 0.346  (MEG head alone 0.384)
+t3 | neighbours known with accuracy 0.20: text model alone 0.313  + MEG head 0.381  (MEG head alone 0.384)
+t3 | neighbours known with accuracy 0.40: text model alone 0.435  + MEG head 0.471  (MEG head alone 0.384)
+t3 | neighbours known with accuracy 0.60: text model alone 0.572  + MEG head 0.568  (MEG head alone 0.384)
+t3 | neighbours known with accuracy 0.80: text model alone 0.720  + MEG head 0.700  (MEG head alone 0.384)
+t3 | neighbours known with accuracy 1.00: text model alone 0.857  + MEG head 0.850  (MEG head alone 0.384)

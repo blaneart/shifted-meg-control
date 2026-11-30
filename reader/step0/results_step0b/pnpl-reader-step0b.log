@@ -1,0 +1,1095 @@
+[{"stream_name":"stdout","time":17.620815487,"data":"[    14s] validator: 301 sentences, 2019 rows, 621 scored | {'MOCHA': {'sent': 14, 'rows': 92, 'scored': 21}, 'Sherlock': {'sent': 67, 'rows': 448, 'scored': 154}, 'TIMIT': {'sent': 220, 'rows': 1479, 'scored': 446}}\n"}
+,{"stream_name":"stdout","time":18.304891185,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":22.540558641,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":45.635464253,"data":"[    42s] encoded MOCHATIMIT_2_1 shift 0 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":79.070138346,"data":"[    75s] encoded Sherlock1_11_2 shift 0 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":103.179285596,"data":"[   100s] encoded Sherlock1_12_2 shift 0 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":182.766655327,"data":"[   179s] encoded TIMIT_12_1 shift 0 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":260.044315205,"data":"[   256s] encoded TIMIT_13_1 shift 0 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":339.192394081,"data":"[   336s] encoded TIMIT_14_1 shift 0 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":343.244976868,"data":"[   340s] encoded MOCHATIMIT_2_1 shift 30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":350.0002701,"data":"[   346s] encoded Sherlock1_11_2 shift 30 even None: 290/296 rows\n"}
+,{"stream_name":"stdout","time":353.319043877,"data":"[   350s] encoded Sherlock1_12_2 shift 30 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":364.351879622,"data":"[   361s] encoded TIMIT_12_1 shift 30 even None: 465/474 rows\n"}
+,{"stream_name":"stdout","time":375.174441397,"data":"[   372s] encoded TIMIT_13_1 shift 30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":386.414915717,"data":"[   383s] encoded TIMIT_14_1 shift 30 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":388.026108039,"data":"[   384s] encoded MOCHATIMIT_2_1 shift 30 even 0.25: 92/92 rows\n"}
+,{"stream_name":"stdout","time":394.44076104,"data":"[   391s] encoded Sherlock1_11_2 shift 30 even 0.25: 290/296 rows\n"}
+,{"stream_name":"stdout","time":397.667264929,"data":"[   394s] encoded Sherlock1_12_2 shift 30 even 0.25: 146/152 rows\n"}
+,{"stream_name":"stdout","time":408.11391291,"data":"[   405s] encoded TIMIT_12_1 shift 30 even 0.25: 465/474 rows\n"}
+,{"stream_name":"stdout","time":419.186352251,"data":"[   416s] encoded TIMIT_13_1 shift 30 even 0.25: 487/487 rows\n"}
+,{"stream_name":"stdout","time":430.664526719,"data":"[   427s] encoded TIMIT_14_1 shift 30 even 0.25: 502/518 rows\n"}
+,{"stream_name":"stdout","time":445.566578687,"data":"[   442s] encoded MOCHATIMIT_2_1 shift -30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":451.945350182,"data":"[   448s] encoded Sherlock1_11_2 shift -30 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":455.291818341,"data":"[   452s] encoded Sherlock1_12_2 shift -30 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":465.989919167,"data":"[   462s] encoded TIMIT_12_1 shift -30 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":477.069120914,"data":"[   473s] encoded TIMIT_13_1 shift -30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":488.823884245,"data":"[   485s] encoded TIMIT_14_1 shift -30 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":494.580230854,"data":"[   491s] encoded MOCHATIMIT_2_1 shift 60 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":500.770095153,"data":"[   497s] encoded Sherlock1_11_2 shift 60 even None: 279/296 rows\n"}
+,{"stream_name":"stdout","time":503.969475123,"data":"[   500s] encoded Sherlock1_12_2 shift 60 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":514.22687612,"data":"[   511s] encoded TIMIT_12_1 shift 60 even None: 457/474 rows\n"}
+,{"stream_name":"stdout","time":524.754481447,"data":"[   521s] encoded TIMIT_13_1 shift 60 even None: 468/487 rows\n"}
+,{"stream_name":"stdout","time":536.041271099,"data":"[   532s] encoded TIMIT_14_1 shift 60 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":541.883191359,"data":"[   538s] encoded MOCHATIMIT_2_1 shift 120 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":547.913318674,"data":"[   544s] encoded Sherlock1_11_2 shift 120 even None: 274/296 rows\n"}
+,{"stream_name":"stdout","time":551.091096262,"data":"[   547s] encoded Sherlock1_12_2 shift 120 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":561.075319437,"data":"[   557s] encoded TIMIT_12_1 shift 120 even None: 443/474 rows\n"}
+,{"stream_name":"stdout","time":571.579973743,"data":"[   568s] encoded TIMIT_13_1 shift 120 even None: 463/487 rows\n"}
+,{"stream_name":"stdout","time":582.347392633,"data":"[   579s] encoded TIMIT_14_1 shift 120 even None: 476/518 rows\n"}
+,{"stream_name":"stdout","time":586.478834019,"data":"[   583s] readouts done\n"}
+,{"stream_name":"stdout","time":591.92841221,"data":"[   588s] test 'native (sanity)': swapped 0.000\n"}
+,{"stream_name":"stdout","time":597.415800121,"data":"[   594s] test 'same-word swap': swapped 0.960\n"}
+,{"stream_name":"stdout","time":603.020533285,"data":"[   599s] test 'different-word swap': swapped 1.000\n"}
+,{"stream_name":"stdout","time":608.596661949,"data":"[   605s] test 'neighbours -\u003e same words elsewhere': swapped 0.529\n"}
+,{"stream_name":"stdout","time":614.29688981,"data":"[   611s] test 'neighbours -\u003e random words': swapped 1.000\n"}
+,{"stream_name":"stdout","time":615.357783971,"data":"\n"}
+,{"stream_name":"stdout","time":615.357824487,"data":"== TIMIT: 417 scored rows, 188 sentences\n"}
+,{"stream_name":"stdout","time":615.357832027,"data":"  no MEG: text-bigram HMM                              0.2088  [0.1558, 0.2423]\n"}
+,{"stream_name":"stdout","time":615.357837162,"data":"  no MEG: HMM + onset-gap durations                    0.4341  [0.3657, 0.4883]\n"}
+,{"stream_name":"stdout","time":615.357850067,"data":"  ctx stage, all-zero MEG (position+length only)       0.3105  [0.2541, 0.3628]\n"}
+,{"stream_name":"stdout","time":615.357854811,"data":"  ctx stage, every window from another sentence        0.2107  [0.1679, 0.2583]\n"}
+,{"stream_name":"stdout","time":615.357859211,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2795  [0.2145, 0.3315]\n"}
+,{"stream_name":"stdout","time":615.357864338,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6360  [0.5715, 0.6975]\n"}
+,{"stream_name":"stdout","time":615.357869061,"data":"  A: own window alone, MEG +30 s                       0.2607  [0.2152, 0.3090]\n"}
+,{"stream_name":"stdout","time":615.357873512,"data":"  A: own window alone (ctx stage, 1 word)              0.3361  [0.2854, 0.3895]\n"}
+,{"stream_name":"stdout","time":615.357878204,"data":"  B: ctx stage, real MEG                               0.6363  [0.5710, 0.6936]\n"}
+,{"stream_name":"stdout","time":615.357883198,"data":"  C: B + HMM, MEG +30 s                                0.5950  [0.5336, 0.6518]\n"}
+,{"stream_name":"stdout","time":615.357887915,"data":"  C: B + HMM (final A member)                          0.6409  [0.5784, 0.6958]\n"}
+,{"stream_name":"stdout","time":615.357892236,"data":"  ctx stage, MEG -30 s                                 0.5992  [0.5306, 0.6587]\n"}
+,{"stream_name":"stdout","time":615.357897695,"data":"  A: own window alone, MEG -30 s                       0.2262  [0.1941, 0.2793]\n"}
+,{"stream_name":"stdout","time":615.357902878,"data":"  ctx stage, MEG +60 s                                 0.5595  [0.4932, 0.6114]\n"}
+,{"stream_name":"stdout","time":615.357921597,"data":"  A: own window alone, MEG +60 s                       0.2426  [0.2021, 0.2860]\n"}
+,{"stream_name":"stdout","time":615.357925953,"data":"  ctx stage, MEG +120 s                                0.5571  [0.4922, 0.6085]\n"}
+,{"stream_name":"stdout","time":615.357930077,"data":"  A: own window alone, MEG +120 s                      0.2152  [0.1787, 0.2730]\n"}
+,{"stream_name":"stdout","time":615.357934236,"data":"  B | native (sanity)                                  0.6363  [0.5710, 0.6936]\n"}
+,{"stream_name":"stdout","time":615.357937886,"data":"  C | native (sanity)                                  0.6409  [0.5784, 0.6958]\n"}
+,{"stream_name":"stdout","time":615.357941925,"data":"  B | same-word swap                                   0.3438  [0.2736, 0.3912]\n"}
+,{"stream_name":"stdout","time":615.357945835,"data":"  C | same-word swap                                   0.3158  [0.2458, 0.3645]\n"}
+,{"stream_name":"stdout","time":615.357949373,"data":"  B | different-word swap                              0.2958  [0.2304, 0.3462]\n"}
+,{"stream_name":"stdout","time":615.357953161,"data":"  C | different-word swap                              0.2537  [0.2020, 0.2984]\n"}
+,{"stream_name":"stdout","time":615.357956867,"data":"  B | neighbours -\u003e same words elsewhere               0.3491  [0.2922, 0.4205]\n"}
+,{"stream_name":"stdout","time":615.357962123,"data":"  C | neighbours -\u003e same words elsewhere               0.3915  [0.3301, 0.4422]\n"}
+,{"stream_name":"stdout","time":615.357968041,"data":"  B | neighbours -\u003e random words                       0.2571  [0.2123, 0.3015]\n"}
+,{"stream_name":"stdout","time":615.357972058,"data":"  C | neighbours -\u003e random words                       0.2625  [0.2110, 0.3079]\n"}
+,{"stream_name":"stdout","time":615.357976046,"data":"  Δ B - A (context gain)                                       +0.2959  [+0.2233, +0.3641]\n"}
+,{"stream_name":"stdout","time":615.357980441,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.0752  [+0.0085, +0.1413]\n"}
+,{"stream_name":"stdout","time":615.357984419,"data":"  Δ B - B +30 s (time-locked MEG, with context)                -0.0001  [-0.0548, +0.0568]\n"}
+,{"stream_name":"stdout","time":615.357987905,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.3596  [+0.2980, +0.4229]\n"}
+,{"stream_name":"stdout","time":615.357991793,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0374  [-0.1106, +0.0338]\n"}
+,{"stream_name":"stdout","time":615.357995926,"data":"  Δ B random windows - B zero-MEG                              -0.0966  [-0.1686, -0.0206]\n"}
+,{"stream_name":"stdout","time":615.35799861,"data":"  Δ B zero-MEG - text HMM                                      +0.1098  [+0.0394, +0.1796]\n"}
+,{"stream_name":"stdout","time":615.358001111,"data":"  Δ C - B                                                      +0.0023  [-0.0330, +0.0425]\n"}
+,{"stream_name":"stdout","time":615.358003627,"data":"  Δ C - timing HMM                                             +0.2064  [+0.1246, +0.2868]\n"}
+,{"stream_name":"stdout","time":615.358006077,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358009699,"data":"  Δ B | same-word swap - B                                     -0.3006  [-0.3764, -0.2232]\n"}
+,{"stream_name":"stdout","time":615.35801323,"data":"  Δ B | different-word swap - B                                -0.3440  [-0.4180, -0.2751]\n"}
+,{"stream_name":"stdout","time":615.358016931,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.2767  [-0.3576, -0.1971]\n"}
+,{"stream_name":"stdout","time":615.358026515,"data":"  Δ B | neighbours -\u003e random words - B                         -0.3745  [-0.4419, -0.3076]\n"}
+,{"stream_name":"stdout","time":615.358030821,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358034266,"data":"  Δ C | same-word swap - C                                     -0.3295  [-0.4003, -0.2623]\n"}
+,{"stream_name":"stdout","time":615.358038099,"data":"  Δ C | different-word swap - C                                -0.3833  [-0.4532, -0.3161]\n"}
+,{"stream_name":"stdout","time":615.358042674,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.2466  [-0.3147, -0.1816]\n"}
+,{"stream_name":"stdout","time":615.358046098,"data":"  Δ C | neighbours -\u003e random words - C                         -0.3739  [-0.4455, -0.2984]\n"}
+,{"stream_name":"stdout","time":615.358049826,"data":"  Δ B - B -30 s                                                +0.0375  [-0.0273, +0.1013]\n"}
+,{"stream_name":"stdout","time":615.358054434,"data":"  Δ A - A -30 s                                                +0.1025  [+0.0372, +0.1643]\n"}
+,{"stream_name":"stdout","time":615.358058566,"data":"  Δ B - B +60 s                                                +0.0785  [+0.0199, +0.1366]\n"}
+,{"stream_name":"stdout","time":615.358062456,"data":"  Δ A - A +60 s                                                +0.0936  [+0.0360, +0.1467]\n"}
+,{"stream_name":"stdout","time":615.358066237,"data":"  Δ B - B +120 s                                               +0.0786  [+0.0174, +0.1437]\n"}
+,{"stream_name":"stdout","time":615.358070071,"data":"  Δ A - A +120 s                                               +0.1113  [+0.0429, +0.1823]\n"}
+,{"stream_name":"stdout","time":615.358073766,"data":"\n"}
+,{"stream_name":"stdout","time":615.358077415,"data":"== MOCHA: 21 scored rows, 12 sentences\n"}
+,{"stream_name":"stdout","time":615.358081626,"data":"  no MEG: text-bigram HMM                              0.2308  [0.1111, 0.3750]\n"}
+,{"stream_name":"stdout","time":615.358085613,"data":"  no MEG: HMM + onset-gap durations                    0.2692  [0.1111, 0.3500]\n"}
+,{"stream_name":"stdout","time":615.358089593,"data":"  ctx stage, all-zero MEG (position+length only)       0.4744  [0.3333, 0.7037]\n"}
+,{"stream_name":"stdout","time":615.358093295,"data":"  ctx stage, every window from another sentence        0.3718  [0.1667, 0.5630]\n"}
+,{"stream_name":"stdout","time":615.35809718,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2564  [0.0450, 0.5000]\n"}
+,{"stream_name":"stdout","time":615.358101077,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6538  [0.5000, 0.9000]\n"}
+,{"stream_name":"stdout","time":615.35810493,"data":"  A: own window alone, MEG +30 s                       0.4103  [0.2444, 0.6250]\n"}
+,{"stream_name":"stdout","time":615.358108987,"data":"  A: own window alone (ctx stage, 1 word)              0.4872  [0.3333, 0.6667]\n"}
+,{"stream_name":"stdout","time":615.358112766,"data":"  B: ctx stage, real MEG                               1.0000  [1.0000, 1.0000]\n"}
+,{"stream_name":"stdout","time":615.358116544,"data":"  C: B + HMM, MEG +30 s                                0.6859  [0.5250, 0.9143]\n"}
+,{"stream_name":"stdout","time":615.358120626,"data":"  C: B + HMM (final A member)                          0.8654  [0.7460, 0.9837]\n"}
+,{"stream_name":"stdout","time":615.358124635,"data":"  ctx stage, MEG -30 s                                 0.8077  [0.7143, 1.0000]\n"}
+,{"stream_name":"stdout","time":615.358128418,"data":"  A: own window alone, MEG -30 s                       0.4487  [0.2444, 0.6251]\n"}
+,{"stream_name":"stdout","time":615.358137538,"data":"  ctx stage, MEG +60 s                                 0.5962  [0.4620, 0.7750]\n"}
+,{"stream_name":"stdout","time":615.358165902,"data":"  A: own window alone, MEG +60 s                       0.2564  [0.0857, 0.4042]\n"}
+,{"stream_name":"stdout","time":615.358173889,"data":"  ctx stage, MEG +120 s                                0.6731  [0.4833, 0.8426]\n"}
+,{"stream_name":"stdout","time":615.358177776,"data":"  A: own window alone, MEG +120 s                      0.2436  [0.1000, 0.4286]\n"}
+,{"stream_name":"stdout","time":615.358182172,"data":"  B | native (sanity)                                  1.0000  [1.0000, 1.0000]\n"}
+,{"stream_name":"stdout","time":615.358186056,"data":"  C | native (sanity)                                  0.8654  [0.7460, 0.9837]\n"}
+,{"stream_name":"stdout","time":615.358190173,"data":"  B | same-word swap                                   0.7756  [0.5612, 0.9056]\n"}
+,{"stream_name":"stdout","time":615.358195425,"data":"  C | same-word swap                                   0.6410  [0.4571, 0.7144]\n"}
+,{"stream_name":"stdout","time":615.358199712,"data":"  B | different-word swap                              0.1859  [0.0740, 0.3571]\n"}
+,{"stream_name":"stdout","time":615.358203528,"data":"  C | different-word swap                              0.0641  [0.0000, 0.2222]\n"}
+,{"stream_name":"stdout","time":615.358207314,"data":"  B | neighbours -\u003e same words elsewhere               0.9038  [0.8333, 1.0000]\n"}
+,{"stream_name":"stdout","time":615.358211486,"data":"  C | neighbours -\u003e same words elsewhere               0.8141  [0.6667, 0.9286]\n"}
+,{"stream_name":"stdout","time":615.358215624,"data":"  B | neighbours -\u003e random words                       0.2179  [0.0455, 0.3500]\n"}
+,{"stream_name":"stdout","time":615.358219767,"data":"  C | neighbours -\u003e random words                       0.1923  [0.0000, 0.3333]\n"}
+,{"stream_name":"stdout","time":615.358223142,"data":"  Δ B - A (context gain)                                       +0.5017  [+0.3333, +0.6667]\n"}
+,{"stream_name":"stdout","time":615.358225756,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.0786  [-0.1875, +0.3333]\n"}
+,{"stream_name":"stdout","time":615.358228243,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.3148  [+0.1000, +0.5000]\n"}
+,{"stream_name":"stdout","time":615.35823072,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.4208  [+0.1667, +0.6667]\n"}
+,{"stream_name":"stdout","time":615.358233472,"data":"  Δ B +30 s even - B zero-MEG                                  -0.2393  [-0.4333, -0.0417]\n"}
+,{"stream_name":"stdout","time":615.35823595,"data":"  Δ B random windows - B zero-MEG                              -0.1363  [-0.4447, +0.1114]\n"}
+,{"stream_name":"stdout","time":615.358238663,"data":"  Δ B zero-MEG - text HMM                                      +0.2531  [+0.0830, +0.5186]\n"}
+,{"stream_name":"stdout","time":615.358241207,"data":"  Δ C - B                                                      -0.1332  [-0.2540, -0.0163]\n"}
+,{"stream_name":"stdout","time":615.358243835,"data":"  Δ C - timing HMM                                             +0.6230  [+0.4666, +0.8000]\n"}
+,{"stream_name":"stdout","time":615.358246417,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358248966,"data":"  Δ B | same-word swap - B                                     -0.2592  [-0.4388, -0.0944]\n"}
+,{"stream_name":"stdout","time":615.358251634,"data":"  Δ B | different-word swap - B                                -0.7936  [-0.9260, -0.6429]\n"}
+,{"stream_name":"stdout","time":615.358258288,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.0874  [-0.1667, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358260895,"data":"  Δ B | neighbours -\u003e random words - B                         -0.7963  [-0.9545, -0.6500]\n"}
+,{"stream_name":"stdout","time":615.358263619,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358266313,"data":"  Δ C | same-word swap - C                                     -0.2664  [-0.4072, -0.1136]\n"}
+,{"stream_name":"stdout","time":615.358269223,"data":"  Δ C | different-word swap - C                                -0.7810  [-0.9167, -0.6332]\n"}
+,{"stream_name":"stdout","time":615.358271774,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.0664  [-0.1250, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358296257,"data":"  Δ C | neighbours -\u003e random words - C                         -0.6886  [-0.8750, -0.5046]\n"}
+,{"stream_name":"stdout","time":615.358301262,"data":"  Δ B - B -30 s                                                +0.1786  [+0.0000, +0.2857]\n"}
+,{"stream_name":"stdout","time":615.35830383,"data":"  Δ A - A -30 s                                                +0.0608  [-0.1500, +0.3000]\n"}
+,{"stream_name":"stdout","time":615.358306303,"data":"  Δ B - B +60 s                                                +0.3800  [+0.2250, +0.5380]\n"}
+,{"stream_name":"stdout","time":615.358308742,"data":"  Δ A - A +60 s                                                +0.2456  [+0.0833, +0.4524]\n"}
+,{"stream_name":"stdout","time":615.358311178,"data":"  Δ B - B +120 s                                               +0.3367  [+0.1574, +0.5167]\n"}
+,{"stream_name":"stdout","time":615.358313912,"data":"  Δ A - A +120 s                                               +0.2333  [+0.0000, +0.4667]\n"}
+,{"stream_name":"stdout","time":615.35831661,"data":"\n"}
+,{"stream_name":"stdout","time":615.358318987,"data":"== Sherlock: 149 scored rows, 55 sentences\n"}
+,{"stream_name":"stdout","time":615.358321447,"data":"  no MEG: text-bigram HMM                              0.1205  [0.0404, 0.1667]\n"}
+,{"stream_name":"stdout","time":615.358323962,"data":"  no MEG: HMM + onset-gap durations                    0.4996  [0.3721, 0.5454]\n"}
+,{"stream_name":"stdout","time":615.358326392,"data":"  ctx stage, all-zero MEG (position+length only)       0.3910  [0.3276, 0.4848]\n"}
+,{"stream_name":"stdout","time":615.358328814,"data":"  ctx stage, every window from another sentence        0.1658  [0.0970, 0.2318]\n"}
+,{"stream_name":"stdout","time":615.358331234,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.3104  [0.2145, 0.3626]\n"}
+,{"stream_name":"stdout","time":615.35833367,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6184  [0.5680, 0.7217]\n"}
+,{"stream_name":"stdout","time":615.358336312,"data":"  A: own window alone, MEG +30 s                       0.2687  [0.2203, 0.3649]\n"}
+,{"stream_name":"stdout","time":615.35833889,"data":"  A: own window alone (ctx stage, 1 word)              0.4545  [0.4088, 0.5647]\n"}
+,{"stream_name":"stdout","time":615.358341362,"data":"  B: ctx stage, real MEG                               0.7286  [0.6783, 0.8301]\n"}
+,{"stream_name":"stdout","time":615.35834385,"data":"  C: B + HMM, MEG +30 s                                0.6383  [0.5494, 0.7235]\n"}
+,{"stream_name":"stdout","time":615.358346439,"data":"  C: B + HMM (final A member)                          0.7321  [0.6747, 0.8137]\n"}
+,{"stream_name":"stdout","time":615.358348929,"data":"  ctx stage, MEG -30 s                                 0.6004  [0.5454, 0.7045]\n"}
+,{"stream_name":"stdout","time":615.358355478,"data":"  A: own window alone, MEG -30 s                       0.2283  [0.1883, 0.3230]\n"}
+,{"stream_name":"stdout","time":615.358358013,"data":"  ctx stage, MEG +60 s                                 0.5888  [0.5229, 0.7060]\n"}
+,{"stream_name":"stdout","time":615.358361257,"data":"  A: own window alone, MEG +60 s                       0.2508  [0.2086, 0.3421]\n"}
+,{"stream_name":"stdout","time":615.358363923,"data":"  ctx stage, MEG +120 s                                0.6308  [0.5515, 0.7431]\n"}
+,{"stream_name":"stdout","time":615.3583664,"data":"  A: own window alone, MEG +120 s                      0.2103  [0.1780, 0.3045]\n"}
+,{"stream_name":"stdout","time":615.358368867,"data":"  B | native (sanity)                                  0.7286  [0.6783, 0.8301]\n"}
+,{"stream_name":"stdout","time":615.35837155,"data":"  C | native (sanity)                                  0.7321  [0.6747, 0.8137]\n"}
+,{"stream_name":"stdout","time":615.358374055,"data":"  B | same-word swap                                   0.3976  [0.2876, 0.4462]\n"}
+,{"stream_name":"stdout","time":615.358376882,"data":"  C | same-word swap                                   0.3921  [0.2712, 0.4320]\n"}
+,{"stream_name":"stdout","time":615.358380503,"data":"  B | different-word swap                              0.2510  [0.1777, 0.3134]\n"}
+,{"stream_name":"stdout","time":615.3583842,"data":"  C | different-word swap                              0.2108  [0.1403, 0.2809]\n"}
+,{"stream_name":"stdout","time":615.358388251,"data":"  B | neighbours -\u003e same words elsewhere               0.3810  [0.2998, 0.4761]\n"}
+,{"stream_name":"stdout","time":615.35839135,"data":"  C | neighbours -\u003e same words elsewhere               0.3335  [0.2453, 0.4129]\n"}
+,{"stream_name":"stdout","time":615.358393863,"data":"  B | neighbours -\u003e random words                       0.2442  [0.1381, 0.3117]\n"}
+,{"stream_name":"stdout","time":615.358396324,"data":"  C | neighbours -\u003e random words                       0.2578  [0.1406, 0.3127]\n"}
+,{"stream_name":"stdout","time":615.358398795,"data":"  Δ B - A (context gain)                                       +0.2690  [+0.1858, +0.3507]\n"}
+,{"stream_name":"stdout","time":615.358401315,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1907  [+0.1008, +0.2849]\n"}
+,{"stream_name":"stdout","time":615.358403912,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.1083  [+0.0304, +0.1847]\n"}
+,{"stream_name":"stdout","time":615.358406859,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.3520  [+0.2617, +0.4548]\n"}
+,{"stream_name":"stdout","time":615.358409474,"data":"  Δ B +30 s even - B zero-MEG                                  -0.1187  [-0.2267, -0.0209]\n"}
+,{"stream_name":"stdout","time":615.358411999,"data":"  Δ B random windows - B zero-MEG                              -0.2422  [-0.3297, -0.1582]\n"}
+,{"stream_name":"stdout","time":615.358414613,"data":"  Δ B zero-MEG - text HMM                                      +0.3037  [+0.2122, +0.4001]\n"}
+,{"stream_name":"stdout","time":615.358417103,"data":"  Δ C - B                                                      -0.0084  [-0.0587, +0.0380]\n"}
+,{"stream_name":"stdout","time":615.358419834,"data":"  Δ C - timing HMM                                             +0.2798  [+0.1902, +0.3760]\n"}
+,{"stream_name":"stdout","time":615.358422311,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358424869,"data":"  Δ B | same-word swap - B                                     -0.3847  [-0.4693, -0.3002]\n"}
+,{"stream_name":"stdout","time":615.358430435,"data":"  Δ B | different-word swap - B                                -0.5076  [-0.6020, -0.4192]\n"}
+,{"stream_name":"stdout","time":615.358433228,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.3637  [-0.4593, -0.2698]\n"}
+,{"stream_name":"stdout","time":615.358435938,"data":"  Δ B | neighbours -\u003e random words - B                         -0.5237  [-0.6543, -0.4163]\n"}
+,{"stream_name":"stdout","time":615.358438614,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358441988,"data":"  Δ C | same-word swap - C                                     -0.3940  [-0.4745, -0.3203]\n"}
+,{"stream_name":"stdout","time":615.358446058,"data":"  Δ C | different-word swap - C                                -0.5347  [-0.6175, -0.4588]\n"}
+,{"stream_name":"stdout","time":615.358449142,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.4114  [-0.5139, -0.3124]\n"}
+,{"stream_name":"stdout","time":615.358451768,"data":"  Δ C | neighbours -\u003e random words - C                         -0.5113  [-0.6209, -0.4129]\n"}
+,{"stream_name":"stdout","time":615.358454452,"data":"  Δ B - B -30 s                                                +0.1309  [+0.0330, +0.2310]\n"}
+,{"stream_name":"stdout","time":615.358457135,"data":"  Δ A - A -30 s                                                +0.2277  [+0.1225, +0.3215]\n"}
+,{"stream_name":"stdout","time":615.358459643,"data":"  Δ B - B +60 s                                                +0.1382  [+0.0442, +0.2298]\n"}
+,{"stream_name":"stdout","time":615.358462426,"data":"  Δ A - A +60 s                                                +0.2093  [+0.1216, +0.2904]\n"}
+,{"stream_name":"stdout","time":615.358464863,"data":"  Δ B - B +120 s                                               +0.1050  [+0.0222, +0.1900]\n"}
+,{"stream_name":"stdout","time":615.358467313,"data":"  Δ A - A +120 s                                               +0.2476  [+0.1511, +0.3369]\n"}
+,{"stream_name":"stdout","time":615.358469791,"data":"\n"}
+,{"stream_name":"stdout","time":615.358472331,"data":"== all: 587 scored rows, 255 sentences\n"}
+,{"stream_name":"stdout","time":615.358474928,"data":"  no MEG: text-bigram HMM                              0.2413  [0.1709, 0.2616]\n"}
+,{"stream_name":"stdout","time":615.358477532,"data":"  no MEG: HMM + onset-gap durations                    0.4877  [0.4110, 0.5209]\n"}
+,{"stream_name":"stdout","time":615.358480042,"data":"  ctx stage, all-zero MEG (position+length only)       0.3278  [0.2922, 0.3820]\n"}
+,{"stream_name":"stdout","time":615.358482623,"data":"  ctx stage, every window from another sentence        0.2208  [0.1761, 0.2651]\n"}
+,{"stream_name":"stdout","time":615.358485242,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2842  [0.2340, 0.3310]\n"}
+,{"stream_name":"stdout","time":615.358487683,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6302  [0.5793, 0.6854]\n"}
+,{"stream_name":"stdout","time":615.358490108,"data":"  A: own window alone, MEG +30 s                       0.2369  [0.2101, 0.2853]\n"}
+,{"stream_name":"stdout","time":615.358492841,"data":"  A: own window alone (ctx stage, 1 word)              0.3344  [0.3079, 0.3960]\n"}
+,{"stream_name":"stdout","time":615.358495487,"data":"  B: ctx stage, real MEG                               0.7001  [0.6383, 0.7446]\n"}
+,{"stream_name":"stdout","time":615.358498757,"data":"  C: B + HMM, MEG +30 s                                0.6228  [0.5598, 0.6718]\n"}
+,{"stream_name":"stdout","time":615.358501282,"data":"  C: B + HMM (final A member)                          0.6983  [0.6373, 0.7364]\n"}
+,{"stream_name":"stdout","time":615.358506364,"data":"  ctx stage, MEG -30 s                                 0.5975  [0.5462, 0.6589]\n"}
+,{"stream_name":"stdout","time":615.358508875,"data":"  A: own window alone, MEG -30 s                       0.2182  [0.1886, 0.2703]\n"}
+,{"stream_name":"stdout","time":615.358511304,"data":"  ctx stage, MEG +60 s                                 0.5626  [0.5093, 0.6177]\n"}
+,{"stream_name":"stdout","time":615.358513733,"data":"  A: own window alone, MEG +60 s                       0.2196  [0.1967, 0.2636]\n"}
+,{"stream_name":"stdout","time":615.358516288,"data":"  ctx stage, MEG +120 s                                0.5899  [0.5346, 0.6413]\n"}
+,{"stream_name":"stdout","time":615.35851892,"data":"  A: own window alone, MEG +120 s                      0.2051  [0.1756, 0.2553]\n"}
+,{"stream_name":"stdout","time":615.358521413,"data":"  B | native (sanity)                                  0.7001  [0.6383, 0.7446]\n"}
+,{"stream_name":"stdout","time":615.358523874,"data":"  C | native (sanity)                                  0.6983  [0.6373, 0.7364]\n"}
+,{"stream_name":"stdout","time":615.358526575,"data":"  B | same-word swap                                   0.3992  [0.3195, 0.4343]\n"}
+,{"stream_name":"stdout","time":615.358528996,"data":"  C | same-word swap                                   0.3767  [0.2982, 0.4052]\n"}
+,{"stream_name":"stdout","time":615.358531403,"data":"  B | different-word swap                              0.3260  [0.2543, 0.3532]\n"}
+,{"stream_name":"stdout","time":615.358533821,"data":"  C | different-word swap                              0.3057  [0.2343, 0.3323]\n"}
+,{"stream_name":"stdout","time":615.358536248,"data":"  B | neighbours -\u003e same words elsewhere               0.4074  [0.3425, 0.4593]\n"}
+,{"stream_name":"stdout","time":615.358538936,"data":"  C | neighbours -\u003e same words elsewhere               0.4316  [0.3628, 0.4680]\n"}
+,{"stream_name":"stdout","time":615.358541473,"data":"  B | neighbours -\u003e random words                       0.2449  [0.2043, 0.2923]\n"}
+,{"stream_name":"stdout","time":615.35854405,"data":"  C | neighbours -\u003e random words                       0.2811  [0.2270, 0.3171]\n"}
+,{"stream_name":"stdout","time":615.35854655,"data":"  Δ B - A (context gain)                                       +0.3409  [+0.2769, +0.4024]\n"}
+,{"stream_name":"stdout","time":615.358549049,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1030  [+0.0497, +0.1578]\n"}
+,{"stream_name":"stdout","time":615.358551549,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.0584  [-0.0027, +0.1177]\n"}
+,{"stream_name":"stdout","time":615.358554117,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.3503  [+0.2966, +0.4036]\n"}
+,{"stream_name":"stdout","time":615.358556641,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0515  [-0.1148, +0.0069]\n"}
+,{"stream_name":"stdout","time":615.358559485,"data":"  Δ B random windows - B zero-MEG                              -0.1148  [-0.1793, -0.0593]\n"}
+,{"stream_name":"stdout","time":615.358562025,"data":"  Δ B zero-MEG - text HMM                                      +0.1143  [+0.0498, +0.1882]\n"}
+,{"stream_name":"stdout","time":615.358564922,"data":"  Δ C - B                                                      -0.0029  [-0.0340, +0.0324]\n"}
+,{"stream_name":"stdout","time":615.358567493,"data":"  Δ C - timing HMM                                             +0.2211  [+0.1582, +0.2908]\n"}
+,{"stream_name":"stdout","time":615.35856998,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358578798,"data":"  Δ B | same-word swap - B                                     -0.3137  [-0.3718, -0.2598]\n"}
+,{"stream_name":"stdout","time":615.358581493,"data":"  Δ B | different-word swap - B                                -0.3841  [-0.4480, -0.3181]\n"}
+,{"stream_name":"stdout","time":615.358583986,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.2876  [-0.3583, -0.2146]\n"}
+,{"stream_name":"stdout","time":615.358586705,"data":"  Δ B | neighbours -\u003e random words - B                         -0.4420  [-0.5027, -0.3804]\n"}
+,{"stream_name":"stdout","time":615.358589253,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":615.358591756,"data":"  Δ C | same-word swap - C                                     -0.3356  [-0.3930, -0.2799]\n"}
+,{"stream_name":"stdout","time":615.358594261,"data":"  Δ C | different-word swap - C                                -0.4035  [-0.4663, -0.3423]\n"}
+,{"stream_name":"stdout","time":615.358596856,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.2712  [-0.3339, -0.2116]\n"}
+,{"stream_name":"stdout","time":615.35859935,"data":"  Δ C | neighbours -\u003e random words - C                         -0.4126  [-0.4729, -0.3527]\n"}
+,{"stream_name":"stdout","time":615.358601854,"data":"  Δ B - B -30 s                                                +0.0898  [+0.0250, +0.1558]\n"}
+,{"stream_name":"stdout","time":615.358604477,"data":"  Δ A - A -30 s                                                +0.1220  [+0.0638, +0.1818]\n"}
+,{"stream_name":"stdout","time":615.358607143,"data":"  Δ B - B +60 s                                                +0.1254  [+0.0675, +0.1803]\n"}
+,{"stream_name":"stdout","time":615.358609675,"data":"  Δ A - A +60 s                                                +0.1216  [+0.0720, +0.1685]\n"}
+,{"stream_name":"stdout","time":615.358612214,"data":"  Δ B - B +120 s                                               +0.1050  [+0.0411, +0.1730]\n"}
+,{"stream_name":"stdout","time":615.358614808,"data":"  Δ A - A +120 s                                               +0.1359  [+0.0739, +0.1996]\n"}
+,{"stream_name":"stdout","time":615.358617488,"data":"\n"}
+,{"stream_name":"stdout","time":615.358619825,"data":"swap coverage {'native (sanity)': 0.0, 'same-word swap': 0.9597, 'different-word swap': 1.0, 'neighbours -\u003e same words elsewhere': 0.5286, 'neighbours -\u003e random words': 1.0} | scored rows dropped by shift 34\n"}
+,{"stream_name":"stdout","time":615.358624094,"data":"[   612s] done\n"}
+,{"stream_name":"stdout","time":625.630318783,"data":"[     9s] validator: 301 sentences, 2019 rows, 621 scored | {'MOCHA': {'sent': 14, 'rows': 92, 'scored': 21}, 'Sherlock': {'sent': 67, 'rows': 448, 'scored': 154}, 'TIMIT': {'sent': 220, 'rows': 1479, 'scored': 446}}\n"}
+,{"stream_name":"stdout","time":625.877757152,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":629.488389648,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":631.977120216,"data":"[    15s] encoded MOCHATIMIT_2_1 shift 0 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":638.36581297,"data":"[    22s] encoded Sherlock1_11_2 shift 0 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":641.553944348,"data":"[    25s] encoded Sherlock1_12_2 shift 0 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":651.678096602,"data":"[    35s] encoded TIMIT_12_1 shift 0 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":662.029752456,"data":"[    45s] encoded TIMIT_13_1 shift 0 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":673.393448373,"data":"[    57s] encoded TIMIT_14_1 shift 0 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":677.254205028,"data":"[    61s] encoded MOCHATIMIT_2_1 shift 30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":683.445638183,"data":"[    67s] encoded Sherlock1_11_2 shift 30 even None: 290/296 rows\n"}
+,{"stream_name":"stdout","time":686.382096154,"data":"[    70s] encoded Sherlock1_12_2 shift 30 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":696.186772525,"data":"[    79s] encoded TIMIT_12_1 shift 30 even None: 465/474 rows\n"}
+,{"stream_name":"stdout","time":706.385534006,"data":"[    90s] encoded TIMIT_13_1 shift 30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":716.954848708,"data":"[   100s] encoded TIMIT_14_1 shift 30 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":718.60371079,"data":"[   102s] encoded MOCHATIMIT_2_1 shift 30 even 0.25: 92/92 rows\n"}
+,{"stream_name":"stdout","time":724.953083911,"data":"[   108s] encoded Sherlock1_11_2 shift 30 even 0.25: 290/296 rows\n"}
+,{"stream_name":"stdout","time":727.864122145,"data":"[   111s] encoded Sherlock1_12_2 shift 30 even 0.25: 146/152 rows\n"}
+,{"stream_name":"stdout","time":737.77771432,"data":"[   121s] encoded TIMIT_12_1 shift 30 even 0.25: 465/474 rows\n"}
+,{"stream_name":"stdout","time":748.138123838,"data":"[   131s] encoded TIMIT_13_1 shift 30 even 0.25: 487/487 rows\n"}
+,{"stream_name":"stdout","time":758.775956919,"data":"[   142s] encoded TIMIT_14_1 shift 30 even 0.25: 502/518 rows\n"}
+,{"stream_name":"stdout","time":773.287584393,"data":"[   157s] encoded MOCHATIMIT_2_1 shift -30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":779.588503874,"data":"[   163s] encoded Sherlock1_11_2 shift -30 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":782.746077568,"data":"[   166s] encoded Sherlock1_12_2 shift -30 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":792.247223699,"data":"[   176s] encoded TIMIT_12_1 shift -30 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":801.97639835,"data":"[   185s] encoded TIMIT_13_1 shift -30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":812.317185304,"data":"[   196s] encoded TIMIT_14_1 shift -30 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":817.775425196,"data":"[   201s] encoded MOCHATIMIT_2_1 shift 60 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":823.798974394,"data":"[   207s] encoded Sherlock1_11_2 shift 60 even None: 279/296 rows\n"}
+,{"stream_name":"stdout","time":826.726009287,"data":"[   210s] encoded Sherlock1_12_2 shift 60 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":836.412334946,"data":"[   220s] encoded TIMIT_12_1 shift 60 even None: 457/474 rows\n"}
+,{"stream_name":"stdout","time":846.430920582,"data":"[   230s] encoded TIMIT_13_1 shift 60 even None: 468/487 rows\n"}
+,{"stream_name":"stdout","time":856.914800046,"data":"[   240s] encoded TIMIT_14_1 shift 60 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":862.451114784,"data":"[   246s] encoded MOCHATIMIT_2_1 shift 120 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":868.34551404,"data":"[   252s] encoded Sherlock1_11_2 shift 120 even None: 274/296 rows\n"}
+,{"stream_name":"stdout","time":871.588019684,"data":"[   255s] encoded Sherlock1_12_2 shift 120 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":881.009846546,"data":"[   264s] encoded TIMIT_12_1 shift 120 even None: 443/474 rows\n"}
+,{"stream_name":"stdout","time":890.83734054,"data":"[   274s] encoded TIMIT_13_1 shift 120 even None: 463/487 rows\n"}
+,{"stream_name":"stdout","time":900.87158519,"data":"[   284s] encoded TIMIT_14_1 shift 120 even None: 476/518 rows\n"}
+,{"stream_name":"stdout","time":904.833270134,"data":"[   288s] readouts done\n"}
+,{"stream_name":"stdout","time":910.160249294,"data":"[   293s] test 'native (sanity)': swapped 0.000\n"}
+,{"stream_name":"stdout","time":915.635003833,"data":"[   299s] test 'same-word swap': swapped 0.960\n"}
+,{"stream_name":"stdout","time":921.087442211,"data":"[   304s] test 'different-word swap': swapped 1.000\n"}
+,{"stream_name":"stdout","time":926.576860459,"data":"[   310s] test 'neighbours -\u003e same words elsewhere': swapped 0.529\n"}
+,{"stream_name":"stdout","time":932.147288522,"data":"[   315s] test 'neighbours -\u003e random words': swapped 1.000\n"}
+,{"stream_name":"stdout","time":933.121826682,"data":"\n"}
+,{"stream_name":"stdout","time":933.121857151,"data":"== TIMIT: 417 scored rows, 188 sentences\n"}
+,{"stream_name":"stdout","time":933.1218634,"data":"  no MEG: text-bigram HMM                              0.2088  [0.1558, 0.2423]\n"}
+,{"stream_name":"stdout","time":933.121869525,"data":"  no MEG: HMM + onset-gap durations                    0.4341  [0.3657, 0.4883]\n"}
+,{"stream_name":"stdout","time":933.121874959,"data":"  ctx stage, all-zero MEG (position+length only)       0.3213  [0.2644, 0.3837]\n"}
+,{"stream_name":"stdout","time":933.121879998,"data":"  ctx stage, every window from another sentence        0.2211  [0.1690, 0.2785]\n"}
+,{"stream_name":"stdout","time":933.121884905,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2513  [0.2017, 0.3082]\n"}
+,{"stream_name":"stdout","time":933.121889804,"data":"  ctx stage, MEG +30 s, real onset spacing             0.5220  [0.4590, 0.5886]\n"}
+,{"stream_name":"stdout","time":933.121894803,"data":"  A: own window alone, MEG +30 s                       0.2269  [0.1873, 0.2805]\n"}
+,{"stream_name":"stdout","time":933.121899514,"data":"  A: own window alone (ctx stage, 1 word)              0.3575  [0.2986, 0.4174]\n"}
+,{"stream_name":"stdout","time":933.121903983,"data":"  B: ctx stage, real MEG                               0.6244  [0.5564, 0.6855]\n"}
+,{"stream_name":"stdout","time":933.121907308,"data":"  C: B + HMM, MEG +30 s                                0.5883  [0.5176, 0.6420]\n"}
+,{"stream_name":"stdout","time":933.121910443,"data":"  C: B + HMM (final A member)                          0.6056  [0.5297, 0.6739]\n"}
+,{"stream_name":"stdout","time":933.121913541,"data":"  ctx stage, MEG -30 s                                 0.5145  [0.4433, 0.5779]\n"}
+,{"stream_name":"stdout","time":933.121916665,"data":"  A: own window alone, MEG -30 s                       0.2121  [0.1703, 0.2556]\n"}
+,{"stream_name":"stdout","time":933.121919733,"data":"  ctx stage, MEG +60 s                                 0.5185  [0.4394, 0.5853]\n"}
+,{"stream_name":"stdout","time":933.121922813,"data":"  A: own window alone, MEG +60 s                       0.2396  [0.2048, 0.2893]\n"}
+,{"stream_name":"stdout","time":933.121925877,"data":"  ctx stage, MEG +120 s                                0.4872  [0.4281, 0.5499]\n"}
+,{"stream_name":"stdout","time":933.121928993,"data":"  A: own window alone, MEG +120 s                      0.1847  [0.1559, 0.2321]\n"}
+,{"stream_name":"stdout","time":933.121933054,"data":"  B | native (sanity)                                  0.6244  [0.5564, 0.6855]\n"}
+,{"stream_name":"stdout","time":933.121937805,"data":"  C | native (sanity)                                  0.6056  [0.5297, 0.6739]\n"}
+,{"stream_name":"stdout","time":933.121942774,"data":"  B | same-word swap                                   0.4087  [0.3444, 0.4534]\n"}
+,{"stream_name":"stdout","time":933.12194802,"data":"  C | same-word swap                                   0.4176  [0.3444, 0.4661]\n"}
+,{"stream_name":"stdout","time":933.121953111,"data":"  B | different-word swap                              0.2726  [0.2228, 0.3357]\n"}
+,{"stream_name":"stdout","time":933.121973317,"data":"  C | different-word swap                              0.2744  [0.2224, 0.3346]\n"}
+,{"stream_name":"stdout","time":933.121977837,"data":"  B | neighbours -\u003e same words elsewhere               0.4507  [0.3861, 0.5165]\n"}
+,{"stream_name":"stdout","time":933.121982124,"data":"  C | neighbours -\u003e same words elsewhere               0.4594  [0.3962, 0.5219]\n"}
+,{"stream_name":"stdout","time":933.122011385,"data":"  B | neighbours -\u003e random words                       0.3081  [0.2551, 0.3706]\n"}
+,{"stream_name":"stdout","time":933.122028588,"data":"  C | neighbours -\u003e random words                       0.3057  [0.2439, 0.3542]\n"}
+,{"stream_name":"stdout","time":933.122033014,"data":"  Δ B - A (context gain)                                       +0.2648  [+0.1949, +0.3352]\n"}
+,{"stream_name":"stdout","time":933.122037515,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1220  [+0.0427, +0.2065]\n"}
+,{"stream_name":"stdout","time":933.122041377,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.0980  [+0.0130, +0.1814]\n"}
+,{"stream_name":"stdout","time":933.122045063,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.2668  [+0.1987, +0.3396]\n"}
+,{"stream_name":"stdout","time":933.122048487,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0664  [-0.1475, +0.0069]\n"}
+,{"stream_name":"stdout","time":933.12205208,"data":"  Δ B random windows - B zero-MEG                              -0.0973  [-0.1773, -0.0144]\n"}
+,{"stream_name":"stdout","time":933.122055568,"data":"  Δ B zero-MEG - text HMM                                      +0.1218  [+0.0463, +0.2010]\n"}
+,{"stream_name":"stdout","time":933.122059304,"data":"  Δ C - B                                                      -0.0198  [-0.0752, +0.0334]\n"}
+,{"stream_name":"stdout","time":933.122062675,"data":"  Δ C - timing HMM                                             +0.1725  [+0.0855, +0.2490]\n"}
+,{"stream_name":"stdout","time":933.122066099,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.1220697,"data":"  Δ B | same-word swap - B                                     -0.2228  [-0.3005, -0.1434]\n"}
+,{"stream_name":"stdout","time":933.122073145,"data":"  Δ B | different-word swap - B                                -0.3430  [-0.4100, -0.2731]\n"}
+,{"stream_name":"stdout","time":933.122076651,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.1719  [-0.2466, -0.0993]\n"}
+,{"stream_name":"stdout","time":933.122080487,"data":"  Δ B | neighbours -\u003e random words - B                         -0.3083  [-0.3731, -0.2447]\n"}
+,{"stream_name":"stdout","time":933.122084169,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.122087318,"data":"  Δ C | same-word swap - C                                     -0.1966  [-0.2879, -0.1068]\n"}
+,{"stream_name":"stdout","time":933.122091749,"data":"  Δ C | different-word swap - C                                -0.3231  [-0.4001, -0.2445]\n"}
+,{"stream_name":"stdout","time":933.122095092,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.1423  [-0.2149, -0.0664]\n"}
+,{"stream_name":"stdout","time":933.122098806,"data":"  Δ C | neighbours -\u003e random words - C                         -0.3026  [-0.3862, -0.2205]\n"}
+,{"stream_name":"stdout","time":933.122102888,"data":"  Δ B - B -30 s                                                +0.1111  [+0.0382, +0.1809]\n"}
+,{"stream_name":"stdout","time":933.12211747,"data":"  Δ A - A -30 s                                                +0.1435  [+0.0836, +0.2072]\n"}
+,{"stream_name":"stdout","time":933.122121315,"data":"  Δ B - B +60 s                                                +0.1087  [+0.0435, +0.1798]\n"}
+,{"stream_name":"stdout","time":933.122125218,"data":"  Δ A - A +60 s                                                +0.1090  [+0.0325, +0.1803]\n"}
+,{"stream_name":"stdout","time":933.122128883,"data":"  Δ B - B +120 s                                               +0.1320  [+0.0486, +0.2067]\n"}
+,{"stream_name":"stdout","time":933.122132162,"data":"  Δ A - A +120 s                                               +0.1628  [+0.0930, +0.2338]\n"}
+,{"stream_name":"stdout","time":933.122135643,"data":"\n"}
+,{"stream_name":"stdout","time":933.122139283,"data":"== MOCHA: 21 scored rows, 12 sentences\n"}
+,{"stream_name":"stdout","time":933.12217476,"data":"  no MEG: text-bigram HMM                              0.2308  [0.1111, 0.3750]\n"}
+,{"stream_name":"stdout","time":933.122178653,"data":"  no MEG: HMM + onset-gap durations                    0.2692  [0.1111, 0.3500]\n"}
+,{"stream_name":"stdout","time":933.122182977,"data":"  ctx stage, all-zero MEG (position+length only)       0.4744  [0.3253, 0.6400]\n"}
+,{"stream_name":"stdout","time":933.122187169,"data":"  ctx stage, every window from another sentence        0.4423  [0.2186, 0.5876]\n"}
+,{"stream_name":"stdout","time":933.122190972,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2179  [0.1250, 0.3750]\n"}
+,{"stream_name":"stdout","time":933.122194848,"data":"  ctx stage, MEG +30 s, real onset spacing             0.5321  [0.3562, 0.7715]\n"}
+,{"stream_name":"stdout","time":933.122198397,"data":"  A: own window alone, MEG +30 s                       0.3077  [0.1667, 0.5000]\n"}
+,{"stream_name":"stdout","time":933.122202097,"data":"  A: own window alone (ctx stage, 1 word)              0.8141  [0.6624, 0.9091]\n"}
+,{"stream_name":"stdout","time":933.122205908,"data":"  B: ctx stage, real MEG                               0.9615  [0.8750, 1.0000]\n"}
+,{"stream_name":"stdout","time":933.122209353,"data":"  C: B + HMM, MEG +30 s                                0.6090  [0.4581, 0.7801]\n"}
+,{"stream_name":"stdout","time":933.122213617,"data":"  C: B + HMM (final A member)                          0.9551  [0.9000, 1.0000]\n"}
+,{"stream_name":"stdout","time":933.122217258,"data":"  ctx stage, MEG -30 s                                 0.7436  [0.6000, 0.8889]\n"}
+,{"stream_name":"stdout","time":933.122220862,"data":"  A: own window alone, MEG -30 s                       0.4231  [0.2331, 0.5717]\n"}
+,{"stream_name":"stdout","time":933.122224764,"data":"  ctx stage, MEG +60 s                                 0.7885  [0.6389, 0.9084]\n"}
+,{"stream_name":"stdout","time":933.122228413,"data":"  A: own window alone, MEG +60 s                       0.3269  [0.1363, 0.4890]\n"}
+,{"stream_name":"stdout","time":933.122232569,"data":"  ctx stage, MEG +120 s                                0.6410  [0.4444, 0.7778]\n"}
+,{"stream_name":"stdout","time":933.122236625,"data":"  A: own window alone, MEG +120 s                      0.1795  [0.1000, 0.2857]\n"}
+,{"stream_name":"stdout","time":933.122240717,"data":"  B | native (sanity)                                  0.9615  [0.8750, 1.0000]\n"}
+,{"stream_name":"stdout","time":933.122244312,"data":"  C | native (sanity)                                  0.9551  [0.9000, 1.0000]\n"}
+,{"stream_name":"stdout","time":933.122247701,"data":"  B | same-word swap                                   0.8205  [0.6646, 0.9084]\n"}
+,{"stream_name":"stdout","time":933.122252788,"data":"  C | same-word swap                                   0.7179  [0.5417, 0.7778]\n"}
+,{"stream_name":"stdout","time":933.122266737,"data":"  B | different-word swap                              0.3526  [0.1667, 0.4900]\n"}
+,{"stream_name":"stdout","time":933.122270545,"data":"  C | different-word swap                              0.1923  [0.0000, 0.2857]\n"}
+,{"stream_name":"stdout","time":933.122274486,"data":"  B | neighbours -\u003e same words elsewhere               0.8333  [0.6944, 0.9444]\n"}
+,{"stream_name":"stdout","time":933.122278316,"data":"  C | neighbours -\u003e same words elsewhere               0.8141  [0.6389, 0.9545]\n"}
+,{"stream_name":"stdout","time":933.122281846,"data":"  B | neighbours -\u003e random words                       0.3333  [0.1582, 0.5185]\n"}
+,{"stream_name":"stdout","time":933.122286363,"data":"  C | neighbours -\u003e random words                       0.3526  [0.1363, 0.5917]\n"}
+,{"stream_name":"stdout","time":933.122290265,"data":"  Δ B - A (context gain)                                       +0.1629  [+0.0417, +0.3000]\n"}
+,{"stream_name":"stdout","time":933.122294173,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.4643  [+0.2866, +0.6191]\n"}
+,{"stream_name":"stdout","time":933.122297769,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.4052  [+0.1786, +0.6021]\n"}
+,{"stream_name":"stdout","time":933.122301422,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.3044  [+0.0999, +0.5139]\n"}
+,{"stream_name":"stdout","time":933.122304669,"data":"  Δ B +30 s even - B zero-MEG                                  -0.2295  [-0.3417, -0.0815]\n"}
+,{"stream_name":"stdout","time":933.122308328,"data":"  Δ B random windows - B zero-MEG                              -0.0664  [-0.3283, +0.1528]\n"}
+,{"stream_name":"stdout","time":933.122311729,"data":"  Δ B zero-MEG - text HMM                                      +0.2240  [+0.0535, +0.4000]\n"}
+,{"stream_name":"stdout","time":933.122315386,"data":"  Δ C - B                                                      -0.0016  [-0.0972, +0.1000]\n"}
+,{"stream_name":"stdout","time":933.122318823,"data":"  Δ C - timing HMM                                             +0.7092  [+0.5682, +0.8667]\n"}
+,{"stream_name":"stdout","time":933.122322311,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.122325842,"data":"  Δ B | same-word swap - B                                     -0.1684  [-0.2381, -0.0750]\n"}
+,{"stream_name":"stdout","time":933.122329344,"data":"  Δ B | different-word swap - B                                -0.6180  [-0.7917, -0.4455]\n"}
+,{"stream_name":"stdout","time":933.12233291,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.1342  [-0.2500, -0.0455]\n"}
+,{"stream_name":"stdout","time":933.122336341,"data":"  Δ B | neighbours -\u003e random words - B                         -0.6245  [-0.7819, -0.4286]\n"}
+,{"stream_name":"stdout","time":933.122339908,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.12234344,"data":"  Δ C | same-word swap - C                                     -0.2879  [-0.3969, -0.1776]\n"}
+,{"stream_name":"stdout","time":933.122347056,"data":"  Δ C | different-word swap - C                                -0.7746  [-0.9125, -0.6592]\n"}
+,{"stream_name":"stdout","time":933.12235046,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.1524  [-0.3333, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.122354381,"data":"  Δ C | neighbours -\u003e random words - C                         -0.5969  [-0.8056, -0.3699]\n"}
+,{"stream_name":"stdout","time":933.122361488,"data":"  Δ B - B -30 s                                                +0.2177  [+0.0000, +0.4000]\n"}
+,{"stream_name":"stdout","time":933.12236531,"data":"  Δ A - A -30 s                                                +0.3795  [+0.1167, +0.6111]\n"}
+,{"stream_name":"stdout","time":933.122368659,"data":"  Δ B - B +60 s                                                +0.1796  [+0.0250, +0.3333]\n"}
+,{"stream_name":"stdout","time":933.122372452,"data":"  Δ A - A +60 s                                                +0.4747  [+0.2059, +0.7222]\n"}
+,{"stream_name":"stdout","time":933.122376021,"data":"  Δ B - B +120 s                                               +0.3357  [+0.1667, +0.5186]\n"}
+,{"stream_name":"stdout","time":933.122379437,"data":"  Δ A - A +120 s                                               +0.5988  [+0.4300, +0.7501]\n"}
+,{"stream_name":"stdout","time":933.122383641,"data":"\n"}
+,{"stream_name":"stdout","time":933.122387177,"data":"== Sherlock: 149 scored rows, 55 sentences\n"}
+,{"stream_name":"stdout","time":933.122390554,"data":"  no MEG: text-bigram HMM                              0.1205  [0.0404, 0.1667]\n"}
+,{"stream_name":"stdout","time":933.122394062,"data":"  no MEG: HMM + onset-gap durations                    0.4996  [0.3721, 0.5454]\n"}
+,{"stream_name":"stdout","time":933.122397753,"data":"  ctx stage, all-zero MEG (position+length only)       0.4751  [0.3785, 0.5823]\n"}
+,{"stream_name":"stdout","time":933.122401194,"data":"  ctx stage, every window from another sentence        0.2708  [0.1906, 0.3265]\n"}
+,{"stream_name":"stdout","time":933.122404649,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.3617  [0.2724, 0.4298]\n"}
+,{"stream_name":"stdout","time":933.122408324,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6593  [0.6072, 0.7515]\n"}
+,{"stream_name":"stdout","time":933.122411755,"data":"  A: own window alone, MEG +30 s                       0.2614  [0.2256, 0.3621]\n"}
+,{"stream_name":"stdout","time":933.122415303,"data":"  A: own window alone (ctx stage, 1 word)              0.4129  [0.3625, 0.5526]\n"}
+,{"stream_name":"stdout","time":933.122418675,"data":"  B: ctx stage, real MEG                               0.7498  [0.6821, 0.8512]\n"}
+,{"stream_name":"stdout","time":933.122422464,"data":"  C: B + HMM, MEG +30 s                                0.6331  [0.5560, 0.7237]\n"}
+,{"stream_name":"stdout","time":933.122426518,"data":"  C: B + HMM (final A member)                          0.7488  [0.6866, 0.8359]\n"}
+,{"stream_name":"stdout","time":933.122429863,"data":"  ctx stage, MEG -30 s                                 0.6197  [0.5515, 0.7173]\n"}
+,{"stream_name":"stdout","time":933.122433157,"data":"  A: own window alone, MEG -30 s                       0.2268  [0.1832, 0.3383]\n"}
+,{"stream_name":"stdout","time":933.122436901,"data":"  ctx stage, MEG +60 s                                 0.5227  [0.4597, 0.6446]\n"}
+,{"stream_name":"stdout","time":933.122440658,"data":"  A: own window alone, MEG +60 s                       0.2641  [0.2087, 0.3529]\n"}
+,{"stream_name":"stdout","time":933.122444143,"data":"  ctx stage, MEG +120 s                                0.5296  [0.4636, 0.6321]\n"}
+,{"stream_name":"stdout","time":933.122447653,"data":"  A: own window alone, MEG +120 s                      0.2014  [0.1553, 0.2698]\n"}
+,{"stream_name":"stdout","time":933.122451042,"data":"  B | native (sanity)                                  0.7498  [0.6821, 0.8512]\n"}
+,{"stream_name":"stdout","time":933.122454441,"data":"  C | native (sanity)                                  0.7488  [0.6866, 0.8359]\n"}
+,{"stream_name":"stdout","time":933.122457764,"data":"  B | same-word swap                                   0.4417  [0.3164, 0.4922]\n"}
+,{"stream_name":"stdout","time":933.122465123,"data":"  C | same-word swap                                   0.4118  [0.2924, 0.4554]\n"}
+,{"stream_name":"stdout","time":933.122468594,"data":"  B | different-word swap                              0.3145  [0.2182, 0.3860]\n"}
+,{"stream_name":"stdout","time":933.122471971,"data":"  C | different-word swap                              0.3107  [0.2125, 0.3885]\n"}
+,{"stream_name":"stdout","time":933.122475421,"data":"  B | neighbours -\u003e same words elsewhere               0.4361  [0.3488, 0.5370]\n"}
+,{"stream_name":"stdout","time":933.122479249,"data":"  C | neighbours -\u003e same words elsewhere               0.4115  [0.3360, 0.4950]\n"}
+,{"stream_name":"stdout","time":933.122483093,"data":"  B | neighbours -\u003e random words                       0.2930  [0.2002, 0.3652]\n"}
+,{"stream_name":"stdout","time":933.122486557,"data":"  C | neighbours -\u003e random words                       0.2276  [0.1613, 0.2984]\n"}
+,{"stream_name":"stdout","time":933.122489806,"data":"  Δ B - A (context gain)                                       +0.3105  [+0.1973, +0.4141]\n"}
+,{"stream_name":"stdout","time":933.122493246,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1593  [+0.0462, +0.2681]\n"}
+,{"stream_name":"stdout","time":933.122496663,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.0898  [-0.0013, +0.1873]\n"}
+,{"stream_name":"stdout","time":933.122500466,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.3267  [+0.2313, +0.4282]\n"}
+,{"stream_name":"stdout","time":933.12250409,"data":"  Δ B +30 s even - B zero-MEG                                  -0.1341  [-0.2392, -0.0383]\n"}
+,{"stream_name":"stdout","time":933.122508097,"data":"  Δ B random windows - B zero-MEG                              -0.2219  [-0.3162, -0.1271]\n"}
+,{"stream_name":"stdout","time":933.122511749,"data":"  Δ B zero-MEG - text HMM                                      +0.3749  [+0.2509, +0.5007]\n"}
+,{"stream_name":"stdout","time":933.12251518,"data":"  Δ C - B                                                      -0.0012  [-0.0531, +0.0534]\n"}
+,{"stream_name":"stdout","time":933.122519057,"data":"  Δ C - timing HMM                                             +0.2989  [+0.2153, +0.3927]\n"}
+,{"stream_name":"stdout","time":933.122523102,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.122526889,"data":"  Δ B | same-word swap - B                                     -0.3559  [-0.4417, -0.2766]\n"}
+,{"stream_name":"stdout","time":933.122531145,"data":"  Δ B | different-word swap - B                                -0.4595  [-0.5676, -0.3597]\n"}
+,{"stream_name":"stdout","time":933.122535719,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.3226  [-0.4249, -0.2152]\n"}
+,{"stream_name":"stdout","time":933.122539932,"data":"  Δ B | neighbours -\u003e random words - B                         -0.4793  [-0.5958, -0.3695]\n"}
+,{"stream_name":"stdout","time":933.122544044,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.122548068,"data":"  Δ C | same-word swap - C                                     -0.3875  [-0.4774, -0.3017]\n"}
+,{"stream_name":"stdout","time":933.122551742,"data":"  Δ C | different-word swap - C                                -0.4612  [-0.5613, -0.3648]\n"}
+,{"stream_name":"stdout","time":933.122555666,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.3483  [-0.4445, -0.2479]\n"}
+,{"stream_name":"stdout","time":933.122559448,"data":"  Δ C | neighbours -\u003e random words - C                         -0.5351  [-0.6321, -0.4313]\n"}
+,{"stream_name":"stdout","time":933.12256625,"data":"  Δ B - B -30 s                                                +0.1312  [+0.0349, +0.2185]\n"}
+,{"stream_name":"stdout","time":933.122569923,"data":"  Δ A - A -30 s                                                +0.1979  [+0.0866, +0.3157]\n"}
+,{"stream_name":"stdout","time":933.122573159,"data":"  Δ B - B +60 s                                                +0.2173  [+0.1105, +0.3261]\n"}
+,{"stream_name":"stdout","time":933.12257676,"data":"  Δ A - A +60 s                                                +0.1739  [+0.0713, +0.2879]\n"}
+,{"stream_name":"stdout","time":933.122580918,"data":"  Δ B - B +120 s                                               +0.2182  [+0.1090, +0.3259]\n"}
+,{"stream_name":"stdout","time":933.122583997,"data":"  Δ A - A +120 s                                               +0.2398  [+0.1379, +0.3494]\n"}
+,{"stream_name":"stdout","time":933.122587786,"data":"\n"}
+,{"stream_name":"stdout","time":933.122591105,"data":"== all: 587 scored rows, 255 sentences\n"}
+,{"stream_name":"stdout","time":933.122594516,"data":"  no MEG: text-bigram HMM                              0.2413  [0.1709, 0.2616]\n"}
+,{"stream_name":"stdout","time":933.122598567,"data":"  no MEG: HMM + onset-gap durations                    0.4877  [0.4110, 0.5209]\n"}
+,{"stream_name":"stdout","time":933.122602465,"data":"  ctx stage, all-zero MEG (position+length only)       0.3477  [0.3061, 0.4086]\n"}
+,{"stream_name":"stdout","time":933.122606,"data":"  ctx stage, every window from another sentence        0.2283  [0.1857, 0.2869]\n"}
+,{"stream_name":"stdout","time":933.122609747,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2630  [0.2285, 0.3213]\n"}
+,{"stream_name":"stdout","time":933.122612879,"data":"  ctx stage, MEG +30 s, real onset spacing             0.5519  [0.4977, 0.6086]\n"}
+,{"stream_name":"stdout","time":933.122616325,"data":"  A: own window alone, MEG +30 s                       0.2197  [0.1943, 0.2658]\n"}
+,{"stream_name":"stdout","time":933.122619618,"data":"  A: own window alone (ctx stage, 1 word)              0.3593  [0.3249, 0.4224]\n"}
+,{"stream_name":"stdout","time":933.122623331,"data":"  B: ctx stage, real MEG                               0.6832  [0.6173, 0.7269]\n"}
+,{"stream_name":"stdout","time":933.122628356,"data":"  C: B + HMM, MEG +30 s                                0.6075  [0.5449, 0.6548]\n"}
+,{"stream_name":"stdout","time":933.12263225,"data":"  C: B + HMM (final A member)                          0.6762  [0.6058, 0.7215]\n"}
+,{"stream_name":"stdout","time":933.122635614,"data":"  ctx stage, MEG -30 s                                 0.5324  [0.4776, 0.5944]\n"}
+,{"stream_name":"stdout","time":933.122639287,"data":"  A: own window alone, MEG -30 s                       0.1972  [0.1724, 0.2438]\n"}
+,{"stream_name":"stdout","time":933.122643114,"data":"  ctx stage, MEG +60 s                                 0.5340  [0.4658, 0.5844]\n"}
+,{"stream_name":"stdout","time":933.122646642,"data":"  A: own window alone, MEG +60 s                       0.2178  [0.1917, 0.2681]\n"}
+,{"stream_name":"stdout","time":933.122650074,"data":"  ctx stage, MEG +120 s                                0.4997  [0.4469, 0.5609]\n"}
+,{"stream_name":"stdout","time":933.122653647,"data":"  A: own window alone, MEG +120 s                      0.1710  [0.1446, 0.2131]\n"}
+,{"stream_name":"stdout","time":933.122657559,"data":"  B | native (sanity)                                  0.6832  [0.6173, 0.7269]\n"}
+,{"stream_name":"stdout","time":933.122661394,"data":"  C | native (sanity)                                  0.6762  [0.6058, 0.7215]\n"}
+,{"stream_name":"stdout","time":933.122677152,"data":"  B | same-word swap                                   0.4484  [0.3749, 0.4814]\n"}
+,{"stream_name":"stdout","time":933.122681037,"data":"  C | same-word swap                                   0.4476  [0.3698, 0.4848]\n"}
+,{"stream_name":"stdout","time":933.122685075,"data":"  B | different-word swap                              0.3433  [0.2681, 0.3845]\n"}
+,{"stream_name":"stdout","time":933.122688841,"data":"  C | different-word swap                              0.3426  [0.2634, 0.3812]\n"}
+,{"stream_name":"stdout","time":933.122692199,"data":"  B | neighbours -\u003e same words elsewhere               0.4476  [0.3967, 0.5139]\n"}
+,{"stream_name":"stdout","time":933.122695718,"data":"  C | neighbours -\u003e same words elsewhere               0.4492  [0.4011, 0.5064]\n"}
+,{"stream_name":"stdout","time":933.122710472,"data":"  B | neighbours -\u003e random words                       0.2954  [0.2607, 0.3528]\n"}
+,{"stream_name":"stdout","time":933.122714023,"data":"  C | neighbours -\u003e random words                       0.2775  [0.2355, 0.3344]\n"}
+,{"stream_name":"stdout","time":933.122717504,"data":"  Δ B - A (context gain)                                       +0.3013  [+0.2378, +0.3586]\n"}
+,{"stream_name":"stdout","time":933.12272103,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1436  [+0.0839, +0.2030]\n"}
+,{"stream_name":"stdout","time":933.122724887,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.1206  [+0.0504, +0.1930]\n"}
+,{"stream_name":"stdout","time":933.122728482,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.2798  [+0.2214, +0.3387]\n"}
+,{"stream_name":"stdout","time":933.122731843,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0809  [-0.1359, -0.0202]\n"}
+,{"stream_name":"stdout","time":933.122739489,"data":"  Δ B random windows - B zero-MEG                              -0.1211  [-0.1878, -0.0555]\n"}
+,{"stream_name":"stdout","time":933.122743248,"data":"  Δ B zero-MEG - text HMM                                      +0.1352  [+0.0645, +0.2153]\n"}
+,{"stream_name":"stdout","time":933.122748542,"data":"  Δ C - B                                                      -0.0089  [-0.0505, +0.0348]\n"}
+,{"stream_name":"stdout","time":933.12275235,"data":"  Δ C - timing HMM                                             +0.1983  [+0.1293, +0.2680]\n"}
+,{"stream_name":"stdout","time":933.122756067,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.12276038,"data":"  Δ B | same-word swap - B                                     -0.2446  [-0.3090, -0.1857]\n"}
+,{"stream_name":"stdout","time":933.122764922,"data":"  Δ B | different-word swap - B                                -0.3463  [-0.4112, -0.2799]\n"}
+,{"stream_name":"stdout","time":933.122768641,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.2203  [-0.2901, -0.1530]\n"}
+,{"stream_name":"stdout","time":933.122772614,"data":"  Δ B | neighbours -\u003e random words - B                         -0.3703  [-0.4329, -0.3115]\n"}
+,{"stream_name":"stdout","time":933.12277625,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":933.122779761,"data":"  Δ C | same-word swap - C                                     -0.2379  [-0.3129, -0.1602]\n"}
+,{"stream_name":"stdout","time":933.122784294,"data":"  Δ C | different-word swap - C                                -0.3404  [-0.4077, -0.2729]\n"}
+,{"stream_name":"stdout","time":933.122787962,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.2105  [-0.2808, -0.1464]\n"}
+,{"stream_name":"stdout","time":933.122795247,"data":"  Δ C | neighbours -\u003e random words - C                         -0.3814  [-0.4530, -0.3028]\n"}
+,{"stream_name":"stdout","time":933.122799216,"data":"  Δ B - B -30 s                                                +0.1387  [+0.0750, +0.2052]\n"}
+,{"stream_name":"stdout","time":933.12280275,"data":"  Δ A - A -30 s                                                +0.1666  [+0.1069, +0.2220]\n"}
+,{"stream_name":"stdout","time":933.122806931,"data":"  Δ B - B +60 s                                                +0.1471  [+0.0889, +0.2091]\n"}
+,{"stream_name":"stdout","time":933.122810635,"data":"  Δ A - A +60 s                                                +0.1455  [+0.0860, +0.2054]\n"}
+,{"stream_name":"stdout","time":933.122814448,"data":"  Δ B - B +120 s                                               +0.1727  [+0.0974, +0.2410]\n"}
+,{"stream_name":"stdout","time":933.122818126,"data":"  Δ A - A +120 s                                               +0.1948  [+0.1314, +0.2572]\n"}
+,{"stream_name":"stdout","time":933.122821906,"data":"\n"}
+,{"stream_name":"stdout","time":933.122825391,"data":"swap coverage {'native (sanity)': 0.0, 'same-word swap': 0.9597, 'different-word swap': 1.0, 'neighbours -\u003e same words elsewhere': 0.5286, 'neighbours -\u003e random words': 1.0} | scored rows dropped by shift 34\n"}
+,{"stream_name":"stdout","time":933.122831351,"data":"[   316s] done\n"}
+,{"stream_name":"stdout","time":943.231817461,"data":"[     9s] validator: 301 sentences, 2019 rows, 621 scored | {'MOCHA': {'sent': 14, 'rows': 92, 'scored': 21}, 'Sherlock': {'sent': 67, 'rows': 448, 'scored': 154}, 'TIMIT': {'sent': 220, 'rows': 1479, 'scored': 446}}\n"}
+,{"stream_name":"stdout","time":943.479528432,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":947.054502509,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":949.584407235,"data":"[    15s] encoded MOCHATIMIT_2_1 shift 0 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":955.928490405,"data":"[    22s] encoded Sherlock1_11_2 shift 0 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":958.95885875,"data":"[    25s] encoded Sherlock1_12_2 shift 0 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":968.994294548,"data":"[    35s] encoded TIMIT_12_1 shift 0 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":979.330049312,"data":"[    45s] encoded TIMIT_13_1 shift 0 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":990.684557773,"data":"[    56s] encoded TIMIT_14_1 shift 0 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":994.709002884,"data":"[    60s] encoded MOCHATIMIT_2_1 shift 30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1000.924521605,"data":"[    67s] encoded Sherlock1_11_2 shift 30 even None: 290/296 rows\n"}
+,{"stream_name":"stdout","time":1004.188704084,"data":"[    70s] encoded Sherlock1_12_2 shift 30 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1014.599761589,"data":"[    80s] encoded TIMIT_12_1 shift 30 even None: 465/474 rows\n"}
+,{"stream_name":"stdout","time":1025.520829883,"data":"[    91s] encoded TIMIT_13_1 shift 30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":1036.712853577,"data":"[   102s] encoded TIMIT_14_1 shift 30 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":1038.330643416,"data":"[   104s] encoded MOCHATIMIT_2_1 shift 30 even 0.25: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1044.615270347,"data":"[   110s] encoded Sherlock1_11_2 shift 30 even 0.25: 290/296 rows\n"}
+,{"stream_name":"stdout","time":1047.789289816,"data":"[   113s] encoded Sherlock1_12_2 shift 30 even 0.25: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1058.238381546,"data":"[   124s] encoded TIMIT_12_1 shift 30 even 0.25: 465/474 rows\n"}
+,{"stream_name":"stdout","time":1069.123038793,"data":"[   135s] encoded TIMIT_13_1 shift 30 even 0.25: 487/487 rows\n"}
+,{"stream_name":"stdout","time":1080.377696809,"data":"[   146s] encoded TIMIT_14_1 shift 30 even 0.25: 502/518 rows\n"}
+,{"stream_name":"stdout","time":1095.317337633,"data":"[   161s] encoded MOCHATIMIT_2_1 shift -30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1101.730996894,"data":"[   167s] encoded Sherlock1_11_2 shift -30 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":1104.903422515,"data":"[   171s] encoded Sherlock1_12_2 shift -30 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":1115.49630173,"data":"[   181s] encoded TIMIT_12_1 shift -30 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":1126.379901117,"data":"[   192s] encoded TIMIT_13_1 shift -30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":1137.8907804,"data":"[   204s] encoded TIMIT_14_1 shift -30 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":1143.666677964,"data":"[   209s] encoded MOCHATIMIT_2_1 shift 60 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1149.691989074,"data":"[   215s] encoded Sherlock1_11_2 shift 60 even None: 279/296 rows\n"}
+,{"stream_name":"stdout","time":1152.879306995,"data":"[   219s] encoded Sherlock1_12_2 shift 60 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1163.084123558,"data":"[   229s] encoded TIMIT_12_1 shift 60 even None: 457/474 rows\n"}
+,{"stream_name":"stdout","time":1173.628338892,"data":"[   239s] encoded TIMIT_13_1 shift 60 even None: 468/487 rows\n"}
+,{"stream_name":"stdout","time":1184.853371022,"data":"[   251s] encoded TIMIT_14_1 shift 60 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":1190.561009399,"data":"[   256s] encoded MOCHATIMIT_2_1 shift 120 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1196.537113746,"data":"[   262s] encoded Sherlock1_11_2 shift 120 even None: 274/296 rows\n"}
+,{"stream_name":"stdout","time":1199.67627584,"data":"[   265s] encoded Sherlock1_12_2 shift 120 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1209.582883009,"data":"[   275s] encoded TIMIT_12_1 shift 120 even None: 443/474 rows\n"}
+,{"stream_name":"stdout","time":1219.961705102,"data":"[   286s] encoded TIMIT_13_1 shift 120 even None: 463/487 rows\n"}
+,{"stream_name":"stdout","time":1230.541111418,"data":"[   296s] encoded TIMIT_14_1 shift 120 even None: 476/518 rows\n"}
+,{"stream_name":"stdout","time":1234.707084042,"data":"[   300s] readouts done\n"}
+,{"stream_name":"stdout","time":1240.179819184,"data":"[   306s] test 'native (sanity)': swapped 0.000\n"}
+,{"stream_name":"stdout","time":1245.715345422,"data":"[   311s] test 'same-word swap': swapped 0.960\n"}
+,{"stream_name":"stdout","time":1251.235776663,"data":"[   317s] test 'different-word swap': swapped 1.000\n"}
+,{"stream_name":"stdout","time":1256.73044288,"data":"[   322s] test 'neighbours -\u003e same words elsewhere': swapped 0.529\n"}
+,{"stream_name":"stdout","time":1262.349809864,"data":"[   328s] test 'neighbours -\u003e random words': swapped 1.000\n"}
+,{"stream_name":"stdout","time":1263.316729098,"data":"\n"}
+,{"stream_name":"stdout","time":1263.316797522,"data":"== TIMIT: 417 scored rows, 188 sentences\n"}
+,{"stream_name":"stdout","time":1263.316805992,"data":"  no MEG: text-bigram HMM                              0.2088  [0.1558, 0.2423]\n"}
+,{"stream_name":"stdout","time":1263.316811682,"data":"  no MEG: HMM + onset-gap durations                    0.4341  [0.3657, 0.4883]\n"}
+,{"stream_name":"stdout","time":1263.316833727,"data":"  ctx stage, all-zero MEG (position+length only)       0.3075  [0.2508, 0.3609]\n"}
+,{"stream_name":"stdout","time":1263.316838195,"data":"  ctx stage, every window from another sentence        0.2168  [0.1715, 0.2730]\n"}
+,{"stream_name":"stdout","time":1263.316842297,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2658  [0.2046, 0.3180]\n"}
+,{"stream_name":"stdout","time":1263.316846115,"data":"  ctx stage, MEG +30 s, real onset spacing             0.5476  [0.4810, 0.6093]\n"}
+,{"stream_name":"stdout","time":1263.316849468,"data":"  A: own window alone, MEG +30 s                       0.1856  [0.1569, 0.2338]\n"}
+,{"stream_name":"stdout","time":1263.31685448,"data":"  A: own window alone (ctx stage, 1 word)              0.3623  [0.3070, 0.4198]\n"}
+,{"stream_name":"stdout","time":1263.316857557,"data":"  B: ctx stage, real MEG                               0.6244  [0.5650, 0.6725]\n"}
+,{"stream_name":"stdout","time":1263.316860126,"data":"  C: B + HMM, MEG +30 s                                0.5659  [0.4990, 0.6262]\n"}
+,{"stream_name":"stdout","time":1263.316862817,"data":"  C: B + HMM (final A member)                          0.6095  [0.5359, 0.6720]\n"}
+,{"stream_name":"stdout","time":1263.316865326,"data":"  ctx stage, MEG -30 s                                 0.5400  [0.4698, 0.5987]\n"}
+,{"stream_name":"stdout","time":1263.316867993,"data":"  A: own window alone, MEG -30 s                       0.2788  [0.2248, 0.3366]\n"}
+,{"stream_name":"stdout","time":1263.316870729,"data":"  ctx stage, MEG +60 s                                 0.4980  [0.4257, 0.5573]\n"}
+,{"stream_name":"stdout","time":1263.316873407,"data":"  A: own window alone, MEG +60 s                       0.1958  [0.1641, 0.2415]\n"}
+,{"stream_name":"stdout","time":1263.31687595,"data":"  ctx stage, MEG +120 s                                0.4884  [0.4179, 0.5553]\n"}
+,{"stream_name":"stdout","time":1263.316878501,"data":"  A: own window alone, MEG +120 s                      0.2043  [0.1686, 0.2633]\n"}
+,{"stream_name":"stdout","time":1263.316881458,"data":"  B | native (sanity)                                  0.6244  [0.5650, 0.6725]\n"}
+,{"stream_name":"stdout","time":1263.316884996,"data":"  C | native (sanity)                                  0.6095  [0.5359, 0.6720]\n"}
+,{"stream_name":"stdout","time":1263.316888898,"data":"  B | same-word swap                                   0.4104  [0.3439, 0.4572]\n"}
+,{"stream_name":"stdout","time":1263.316892622,"data":"  C | same-word swap                                   0.3869  [0.3167, 0.4340]\n"}
+,{"stream_name":"stdout","time":1263.316896581,"data":"  B | different-word swap                              0.2995  [0.2440, 0.3491]\n"}
+,{"stream_name":"stdout","time":1263.316900635,"data":"  C | different-word swap                              0.3265  [0.2694, 0.3717]\n"}
+,{"stream_name":"stdout","time":1263.31690423,"data":"  B | neighbours -\u003e same words elsewhere               0.3894  [0.3371, 0.4520]\n"}
+,{"stream_name":"stdout","time":1263.31690904,"data":"  C | neighbours -\u003e same words elsewhere               0.4199  [0.3614, 0.4783]\n"}
+,{"stream_name":"stdout","time":1263.316914657,"data":"  B | neighbours -\u003e random words                       0.3119  [0.2527, 0.3630]\n"}
+,{"stream_name":"stdout","time":1263.316918967,"data":"  C | neighbours -\u003e random words                       0.3033  [0.2418, 0.3578]\n"}
+,{"stream_name":"stdout","time":1263.316922931,"data":"  Δ B - A (context gain)                                       +0.2542  [+0.1935, +0.3138]\n"}
+,{"stream_name":"stdout","time":1263.316927725,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1695  [+0.1087, +0.2347]\n"}
+,{"stream_name":"stdout","time":1263.316937763,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.0735  [+0.0037, +0.1420]\n"}
+,{"stream_name":"stdout","time":1263.316941853,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.2820  [+0.2153, +0.3474]\n"}
+,{"stream_name":"stdout","time":1263.316945796,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0439  [-0.1298, +0.0454]\n"}
+,{"stream_name":"stdout","time":1263.316949819,"data":"  Δ B random windows - B zero-MEG                              -0.0849  [-0.1580, -0.0055]\n"}
+,{"stream_name":"stdout","time":1263.316953885,"data":"  Δ B zero-MEG - text HMM                                      +0.1056  [+0.0310, +0.1778]\n"}
+,{"stream_name":"stdout","time":1263.316958093,"data":"  Δ C - B                                                      -0.0136  [-0.0753, +0.0467]\n"}
+,{"stream_name":"stdout","time":1263.316962409,"data":"  Δ C - timing HMM                                             +0.1757  [+0.0938, +0.2509]\n"}
+,{"stream_name":"stdout","time":1263.316966568,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.316970138,"data":"  Δ B | same-word swap - B                                     -0.2167  [-0.2746, -0.1604]\n"}
+,{"stream_name":"stdout","time":1263.316972685,"data":"  Δ B | different-word swap - B                                -0.3190  [-0.3846, -0.2565]\n"}
+,{"stream_name":"stdout","time":1263.31697516,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.2255  [-0.2843, -0.1659]\n"}
+,{"stream_name":"stdout","time":1263.316977742,"data":"  Δ B | neighbours -\u003e random words - B                         -0.3110  [-0.3779, -0.2365]\n"}
+,{"stream_name":"stdout","time":1263.316980245,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.316983076,"data":"  Δ C | same-word swap - C                                     -0.2278  [-0.2925, -0.1683]\n"}
+,{"stream_name":"stdout","time":1263.316987239,"data":"  Δ C | different-word swap - C                                -0.2828  [-0.3534, -0.2073]\n"}
+,{"stream_name":"stdout","time":1263.316991047,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.1835  [-0.2580, -0.1110]\n"}
+,{"stream_name":"stdout","time":1263.316995052,"data":"  Δ C | neighbours -\u003e random words - C                         -0.3066  [-0.3951, -0.2185]\n"}
+,{"stream_name":"stdout","time":1263.316999016,"data":"  Δ B - B -30 s                                                +0.0826  [+0.0112, +0.1559]\n"}
+,{"stream_name":"stdout","time":1263.317003843,"data":"  Δ A - A -30 s                                                +0.0862  [+0.0126, +0.1552]\n"}
+,{"stream_name":"stdout","time":1263.317007987,"data":"  Δ B - B +60 s                                                +0.1270  [+0.0588, +0.1924]\n"}
+,{"stream_name":"stdout","time":1263.317012005,"data":"  Δ A - A +60 s                                                +0.1605  [+0.0969, +0.2262]\n"}
+,{"stream_name":"stdout","time":1263.317016283,"data":"  Δ B - B +120 s                                               +0.1323  [+0.0530, +0.2077]\n"}
+,{"stream_name":"stdout","time":1263.317020454,"data":"  Δ A - A +120 s                                               +0.1514  [+0.0787, +0.2200]\n"}
+,{"stream_name":"stdout","time":1263.31702442,"data":"\n"}
+,{"stream_name":"stdout","time":1263.317028076,"data":"== MOCHA: 21 scored rows, 12 sentences\n"}
+,{"stream_name":"stdout","time":1263.317031885,"data":"  no MEG: text-bigram HMM                              0.2308  [0.1111, 0.3750]\n"}
+,{"stream_name":"stdout","time":1263.317040013,"data":"  no MEG: HMM + onset-gap durations                    0.2692  [0.1111, 0.3500]\n"}
+,{"stream_name":"stdout","time":1263.317045202,"data":"  ctx stage, all-zero MEG (position+length only)       0.3333  [0.1667, 0.4889]\n"}
+,{"stream_name":"stdout","time":1263.317049006,"data":"  ctx stage, every window from another sentence        0.2756  [0.0713, 0.4500]\n"}
+,{"stream_name":"stdout","time":1263.31705313,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.1731  [0.0370, 0.3254]\n"}
+,{"stream_name":"stdout","time":1263.317057052,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6026  [0.4444, 0.8000]\n"}
+,{"stream_name":"stdout","time":1263.317061056,"data":"  A: own window alone, MEG +30 s                       0.3077  [0.2000, 0.4538]\n"}
+,{"stream_name":"stdout","time":1263.317064949,"data":"  A: own window alone (ctx stage, 1 word)              0.5641  [0.3922, 0.7408]\n"}
+,{"stream_name":"stdout","time":1263.317068939,"data":"  B: ctx stage, real MEG                               0.8718  [0.7778, 1.0000]\n"}
+,{"stream_name":"stdout","time":1263.3170727,"data":"  C: B + HMM, MEG +30 s                                0.4808  [0.2812, 0.6858]\n"}
+,{"stream_name":"stdout","time":1263.317075223,"data":"  C: B + HMM (final A member)                          0.7821  [0.6667, 0.9583]\n"}
+,{"stream_name":"stdout","time":1263.31707858,"data":"  ctx stage, MEG -30 s                                 0.8718  [0.7778, 1.0000]\n"}
+,{"stream_name":"stdout","time":1263.317082874,"data":"  A: own window alone, MEG -30 s                       0.3462  [0.2222, 0.5000]\n"}
+,{"stream_name":"stdout","time":1263.317086923,"data":"  ctx stage, MEG +60 s                                 0.6346  [0.5185, 0.7879]\n"}
+,{"stream_name":"stdout","time":1263.317090476,"data":"  A: own window alone, MEG +60 s                       0.1346  [0.0217, 0.2383]\n"}
+,{"stream_name":"stdout","time":1263.317094625,"data":"  ctx stage, MEG +120 s                                0.6538  [0.5500, 0.8000]\n"}
+,{"stream_name":"stdout","time":1263.317098639,"data":"  A: own window alone, MEG +120 s                      0.3654  [0.1777, 0.5000]\n"}
+,{"stream_name":"stdout","time":1263.317102639,"data":"  B | native (sanity)                                  0.8718  [0.7778, 1.0000]\n"}
+,{"stream_name":"stdout","time":1263.317106565,"data":"  C | native (sanity)                                  0.7821  [0.6667, 0.9583]\n"}
+,{"stream_name":"stdout","time":1263.317110385,"data":"  B | same-word swap                                   0.7564  [0.5909, 0.8929]\n"}
+,{"stream_name":"stdout","time":1263.317115256,"data":"  C | same-word swap                                   0.7179  [0.5750, 0.8815]\n"}
+,{"stream_name":"stdout","time":1263.317119063,"data":"  B | different-word swap                              0.1923  [0.0625, 0.3667]\n"}
+,{"stream_name":"stdout","time":1263.317122683,"data":"  C | different-word swap                              0.1731  [0.0370, 0.3000]\n"}
+,{"stream_name":"stdout","time":1263.31712645,"data":"  B | neighbours -\u003e same words elsewhere               0.6923  [0.5556, 0.8182]\n"}
+,{"stream_name":"stdout","time":1263.317130486,"data":"  C | neighbours -\u003e same words elsewhere               0.7179  [0.5237, 0.8889]\n"}
+,{"stream_name":"stdout","time":1263.317134376,"data":"  B | neighbours -\u003e random words                       0.3333  [0.1500, 0.5433]\n"}
+,{"stream_name":"stdout","time":1263.317138304,"data":"  C | neighbours -\u003e random words                       0.3333  [0.1020, 0.5801]\n"}
+,{"stream_name":"stdout","time":1263.317165867,"data":"  Δ B - A (context gain)                                       +0.3176  [+0.1500, +0.5000]\n"}
+,{"stream_name":"stdout","time":1263.317184747,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.2388  [+0.0417, +0.4444]\n"}
+,{"stream_name":"stdout","time":1263.317188933,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.2710  [+0.1000, +0.4444]\n"}
+,{"stream_name":"stdout","time":1263.31719293,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.4228  [+0.1942, +0.6857]\n"}
+,{"stream_name":"stdout","time":1263.31719703,"data":"  Δ B +30 s even - B zero-MEG                                  -0.1338  [-0.4210, +0.1336]\n"}
+,{"stream_name":"stdout","time":1263.317200965,"data":"  Δ B random windows - B zero-MEG                              -0.0433  [-0.3750, +0.2223]\n"}
+,{"stream_name":"stdout","time":1263.317204948,"data":"  Δ B zero-MEG - text HMM                                      +0.0712  [-0.1507, +0.3681]\n"}
+,{"stream_name":"stdout","time":1263.31720899,"data":"  Δ C - B                                                      -0.0870  [-0.2222, +0.0476]\n"}
+,{"stream_name":"stdout","time":1263.317213254,"data":"  Δ C - timing HMM                                             +0.5510  [+0.3750, +0.7500]\n"}
+,{"stream_name":"stdout","time":1263.317217303,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317221232,"data":"  Δ B | same-word swap - B                                     -0.1429  [-0.2686, -0.0370]\n"}
+,{"stream_name":"stdout","time":1263.317225206,"data":"  Δ B | different-word swap - B                                -0.6754  [-0.8889, -0.4533]\n"}
+,{"stream_name":"stdout","time":1263.317229066,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.1994  [-0.3750, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317231814,"data":"  Δ B | neighbours -\u003e random words - B                         -0.5527  [-0.7083, -0.3750]\n"}
+,{"stream_name":"stdout","time":1263.317235457,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317239558,"data":"  Δ C | same-word swap - C                                     -0.0762  [-0.1364, -0.0135]\n"}
+,{"stream_name":"stdout","time":1263.317244237,"data":"  Δ C | different-word swap - C                                -0.6150  [-0.7778, -0.4681]\n"}
+,{"stream_name":"stdout","time":1263.317247858,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.0863  [-0.2222, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317252098,"data":"  Δ C | neighbours -\u003e random words - C                         -0.4641  [-0.7223, -0.1667]\n"}
+,{"stream_name":"stdout","time":1263.317256086,"data":"  Δ B - B -30 s                                                -0.0010  [-0.1250, +0.1250]\n"}
+,{"stream_name":"stdout","time":1263.317259954,"data":"  Δ A - A -30 s                                                +0.2180  [+0.0000, +0.4333]\n"}
+,{"stream_name":"stdout","time":1263.317263623,"data":"  Δ B - B +60 s                                                +0.2399  [+0.0612, +0.4000]\n"}
+,{"stream_name":"stdout","time":1263.31726716,"data":"  Δ A - A +60 s                                                +0.4267  [+0.2045, +0.6482]\n"}
+,{"stream_name":"stdout","time":1263.317270689,"data":"  Δ B - B +120 s                                               +0.2186  [+0.0416, +0.3750]\n"}
+,{"stream_name":"stdout","time":1263.31727462,"data":"  Δ A - A +120 s                                               +0.2251  [+0.0000, +0.4810]\n"}
+,{"stream_name":"stdout","time":1263.317278179,"data":"\n"}
+,{"stream_name":"stdout","time":1263.317281305,"data":"== Sherlock: 149 scored rows, 55 sentences\n"}
+,{"stream_name":"stdout","time":1263.317285016,"data":"  no MEG: text-bigram HMM                              0.1205  [0.0404, 0.1667]\n"}
+,{"stream_name":"stdout","time":1263.317293293,"data":"  no MEG: HMM + onset-gap durations                    0.4996  [0.3721, 0.5454]\n"}
+,{"stream_name":"stdout","time":1263.317297583,"data":"  ctx stage, all-zero MEG (position+length only)       0.3009  [0.2403, 0.3925]\n"}
+,{"stream_name":"stdout","time":1263.317301454,"data":"  ctx stage, every window from another sentence        0.2175  [0.1394, 0.2864]\n"}
+,{"stream_name":"stdout","time":1263.317305504,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.3523  [0.2710, 0.4158]\n"}
+,{"stream_name":"stdout","time":1263.317309794,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6465  [0.5804, 0.7427]\n"}
+,{"stream_name":"stdout","time":1263.317313841,"data":"  A: own window alone, MEG +30 s                       0.2349  [0.1745, 0.3185]\n"}
+,{"stream_name":"stdout","time":1263.317317788,"data":"  A: own window alone (ctx stage, 1 word)              0.4509  [0.3857, 0.5568]\n"}
+,{"stream_name":"stdout","time":1263.317321701,"data":"  B: ctx stage, real MEG                               0.7392  [0.6823, 0.8499]\n"}
+,{"stream_name":"stdout","time":1263.317325597,"data":"  C: B + HMM, MEG +30 s                                0.6489  [0.5644, 0.7398]\n"}
+,{"stream_name":"stdout","time":1263.317329479,"data":"  C: B + HMM (final A member)                          0.7218  [0.6532, 0.8098]\n"}
+,{"stream_name":"stdout","time":1263.317333397,"data":"  ctx stage, MEG -30 s                                 0.6493  [0.5814, 0.7366]\n"}
+,{"stream_name":"stdout","time":1263.317337531,"data":"  A: own window alone, MEG -30 s                       0.2037  [0.1575, 0.3043]\n"}
+,{"stream_name":"stdout","time":1263.317341654,"data":"  ctx stage, MEG +60 s                                 0.6255  [0.5528, 0.7274]\n"}
+,{"stream_name":"stdout","time":1263.317346187,"data":"  A: own window alone, MEG +60 s                       0.2214  [0.1734, 0.3250]\n"}
+,{"stream_name":"stdout","time":1263.317349894,"data":"  ctx stage, MEG +120 s                                0.6805  [0.6010, 0.7733]\n"}
+,{"stream_name":"stdout","time":1263.317353741,"data":"  A: own window alone, MEG +120 s                      0.1627  [0.1377, 0.2320]\n"}
+,{"stream_name":"stdout","time":1263.317357603,"data":"  B | native (sanity)                                  0.7392  [0.6823, 0.8499]\n"}
+,{"stream_name":"stdout","time":1263.317361487,"data":"  C | native (sanity)                                  0.7218  [0.6532, 0.8098]\n"}
+,{"stream_name":"stdout","time":1263.317365212,"data":"  B | same-word swap                                   0.4557  [0.3359, 0.5334]\n"}
+,{"stream_name":"stdout","time":1263.317371287,"data":"  C | same-word swap                                   0.4569  [0.3307, 0.5137]\n"}
+,{"stream_name":"stdout","time":1263.317374318,"data":"  B | different-word swap                              0.3375  [0.2465, 0.4137]\n"}
+,{"stream_name":"stdout","time":1263.317378233,"data":"  C | different-word swap                              0.2980  [0.2006, 0.3799]\n"}
+,{"stream_name":"stdout","time":1263.317382227,"data":"  B | neighbours -\u003e same words elsewhere               0.4375  [0.3664, 0.5325]\n"}
+,{"stream_name":"stdout","time":1263.317386379,"data":"  C | neighbours -\u003e same words elsewhere               0.4086  [0.3362, 0.4927]\n"}
+,{"stream_name":"stdout","time":1263.317391369,"data":"  B | neighbours -\u003e random words                       0.3381  [0.2360, 0.4149]\n"}
+,{"stream_name":"stdout","time":1263.317396477,"data":"  C | neighbours -\u003e random words                       0.2373  [0.1566, 0.3199]\n"}
+,{"stream_name":"stdout","time":1263.317400409,"data":"  Δ B - A (context gain)                                       +0.2974  [+0.1966, +0.3946]\n"}
+,{"stream_name":"stdout","time":1263.317409496,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.2176  [+0.1095, +0.3326]\n"}
+,{"stream_name":"stdout","time":1263.317413793,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.1049  [+0.0093, +0.2106]\n"}
+,{"stream_name":"stdout","time":1263.317417997,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.3139  [+0.2114, +0.4189]\n"}
+,{"stream_name":"stdout","time":1263.317421894,"data":"  Δ B +30 s even - B zero-MEG                                  +0.0287  [-0.0738, +0.1232]\n"}
+,{"stream_name":"stdout","time":1263.317425857,"data":"  Δ B random windows - B zero-MEG                              -0.0998  [-0.1990, -0.0041]\n"}
+,{"stream_name":"stdout","time":1263.317429736,"data":"  Δ B zero-MEG - text HMM                                      +0.2094  [+0.1195, +0.3108]\n"}
+,{"stream_name":"stdout","time":1263.317433625,"data":"  Δ C - B                                                      -0.0345  [-0.0931, +0.0087]\n"}
+,{"stream_name":"stdout","time":1263.317437666,"data":"  Δ C - timing HMM                                             +0.2653  [+0.1790, +0.3648]\n"}
+,{"stream_name":"stdout","time":1263.317441594,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317445797,"data":"  Δ B | same-word swap - B                                     -0.3305  [-0.4200, -0.2458]\n"}
+,{"stream_name":"stdout","time":1263.317450229,"data":"  Δ B | different-word swap - B                                -0.4358  [-0.5444, -0.3250]\n"}
+,{"stream_name":"stdout","time":1263.31745419,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.3186  [-0.4272, -0.2150]\n"}
+,{"stream_name":"stdout","time":1263.317458225,"data":"  Δ B | neighbours -\u003e random words - B                         -0.4358  [-0.5695, -0.3030]\n"}
+,{"stream_name":"stdout","time":1263.317462203,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317465279,"data":"  Δ C | same-word swap - C                                     -0.3063  [-0.4055, -0.2094]\n"}
+,{"stream_name":"stdout","time":1263.317468675,"data":"  Δ C | different-word swap - C                                -0.4387  [-0.5298, -0.3433]\n"}
+,{"stream_name":"stdout","time":1263.3174727,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.3147  [-0.4128, -0.2176]\n"}
+,{"stream_name":"stdout","time":1263.317476903,"data":"  Δ C | neighbours -\u003e random words - C                         -0.4890  [-0.5927, -0.3872]\n"}
+,{"stream_name":"stdout","time":1263.317481237,"data":"  Δ B - B -30 s                                                +0.1059  [-0.0032, +0.2108]\n"}
+,{"stream_name":"stdout","time":1263.317485246,"data":"  Δ A - A -30 s                                                +0.2369  [+0.1235, +0.3482]\n"}
+,{"stream_name":"stdout","time":1263.317489352,"data":"  Δ B - B +60 s                                                +0.1235  [+0.0098, +0.2279]\n"}
+,{"stream_name":"stdout","time":1263.317493294,"data":"  Δ A - A +60 s                                                +0.2183  [+0.1093, +0.3303]\n"}
+,{"stream_name":"stdout","time":1263.317497588,"data":"  Δ B - B +120 s                                               +0.0745  [-0.0259, +0.1787]\n"}
+,{"stream_name":"stdout","time":1263.317501569,"data":"  Δ A - A +120 s                                               +0.2849  [+0.1952, +0.3814]\n"}
+,{"stream_name":"stdout","time":1263.317505425,"data":"\n"}
+,{"stream_name":"stdout","time":1263.317512961,"data":"== all: 587 scored rows, 255 sentences\n"}
+,{"stream_name":"stdout","time":1263.317516901,"data":"  no MEG: text-bigram HMM                              0.2413  [0.1709, 0.2616]\n"}
+,{"stream_name":"stdout","time":1263.317520883,"data":"  no MEG: HMM + onset-gap durations                    0.4877  [0.4110, 0.5209]\n"}
+,{"stream_name":"stdout","time":1263.317525365,"data":"  ctx stage, all-zero MEG (position+length only)       0.2822  [0.2457, 0.3352]\n"}
+,{"stream_name":"stdout","time":1263.317529328,"data":"  ctx stage, every window from another sentence        0.2096  [0.1766, 0.2602]\n"}
+,{"stream_name":"stdout","time":1263.317533199,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2887  [0.2401, 0.3399]\n"}
+,{"stream_name":"stdout","time":1263.317537002,"data":"  ctx stage, MEG +30 s, real onset spacing             0.5787  [0.5169, 0.6304]\n"}
+,{"stream_name":"stdout","time":1263.31754084,"data":"  A: own window alone, MEG +30 s                       0.1872  [0.1607, 0.2320]\n"}
+,{"stream_name":"stdout","time":1263.317544944,"data":"  A: own window alone (ctx stage, 1 word)              0.3873  [0.3427, 0.4444]\n"}
+,{"stream_name":"stdout","time":1263.31754885,"data":"  B: ctx stage, real MEG                               0.6802  [0.6209, 0.7188]\n"}
+,{"stream_name":"stdout","time":1263.31755433,"data":"  C: B + HMM, MEG +30 s                                0.6078  [0.5365, 0.6485]\n"}
+,{"stream_name":"stdout","time":1263.317557431,"data":"  C: B + HMM (final A member)                          0.6721  [0.6077, 0.7107]\n"}
+,{"stream_name":"stdout","time":1263.317560054,"data":"  ctx stage, MEG -30 s                                 0.5733  [0.5232, 0.6290]\n"}
+,{"stream_name":"stdout","time":1263.317563373,"data":"  A: own window alone, MEG -30 s                       0.2331  [0.1990, 0.2894]\n"}
+,{"stream_name":"stdout","time":1263.317567296,"data":"  ctx stage, MEG +60 s                                 0.5494  [0.4878, 0.5938]\n"}
+,{"stream_name":"stdout","time":1263.317571394,"data":"  A: own window alone, MEG +60 s                       0.1872  [0.1613, 0.2305]\n"}
+,{"stream_name":"stdout","time":1263.317575169,"data":"  ctx stage, MEG +120 s                                0.5423  [0.4817, 0.5964]\n"}
+,{"stream_name":"stdout","time":1263.317579556,"data":"  A: own window alone, MEG +120 s                      0.1815  [0.1542, 0.2276]\n"}
+,{"stream_name":"stdout","time":1263.317583514,"data":"  B | native (sanity)                                  0.6802  [0.6209, 0.7188]\n"}
+,{"stream_name":"stdout","time":1263.317587449,"data":"  C | native (sanity)                                  0.6721  [0.6077, 0.7107]\n"}
+,{"stream_name":"stdout","time":1263.317591352,"data":"  B | same-word swap                                   0.4705  [0.3960, 0.5054]\n"}
+,{"stream_name":"stdout","time":1263.317595236,"data":"  C | same-word swap                                   0.4493  [0.3758, 0.4838]\n"}
+,{"stream_name":"stdout","time":1263.31759905,"data":"  B | different-word swap                              0.3381  [0.2740, 0.3786]\n"}
+,{"stream_name":"stdout","time":1263.317602847,"data":"  C | different-word swap                              0.3608  [0.2899, 0.3931]\n"}
+,{"stream_name":"stdout","time":1263.317606896,"data":"  B | neighbours -\u003e same words elsewhere               0.4388  [0.3765, 0.4839]\n"}
+,{"stream_name":"stdout","time":1263.317610915,"data":"  C | neighbours -\u003e same words elsewhere               0.4649  [0.4005, 0.5070]\n"}
+,{"stream_name":"stdout","time":1263.317614845,"data":"  B | neighbours -\u003e random words                       0.3113  [0.2628, 0.3625]\n"}
+,{"stream_name":"stdout","time":1263.317618858,"data":"  C | neighbours -\u003e random words                       0.3020  [0.2433, 0.3495]\n"}
+,{"stream_name":"stdout","time":1263.317626553,"data":"  Δ B - A (context gain)                                       +0.2777  [+0.2236, +0.3330]\n"}
+,{"stream_name":"stdout","time":1263.317630673,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1986  [+0.1369, +0.2590]\n"}
+,{"stream_name":"stdout","time":1263.317634637,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.0968  [+0.0404, +0.1522]\n"}
+,{"stream_name":"stdout","time":1263.317638825,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.2842  [+0.2261, +0.3400]\n"}
+,{"stream_name":"stdout","time":1263.317643133,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0002  [-0.0735, +0.0667]\n"}
+,{"stream_name":"stdout","time":1263.317646824,"data":"  Δ B random windows - B zero-MEG                              -0.0728  [-0.1334, -0.0120]\n"}
+,{"stream_name":"stdout","time":1263.317649578,"data":"  Δ B zero-MEG - text HMM                                      +0.0712  [+0.0081, +0.1412]\n"}
+,{"stream_name":"stdout","time":1263.317654359,"data":"  Δ C - B                                                      -0.0102  [-0.0518, +0.0342]\n"}
+,{"stream_name":"stdout","time":1263.317658686,"data":"  Δ C - timing HMM                                             +0.1943  [+0.1352, +0.2539]\n"}
+,{"stream_name":"stdout","time":1263.317662648,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317666146,"data":"  Δ B | same-word swap - B                                     -0.2207  [-0.2676, -0.1751]\n"}
+,{"stream_name":"stdout","time":1263.317669965,"data":"  Δ B | different-word swap - B                                -0.3473  [-0.4051, -0.2866]\n"}
+,{"stream_name":"stdout","time":1263.317674035,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.2414  [-0.2966, -0.1840]\n"}
+,{"stream_name":"stdout","time":1263.317678306,"data":"  Δ B | neighbours -\u003e random words - B                         -0.3605  [-0.4258, -0.2904]\n"}
+,{"stream_name":"stdout","time":1263.317682432,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1263.317686483,"data":"  Δ C | same-word swap - C                                     -0.2323  [-0.2769, -0.1858]\n"}
+,{"stream_name":"stdout","time":1263.317690648,"data":"  Δ C | different-word swap - C                                -0.3169  [-0.3743, -0.2593]\n"}
+,{"stream_name":"stdout","time":1263.317694626,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.2076  [-0.2716, -0.1452]\n"}
+,{"stream_name":"stdout","time":1263.317698622,"data":"  Δ C | neighbours -\u003e random words - C                         -0.3623  [-0.4383, -0.2854]\n"}
+,{"stream_name":"stdout","time":1263.317702816,"data":"  Δ B - B -30 s                                                +0.0949  [+0.0267, +0.1547]\n"}
+,{"stream_name":"stdout","time":1263.317706897,"data":"  Δ A - A -30 s                                                +0.1520  [+0.0790, +0.2189]\n"}
+,{"stream_name":"stdout","time":1263.317710963,"data":"  Δ B - B +60 s                                                +0.1298  [+0.0654, +0.1924]\n"}
+,{"stream_name":"stdout","time":1263.317715047,"data":"  Δ A - A +60 s                                                +0.1993  [+0.1355, +0.2587]\n"}
+,{"stream_name":"stdout","time":1263.317719061,"data":"  Δ B - B +120 s                                               +0.1338  [+0.0693, +0.2030]\n"}
+,{"stream_name":"stdout","time":1263.317723008,"data":"  Δ A - A +120 s                                               +0.2044  [+0.1413, +0.2638]\n"}
+,{"stream_name":"stdout","time":1263.317735358,"data":"\n"}
+,{"stream_name":"stdout","time":1263.317739255,"data":"swap coverage {'native (sanity)': 0.0, 'same-word swap': 0.9597, 'different-word swap': 1.0, 'neighbours -\u003e same words elsewhere': 0.5286, 'neighbours -\u003e random words': 1.0} | scored rows dropped by shift 34\n"}
+,{"stream_name":"stdout","time":1263.317743648,"data":"[   329s] done\n"}
+,{"stream_name":"stdout","time":1273.475771883,"data":"[     9s] validator: 301 sentences, 2019 rows, 621 scored | {'MOCHA': {'sent': 14, 'rows': 92, 'scored': 21}, 'Sherlock': {'sent': 67, 'rows': 448, 'scored': 154}, 'TIMIT': {'sent': 220, 'rows': 1479, 'scored': 446}}\n"}
+,{"stream_name":"stdout","time":1273.726871419,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":1278.068458247,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":1279.531844754,"data":"[    15s] encoded MOCHATIMIT_2_1 shift 0 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1281.441640434,"data":"[    17s] encoded Sherlock1_11_2 shift 0 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":1282.350434803,"data":"[    18s] encoded Sherlock1_12_2 shift 0 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":1285.241191356,"data":"[    21s] encoded TIMIT_12_1 shift 0 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":1288.221859329,"data":"[    24s] encoded TIMIT_13_1 shift 0 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":1291.577933713,"data":"[    27s] encoded TIMIT_14_1 shift 0 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":1294.44518061,"data":"[    30s] encoded MOCHATIMIT_2_1 shift 30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1296.188609301,"data":"[    32s] encoded Sherlock1_11_2 shift 30 even None: 290/296 rows\n"}
+,{"stream_name":"stdout","time":1297.061479871,"data":"[    33s] encoded Sherlock1_12_2 shift 30 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1299.870246419,"data":"[    35s] encoded TIMIT_12_1 shift 30 even None: 465/474 rows\n"}
+,{"stream_name":"stdout","time":1303.005296873,"data":"[    38s] encoded TIMIT_13_1 shift 30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":1306.138248206,"data":"[    42s] encoded TIMIT_14_1 shift 30 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":1306.701840919,"data":"[    42s] encoded MOCHATIMIT_2_1 shift 30 even 0.25: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1308.507473099,"data":"[    44s] encoded Sherlock1_11_2 shift 30 even 0.25: 290/296 rows\n"}
+,{"stream_name":"stdout","time":1309.377365232,"data":"[    45s] encoded Sherlock1_12_2 shift 30 even 0.25: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1312.272698586,"data":"[    48s] encoded TIMIT_12_1 shift 30 even 0.25: 465/474 rows\n"}
+,{"stream_name":"stdout","time":1315.25216393,"data":"[    51s] encoded TIMIT_13_1 shift 30 even 0.25: 487/487 rows\n"}
+,{"stream_name":"stdout","time":1318.36278598,"data":"[    54s] encoded TIMIT_14_1 shift 30 even 0.25: 502/518 rows\n"}
+,{"stream_name":"stdout","time":1332.145379089,"data":"[    68s] encoded MOCHATIMIT_2_1 shift -30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1333.972451006,"data":"[    69s] encoded Sherlock1_11_2 shift -30 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":1334.886985565,"data":"[    70s] encoded Sherlock1_12_2 shift -30 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":1337.856733758,"data":"[    73s] encoded TIMIT_12_1 shift -30 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":1340.880472354,"data":"[    76s] encoded TIMIT_13_1 shift -30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":1344.198839938,"data":"[    80s] encoded TIMIT_14_1 shift -30 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":1348.886451024,"data":"[    84s] encoded MOCHATIMIT_2_1 shift 60 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1350.658103762,"data":"[    86s] encoded Sherlock1_11_2 shift 60 even None: 279/296 rows\n"}
+,{"stream_name":"stdout","time":1351.616308385,"data":"[    87s] encoded Sherlock1_12_2 shift 60 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1354.567316642,"data":"[    90s] encoded TIMIT_12_1 shift 60 even None: 457/474 rows\n"}
+,{"stream_name":"stdout","time":1357.727906674,"data":"[    93s] encoded TIMIT_13_1 shift 60 even None: 468/487 rows\n"}
+,{"stream_name":"stdout","time":1361.119229267,"data":"[    97s] encoded TIMIT_14_1 shift 60 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":1365.838353725,"data":"[   101s] encoded MOCHATIMIT_2_1 shift 120 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":1367.625679194,"data":"[   103s] encoded Sherlock1_11_2 shift 120 even None: 274/296 rows\n"}
+,{"stream_name":"stdout","time":1368.49133034,"data":"[   104s] encoded Sherlock1_12_2 shift 120 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":1371.267243311,"data":"[   107s] encoded TIMIT_12_1 shift 120 even None: 443/474 rows\n"}
+,{"stream_name":"stdout","time":1374.14863578,"data":"[   110s] encoded TIMIT_13_1 shift 120 even None: 463/487 rows\n"}
+,{"stream_name":"stdout","time":1377.265418574,"data":"[   113s] encoded TIMIT_14_1 shift 120 even None: 476/518 rows\n"}
+,{"stream_name":"stdout","time":1381.231716102,"data":"[   117s] readouts done\n"}
+,{"stream_name":"stdout","time":1386.664972837,"data":"[   122s] test 'native (sanity)': swapped 0.000\n"}
+,{"stream_name":"stdout","time":1392.190046699,"data":"[   128s] test 'same-word swap': swapped 0.960\n"}
+,{"stream_name":"stdout","time":1397.680098156,"data":"[   133s] test 'different-word swap': swapped 1.000\n"}
+,{"stream_name":"stdout","time":1403.278809793,"data":"[   139s] test 'neighbours -\u003e same words elsewhere': swapped 0.529\n"}
+,{"stream_name":"stdout","time":1408.901337884,"data":"[   144s] test 'neighbours -\u003e random words': swapped 1.000\n"}
+,{"stream_name":"stdout","time":1409.883702073,"data":"\n"}
+,{"stream_name":"stdout","time":1409.883732307,"data":"== TIMIT: 417 scored rows, 188 sentences\n"}
+,{"stream_name":"stdout","time":1409.883738075,"data":"  no MEG: text-bigram HMM                              0.2088  [0.1558, 0.2423]\n"}
+,{"stream_name":"stdout","time":1409.883743422,"data":"  no MEG: HMM + onset-gap durations                    0.4341  [0.3657, 0.4883]\n"}
+,{"stream_name":"stdout","time":1409.883748524,"data":"  ctx stage, all-zero MEG (position+length only)       0.3112  [0.2734, 0.3749]\n"}
+,{"stream_name":"stdout","time":1409.883753503,"data":"  ctx stage, every window from another sentence        0.2754  [0.2225, 0.3307]\n"}
+,{"stream_name":"stdout","time":1409.883758562,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.2890  [0.2314, 0.3321]\n"}
+,{"stream_name":"stdout","time":1409.883763547,"data":"  ctx stage, MEG +30 s, real onset spacing             0.5636  [0.4982, 0.6229]\n"}
+,{"stream_name":"stdout","time":1409.883768461,"data":"  A: own window alone, MEG +30 s                       0.2157  [0.1820, 0.2744]\n"}
+,{"stream_name":"stdout","time":1409.883773329,"data":"  A: own window alone (ctx stage, 1 word)              0.3481  [0.2938, 0.4073]\n"}
+,{"stream_name":"stdout","time":1409.883777854,"data":"  B: ctx stage, real MEG                               0.6228  [0.5518, 0.6862]\n"}
+,{"stream_name":"stdout","time":1409.88378289,"data":"  C: B + HMM, MEG +30 s                                0.5714  [0.5003, 0.6288]\n"}
+,{"stream_name":"stdout","time":1409.883822282,"data":"  C: B + HMM (final A member)                          0.6182  [0.5457, 0.6817]\n"}
+,{"stream_name":"stdout","time":1409.883827135,"data":"  ctx stage, MEG -30 s                                 0.5549  [0.4711, 0.6118]\n"}
+,{"stream_name":"stdout","time":1409.883831046,"data":"  A: own window alone, MEG -30 s                       0.2436  [0.2036, 0.2895]\n"}
+,{"stream_name":"stdout","time":1409.883835151,"data":"  ctx stage, MEG +60 s                                 0.4814  [0.4082, 0.5415]\n"}
+,{"stream_name":"stdout","time":1409.883839014,"data":"  A: own window alone, MEG +60 s                       0.1851  [0.1487, 0.2381]\n"}
+,{"stream_name":"stdout","time":1409.883842999,"data":"  ctx stage, MEG +120 s                                0.5609  [0.4901, 0.6175]\n"}
+,{"stream_name":"stdout","time":1409.883846818,"data":"  A: own window alone, MEG +120 s                      0.1919  [0.1621, 0.2433]\n"}
+,{"stream_name":"stdout","time":1409.883850712,"data":"  B | native (sanity)                                  0.6228  [0.5518, 0.6862]\n"}
+,{"stream_name":"stdout","time":1409.88385492,"data":"  C | native (sanity)                                  0.6182  [0.5457, 0.6817]\n"}
+,{"stream_name":"stdout","time":1409.883859142,"data":"  B | same-word swap                                   0.3906  [0.3250, 0.4419]\n"}
+,{"stream_name":"stdout","time":1409.883863292,"data":"  C | same-word swap                                   0.3874  [0.3185, 0.4321]\n"}
+,{"stream_name":"stdout","time":1409.883867102,"data":"  B | different-word swap                              0.2958  [0.2455, 0.3563]\n"}
+,{"stream_name":"stdout","time":1409.88387056,"data":"  C | different-word swap                              0.2767  [0.2228, 0.3368]\n"}
+,{"stream_name":"stdout","time":1409.883873882,"data":"  B | neighbours -\u003e same words elsewhere               0.3708  [0.3207, 0.4453]\n"}
+,{"stream_name":"stdout","time":1409.883878391,"data":"  C | neighbours -\u003e same words elsewhere               0.4227  [0.3719, 0.4946]\n"}
+,{"stream_name":"stdout","time":1409.883883731,"data":"  B | neighbours -\u003e random words                       0.3160  [0.2546, 0.3675]\n"}
+,{"stream_name":"stdout","time":1409.883887237,"data":"  C | neighbours -\u003e random words                       0.3383  [0.2681, 0.3783]\n"}
+,{"stream_name":"stdout","time":1409.883890647,"data":"  Δ B - A (context gain)                                       +0.2693  [+0.1861, +0.3561]\n"}
+,{"stream_name":"stdout","time":1409.883894944,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1232  [+0.0588, +0.1857]\n"}
+,{"stream_name":"stdout","time":1409.883898943,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.0589  [-0.0101, +0.1298]\n"}
+,{"stream_name":"stdout","time":1409.883902742,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.2773  [+0.2192, +0.3408]\n"}
+,{"stream_name":"stdout","time":1409.88390627,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0403  [-0.1178, +0.0279]\n"}
+,{"stream_name":"stdout","time":1409.883909905,"data":"  Δ B random windows - B zero-MEG                              -0.0442  [-0.1170, +0.0221]\n"}
+,{"stream_name":"stdout","time":1409.883913398,"data":"  Δ B zero-MEG - text HMM                                      +0.1218  [+0.0666, +0.1849]\n"}
+,{"stream_name":"stdout","time":1409.883917355,"data":"  Δ C - B                                                      -0.0057  [-0.0516, +0.0428]\n"}
+,{"stream_name":"stdout","time":1409.883921093,"data":"  Δ C - timing HMM                                             +0.1842  [+0.1102, +0.2576]\n"}
+,{"stream_name":"stdout","time":1409.883925632,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.883932991,"data":"  Δ B | same-word swap - B                                     -0.2360  [-0.3110, -0.1593]\n"}
+,{"stream_name":"stdout","time":1409.883936537,"data":"  Δ B | different-word swap - B                                -0.3189  [-0.3952, -0.2449]\n"}
+,{"stream_name":"stdout","time":1409.883940191,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.2375  [-0.3059, -0.1664]\n"}
+,{"stream_name":"stdout","time":1409.883944001,"data":"  Δ B | neighbours -\u003e random words - B                         -0.3055  [-0.3782, -0.2360]\n"}
+,{"stream_name":"stdout","time":1409.883947794,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.883955793,"data":"  Δ C | same-word swap - C                                     -0.2387  [-0.3189, -0.1584]\n"}
+,{"stream_name":"stdout","time":1409.883959908,"data":"  Δ C | different-word swap - C                                -0.3331  [-0.3986, -0.2663]\n"}
+,{"stream_name":"stdout","time":1409.883963913,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.1819  [-0.2496, -0.1121]\n"}
+,{"stream_name":"stdout","time":1409.883967864,"data":"  Δ C | neighbours -\u003e random words - C                         -0.2883  [-0.3536, -0.2214]\n"}
+,{"stream_name":"stdout","time":1409.883971974,"data":"  Δ B - B -30 s                                                +0.0725  [-0.0009, +0.1488]\n"}
+,{"stream_name":"stdout","time":1409.883976141,"data":"  Δ A - A -30 s                                                +0.1044  [+0.0373, +0.1732]\n"}
+,{"stream_name":"stdout","time":1409.883980198,"data":"  Δ B - B +60 s                                                +0.1429  [+0.0715, +0.2169]\n"}
+,{"stream_name":"stdout","time":1409.883983429,"data":"  Δ A - A +60 s                                                +0.1574  [+0.0754, +0.2375]\n"}
+,{"stream_name":"stdout","time":1409.883986883,"data":"  Δ B - B +120 s                                               +0.0642  [-0.0104, +0.1398]\n"}
+,{"stream_name":"stdout","time":1409.883990183,"data":"  Δ A - A +120 s                                               +0.1490  [+0.0785, +0.2244]\n"}
+,{"stream_name":"stdout","time":1409.883993663,"data":"\n"}
+,{"stream_name":"stdout","time":1409.8839967,"data":"== MOCHA: 21 scored rows, 12 sentences\n"}
+,{"stream_name":"stdout","time":1409.884000888,"data":"  no MEG: text-bigram HMM                              0.2308  [0.1111, 0.3750]\n"}
+,{"stream_name":"stdout","time":1409.884004635,"data":"  no MEG: HMM + onset-gap durations                    0.2692  [0.1111, 0.3500]\n"}
+,{"stream_name":"stdout","time":1409.884008366,"data":"  ctx stage, all-zero MEG (position+length only)       0.2500  [0.0664, 0.3651]\n"}
+,{"stream_name":"stdout","time":1409.88401165,"data":"  ctx stage, every window from another sentence        0.3462  [0.2142, 0.4751]\n"}
+,{"stream_name":"stdout","time":1409.884015239,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.3077  [0.0000, 0.5000]\n"}
+,{"stream_name":"stdout","time":1409.884018531,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6603  [0.4222, 0.8500]\n"}
+,{"stream_name":"stdout","time":1409.88402207,"data":"  A: own window alone, MEG +30 s                       0.5192  [0.3714, 0.6715]\n"}
+,{"stream_name":"stdout","time":1409.88402532,"data":"  A: own window alone (ctx stage, 1 word)              0.4872  [0.3636, 0.6504]\n"}
+,{"stream_name":"stdout","time":1409.884028853,"data":"  B: ctx stage, real MEG                               0.8462  [0.7000, 0.9805]\n"}
+,{"stream_name":"stdout","time":1409.884036243,"data":"  C: B + HMM, MEG +30 s                                0.6026  [0.3374, 0.8030]\n"}
+,{"stream_name":"stdout","time":1409.88403971,"data":"  C: B + HMM (final A member)                          0.8397  [0.7083, 0.9667]\n"}
+,{"stream_name":"stdout","time":1409.884042924,"data":"  ctx stage, MEG -30 s                                 0.6667  [0.4444, 0.8000]\n"}
+,{"stream_name":"stdout","time":1409.884046334,"data":"  A: own window alone, MEG -30 s                       0.4038  [0.1818, 0.5751]\n"}
+,{"stream_name":"stdout","time":1409.884049746,"data":"  ctx stage, MEG +60 s                                 0.8462  [0.7500, 1.0000]\n"}
+,{"stream_name":"stdout","time":1409.884053283,"data":"  A: own window alone, MEG +60 s                       0.4487  [0.2750, 0.5506]\n"}
+,{"stream_name":"stdout","time":1409.884056797,"data":"  ctx stage, MEG +120 s                                0.7436  [0.5556, 0.9000]\n"}
+,{"stream_name":"stdout","time":1409.884060066,"data":"  A: own window alone, MEG +120 s                      0.3269  [0.1851, 0.5000]\n"}
+,{"stream_name":"stdout","time":1409.884063451,"data":"  B | native (sanity)                                  0.8462  [0.7000, 0.9805]\n"}
+,{"stream_name":"stdout","time":1409.884066815,"data":"  C | native (sanity)                                  0.8397  [0.7083, 0.9667]\n"}
+,{"stream_name":"stdout","time":1409.884070301,"data":"  B | same-word swap                                   0.7179  [0.4928, 0.8500]\n"}
+,{"stream_name":"stdout","time":1409.88407472,"data":"  C | same-word swap                                   0.5769  [0.3333, 0.6667]\n"}
+,{"stream_name":"stdout","time":1409.884078219,"data":"  B | different-word swap                              0.3654  [0.1944, 0.5000]\n"}
+,{"stream_name":"stdout","time":1409.8840819,"data":"  C | different-word swap                              0.1923  [0.0000, 0.2778]\n"}
+,{"stream_name":"stdout","time":1409.884085256,"data":"  B | neighbours -\u003e same words elsewhere               0.7179  [0.5556, 0.8639]\n"}
+,{"stream_name":"stdout","time":1409.884089022,"data":"  C | neighbours -\u003e same words elsewhere               0.6987  [0.5266, 0.8394]\n"}
+,{"stream_name":"stdout","time":1409.884092703,"data":"  B | neighbours -\u003e random words                       0.3462  [0.1587, 0.5001]\n"}
+,{"stream_name":"stdout","time":1409.884096219,"data":"  C | neighbours -\u003e random words                       0.2692  [0.1333, 0.4002]\n"}
+,{"stream_name":"stdout","time":1409.884099498,"data":"  Δ B - A (context gain)                                       +0.3435  [+0.1833, +0.5000]\n"}
+,{"stream_name":"stdout","time":1409.884103091,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  -0.0308  [-0.2083, +0.1819]\n"}
+,{"stream_name":"stdout","time":1409.884106415,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.1987  [-0.0558, +0.4750]\n"}
+,{"stream_name":"stdout","time":1409.884109963,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.3506  [+0.1111, +0.5500]\n"}
+,{"stream_name":"stdout","time":1409.884113363,"data":"  Δ B +30 s even - B zero-MEG                                  +0.0701  [-0.0408, +0.1852]\n"}
+,{"stream_name":"stdout","time":1409.884116862,"data":"  Δ B random windows - B zero-MEG                              +0.1206  [-0.0500, +0.3143]\n"}
+,{"stream_name":"stdout","time":1409.884120171,"data":"  Δ B zero-MEG - text HMM                                      -0.0287  [-0.2000, +0.1565]\n"}
+,{"stream_name":"stdout","time":1409.884123555,"data":"  Δ C - B                                                      -0.0016  [-0.0972, +0.1000]\n"}
+,{"stream_name":"stdout","time":1409.884127079,"data":"  Δ C - timing HMM                                             +0.5958  [+0.4299, +0.7778]\n"}
+,{"stream_name":"stdout","time":1409.884133605,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.884137019,"data":"  Δ B | same-word swap - B                                     -0.1621  [-0.2893, -0.0556]\n"}
+,{"stream_name":"stdout","time":1409.884140748,"data":"  Δ B | different-word swap - B                                -0.4977  [-0.6667, -0.3200]\n"}
+,{"stream_name":"stdout","time":1409.884409153,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.1322  [-0.3250, +0.0500]\n"}
+,{"stream_name":"stdout","time":1409.884413261,"data":"  Δ B | neighbours -\u003e random words - B                         -0.5001  [-0.6556, -0.3142]\n"}
+,{"stream_name":"stdout","time":1409.884416611,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.884420127,"data":"  Δ C | same-word swap - C                                     -0.3281  [-0.5001, -0.1527]\n"}
+,{"stream_name":"stdout","time":1409.884424817,"data":"  Δ C | different-word swap - C                                -0.6630  [-0.8333, -0.5100]\n"}
+,{"stream_name":"stdout","time":1409.884428742,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.1522  [-0.2857, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.884432438,"data":"  Δ C | neighbours -\u003e random words - C                         -0.5639  [-0.6909, -0.4000]\n"}
+,{"stream_name":"stdout","time":1409.884436175,"data":"  Δ B - B -30 s                                                +0.1981  [-0.0303, +0.4500]\n"}
+,{"stream_name":"stdout","time":1409.884439462,"data":"  Δ A - A -30 s                                                +0.1148  [-0.1043, +0.3230]\n"}
+,{"stream_name":"stdout","time":1409.884443185,"data":"  Δ B - B +60 s                                                -0.0019  [-0.1875, +0.1800]\n"}
+,{"stream_name":"stdout","time":1409.884446553,"data":"  Δ A - A +60 s                                                +0.0642  [-0.1042, +0.2933]\n"}
+,{"stream_name":"stdout","time":1409.884450142,"data":"  Δ B - B +120 s                                               +0.1060  [-0.1212, +0.3500]\n"}
+,{"stream_name":"stdout","time":1409.884454127,"data":"  Δ A - A +120 s                                               +0.1534  [-0.0715, +0.3927]\n"}
+,{"stream_name":"stdout","time":1409.884457932,"data":"\n"}
+,{"stream_name":"stdout","time":1409.884461211,"data":"== Sherlock: 149 scored rows, 55 sentences\n"}
+,{"stream_name":"stdout","time":1409.884464891,"data":"  no MEG: text-bigram HMM                              0.1205  [0.0404, 0.1667]\n"}
+,{"stream_name":"stdout","time":1409.884468314,"data":"  no MEG: HMM + onset-gap durations                    0.4996  [0.3721, 0.5454]\n"}
+,{"stream_name":"stdout","time":1409.884471964,"data":"  ctx stage, all-zero MEG (position+length only)       0.4122  [0.3491, 0.5025]\n"}
+,{"stream_name":"stdout","time":1409.884475255,"data":"  ctx stage, every window from another sentence        0.1714  [0.1311, 0.2367]\n"}
+,{"stream_name":"stdout","time":1409.884479065,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.4194  [0.3114, 0.4654]\n"}
+,{"stream_name":"stdout","time":1409.884483071,"data":"  ctx stage, MEG +30 s, real onset spacing             0.6474  [0.5881, 0.7406]\n"}
+,{"stream_name":"stdout","time":1409.884487155,"data":"  A: own window alone, MEG +30 s                       0.2891  [0.2416, 0.3834]\n"}
+,{"stream_name":"stdout","time":1409.884490984,"data":"  A: own window alone (ctx stage, 1 word)              0.4821  [0.4204, 0.6074]\n"}
+,{"stream_name":"stdout","time":1409.884494902,"data":"  B: ctx stage, real MEG                               0.7622  [0.7062, 0.8552]\n"}
+,{"stream_name":"stdout","time":1409.884505667,"data":"  C: B + HMM, MEG +30 s                                0.6694  [0.5842, 0.7525]\n"}
+,{"stream_name":"stdout","time":1409.884509882,"data":"  C: B + HMM (final A member)                          0.7254  [0.6575, 0.8162]\n"}
+,{"stream_name":"stdout","time":1409.884513133,"data":"  ctx stage, MEG -30 s                                 0.6658  [0.6008, 0.7645]\n"}
+,{"stream_name":"stdout","time":1409.884516471,"data":"  A: own window alone, MEG -30 s                       0.2661  [0.2040, 0.3668]\n"}
+,{"stream_name":"stdout","time":1409.884519894,"data":"  ctx stage, MEG +60 s                                 0.6672  [0.5859, 0.7708]\n"}
+,{"stream_name":"stdout","time":1409.884524372,"data":"  A: own window alone, MEG +60 s                       0.2724  [0.2055, 0.3588]\n"}
+,{"stream_name":"stdout","time":1409.884527789,"data":"  ctx stage, MEG +120 s                                0.6249  [0.5387, 0.7539]\n"}
+,{"stream_name":"stdout","time":1409.88453146,"data":"  A: own window alone, MEG +120 s                      0.1886  [0.1571, 0.2628]\n"}
+,{"stream_name":"stdout","time":1409.884535033,"data":"  B | native (sanity)                                  0.7622  [0.7062, 0.8552]\n"}
+,{"stream_name":"stdout","time":1409.884538075,"data":"  C | native (sanity)                                  0.7254  [0.6575, 0.8162]\n"}
+,{"stream_name":"stdout","time":1409.884541146,"data":"  B | same-word swap                                   0.4866  [0.3765, 0.5444]\n"}
+,{"stream_name":"stdout","time":1409.884544524,"data":"  C | same-word swap                                   0.4469  [0.3117, 0.4980]\n"}
+,{"stream_name":"stdout","time":1409.884547838,"data":"  B | different-word swap                              0.3388  [0.2492, 0.4061]\n"}
+,{"stream_name":"stdout","time":1409.884551195,"data":"  C | different-word swap                              0.3119  [0.2065, 0.3841]\n"}
+,{"stream_name":"stdout","time":1409.884554773,"data":"  B | neighbours -\u003e same words elsewhere               0.3775  [0.3061, 0.4687]\n"}
+,{"stream_name":"stdout","time":1409.884558708,"data":"  C | neighbours -\u003e same words elsewhere               0.3507  [0.2773, 0.4551]\n"}
+,{"stream_name":"stdout","time":1409.88456239,"data":"  B | neighbours -\u003e random words                       0.2877  [0.1904, 0.3601]\n"}
+,{"stream_name":"stdout","time":1409.88456603,"data":"  C | neighbours -\u003e random words                       0.2421  [0.1606, 0.3097]\n"}
+,{"stream_name":"stdout","time":1409.884569513,"data":"  Δ B - A (context gain)                                       +0.2687  [+0.1772, +0.3628]\n"}
+,{"stream_name":"stdout","time":1409.88457313,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1982  [+0.1002, +0.2994]\n"}
+,{"stream_name":"stdout","time":1409.884576272,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.1149  [+0.0439, +0.1796]\n"}
+,{"stream_name":"stdout","time":1409.88458006,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.2745  [+0.1823, +0.3806]\n"}
+,{"stream_name":"stdout","time":1409.884583515,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0388  [-0.1380, +0.0625]\n"}
+,{"stream_name":"stdout","time":1409.884591916,"data":"  Δ B random windows - B zero-MEG                              -0.2414  [-0.3254, -0.1475]\n"}
+,{"stream_name":"stdout","time":1409.884595811,"data":"  Δ B zero-MEG - text HMM                                      +0.3208  [+0.2340, +0.4102]\n"}
+,{"stream_name":"stdout","time":1409.884599855,"data":"  Δ C - B                                                      -0.0436  [-0.0688, -0.0217]\n"}
+,{"stream_name":"stdout","time":1409.88460696,"data":"  Δ C - timing HMM                                             +0.2708  [+0.1881, +0.3587]\n"}
+,{"stream_name":"stdout","time":1409.884611059,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.884614767,"data":"  Δ B | same-word swap - B                                     -0.3177  [-0.4011, -0.2387]\n"}
+,{"stream_name":"stdout","time":1409.884618813,"data":"  Δ B | different-word swap - B                                -0.4463  [-0.5434, -0.3456]\n"}
+,{"stream_name":"stdout","time":1409.884622649,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.3915  [-0.5052, -0.2873]\n"}
+,{"stream_name":"stdout","time":1409.884626877,"data":"  Δ B | neighbours -\u003e random words - B                         -0.5004  [-0.6078, -0.4004]\n"}
+,{"stream_name":"stdout","time":1409.884630851,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.884634706,"data":"  Δ C | same-word swap - C                                     -0.3257  [-0.4192, -0.2420]\n"}
+,{"stream_name":"stdout","time":1409.884638775,"data":"  Δ C | different-word swap - C                                -0.4341  [-0.5540, -0.3181]\n"}
+,{"stream_name":"stdout","time":1409.884642563,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.3697  [-0.4735, -0.2660]\n"}
+,{"stream_name":"stdout","time":1409.884646409,"data":"  Δ C | neighbours -\u003e random words - C                         -0.4976  [-0.5944, -0.3993]\n"}
+,{"stream_name":"stdout","time":1409.884650335,"data":"  Δ B - B -30 s                                                +0.0968  [-0.0016, +0.1876]\n"}
+,{"stream_name":"stdout","time":1409.88465452,"data":"  Δ A - A -30 s                                                +0.2272  [+0.0869, +0.3783]\n"}
+,{"stream_name":"stdout","time":1409.88465839,"data":"  Δ B - B +60 s                                                +0.1041  [+0.0160, +0.1887]\n"}
+,{"stream_name":"stdout","time":1409.884661917,"data":"  Δ A - A +60 s                                                +0.2268  [+0.1085, +0.3484]\n"}
+,{"stream_name":"stdout","time":1409.884665645,"data":"  Δ B - B +120 s                                               +0.1388  [+0.0223, +0.2470]\n"}
+,{"stream_name":"stdout","time":1409.884669288,"data":"  Δ A - A +120 s                                               +0.3010  [+0.2135, +0.3953]\n"}
+,{"stream_name":"stdout","time":1409.884673102,"data":"\n"}
+,{"stream_name":"stdout","time":1409.884676323,"data":"== all: 587 scored rows, 255 sentences\n"}
+,{"stream_name":"stdout","time":1409.884679737,"data":"  no MEG: text-bigram HMM                              0.2413  [0.1709, 0.2616]\n"}
+,{"stream_name":"stdout","time":1409.884683312,"data":"  no MEG: HMM + onset-gap durations                    0.4877  [0.4110, 0.5209]\n"}
+,{"stream_name":"stdout","time":1409.884687372,"data":"  ctx stage, all-zero MEG (position+length only)       0.3095  [0.2824, 0.3684]\n"}
+,{"stream_name":"stdout","time":1409.884690831,"data":"  ctx stage, every window from another sentence        0.2648  [0.2145, 0.3103]\n"}
+,{"stream_name":"stdout","time":1409.884694475,"data":"  ctx stage, MEG +30 s, windows evenly spaced          0.3269  [0.2687, 0.3698]\n"}
+,{"stream_name":"stdout","time":1409.884698006,"data":"  ctx stage, MEG +30 s, real onset spacing             0.5921  [0.5297, 0.6432]\n"}
+,{"stream_name":"stdout","time":1409.884701406,"data":"  A: own window alone, MEG +30 s                       0.2261  [0.1921, 0.2807]\n"}
+,{"stream_name":"stdout","time":1409.884704804,"data":"  A: own window alone (ctx stage, 1 word)              0.3800  [0.3321, 0.4366]\n"}
+,{"stream_name":"stdout","time":1409.884711835,"data":"  B: ctx stage, real MEG                               0.6856  [0.6175, 0.7309]\n"}
+,{"stream_name":"stdout","time":1409.884717057,"data":"  C: B + HMM, MEG +30 s                                0.6164  [0.5470, 0.6573]\n"}
+,{"stream_name":"stdout","time":1409.884720656,"data":"  C: B + HMM (final A member)                          0.6794  [0.6098, 0.7238]\n"}
+,{"stream_name":"stdout","time":1409.884724496,"data":"  ctx stage, MEG -30 s                                 0.5747  [0.5139, 0.6395]\n"}
+,{"stream_name":"stdout","time":1409.884728172,"data":"  A: own window alone, MEG -30 s                       0.2422  [0.2025, 0.2881]\n"}
+,{"stream_name":"stdout","time":1409.884731667,"data":"  ctx stage, MEG +60 s                                 0.5391  [0.4681, 0.5905]\n"}
+,{"stream_name":"stdout","time":1409.884735133,"data":"  A: own window alone, MEG +60 s                       0.2159  [0.1687, 0.2593]\n"}
+,{"stream_name":"stdout","time":1409.884738636,"data":"  ctx stage, MEG +120 s                                0.5626  [0.5037, 0.6241]\n"}
+,{"stream_name":"stdout","time":1409.884742454,"data":"  A: own window alone, MEG +120 s                      0.1764  [0.1553, 0.2197]\n"}
+,{"stream_name":"stdout","time":1409.884745839,"data":"  B | native (sanity)                                  0.6856  [0.6175, 0.7309]\n"}
+,{"stream_name":"stdout","time":1409.884749893,"data":"  C | native (sanity)                                  0.6794  [0.6098, 0.7238]\n"}
+,{"stream_name":"stdout","time":1409.884753413,"data":"  B | same-word swap                                   0.4550  [0.3784, 0.4900]\n"}
+,{"stream_name":"stdout","time":1409.884756761,"data":"  C | same-word swap                                   0.4416  [0.3607, 0.4680]\n"}
+,{"stream_name":"stdout","time":1409.884760205,"data":"  B | different-word swap                              0.3211  [0.2742, 0.3694]\n"}
+,{"stream_name":"stdout","time":1409.884763704,"data":"  C | different-word swap                              0.3072  [0.2538, 0.3569]\n"}
+,{"stream_name":"stdout","time":1409.884767193,"data":"  B | neighbours -\u003e same words elsewhere               0.3926  [0.3470, 0.4527]\n"}
+,{"stream_name":"stdout","time":1409.884771144,"data":"  C | neighbours -\u003e same words elsewhere               0.4355  [0.3827, 0.4926]\n"}
+,{"stream_name":"stdout","time":1409.884774536,"data":"  B | neighbours -\u003e random words                       0.2881  [0.2474, 0.3400]\n"}
+,{"stream_name":"stdout","time":1409.884778171,"data":"  C | neighbours -\u003e random words                       0.3076  [0.2524, 0.3531]\n"}
+,{"stream_name":"stdout","time":1409.884781671,"data":"  Δ B - A (context gain)                                       +0.2899  [+0.2201, +0.3590]\n"}
+,{"stream_name":"stdout","time":1409.884785331,"data":"  Δ A - A +30 s (time-locked MEG, own window)                  +0.1495  [+0.0910, +0.2051]\n"}
+,{"stream_name":"stdout","time":1409.884802833,"data":"  Δ B - B +30 s (time-locked MEG, with context)                +0.0884  [+0.0274, +0.1505]\n"}
+,{"stream_name":"stdout","time":1409.884806557,"data":"  Δ B +30 s - B +30 s even (onset spacing via overlap)         +0.2657  [+0.1963, +0.3328]\n"}
+,{"stream_name":"stdout","time":1409.884810121,"data":"  Δ B +30 s even - B zero-MEG                                  -0.0026  [-0.0718, +0.0580]\n"}
+,{"stream_name":"stdout","time":1409.884813862,"data":"  Δ B random windows - B zero-MEG                              -0.0610  [-0.1272, +0.0031]\n"}
+,{"stream_name":"stdout","time":1409.884817428,"data":"  Δ B zero-MEG - text HMM                                      +0.1042  [+0.0493, +0.1749]\n"}
+,{"stream_name":"stdout","time":1409.88482487,"data":"  Δ C - B                                                      -0.0077  [-0.0416, +0.0279]\n"}
+,{"stream_name":"stdout","time":1409.884828484,"data":"  Δ C - timing HMM                                             +0.2006  [+0.1375, +0.2614]\n"}
+,{"stream_name":"stdout","time":1409.884832207,"data":"  Δ B | native (sanity) - B                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.884835758,"data":"  Δ B | same-word swap - B                                     -0.2389  [-0.2988, -0.1781]\n"}
+,{"stream_name":"stdout","time":1409.884839352,"data":"  Δ B | different-word swap - B                                -0.3535  [-0.4173, -0.2922]\n"}
+,{"stream_name":"stdout","time":1409.884843243,"data":"  Δ B | neighbours -\u003e same words elsewhere - B                 -0.2785  [-0.3417, -0.2139]\n"}
+,{"stream_name":"stdout","time":1409.88484678,"data":"  Δ B | neighbours -\u003e random words - B                         -0.3803  [-0.4475, -0.3120]\n"}
+,{"stream_name":"stdout","time":1409.884850395,"data":"  Δ C | native (sanity) - C                                    +0.0000  [+0.0000, +0.0000]\n"}
+,{"stream_name":"stdout","time":1409.884854235,"data":"  Δ C | same-word swap - C                                     -0.2496  [-0.3090, -0.1896]\n"}
+,{"stream_name":"stdout","time":1409.884857853,"data":"  Δ C | different-word swap - C                                -0.3635  [-0.4256, -0.3002]\n"}
+,{"stream_name":"stdout","time":1409.884861542,"data":"  Δ C | neighbours -\u003e same words elsewhere - C                 -0.2300  [-0.2927, -0.1646]\n"}
+,{"stream_name":"stdout","time":1409.884865311,"data":"  Δ C | neighbours -\u003e random words - C                         -0.3639  [-0.4282, -0.2976]\n"}
+,{"stream_name":"stdout","time":1409.88486877,"data":"  Δ B - B -30 s                                                +0.1002  [+0.0341, +0.1610]\n"}
+,{"stream_name":"stdout","time":1409.884872545,"data":"  Δ A - A -30 s                                                +0.1411  [+0.0640, +0.2103]\n"}
+,{"stream_name":"stdout","time":1409.884876521,"data":"  Δ B - B +60 s                                                +0.1428  [+0.0844, +0.2071]\n"}
+,{"stream_name":"stdout","time":1409.884880442,"data":"  Δ A - A +60 s                                                +0.1707  [+0.0992, +0.2466]\n"}
+,{"stream_name":"stdout","time":1409.884884282,"data":"  Δ B - B +120 s                                               +0.1113  [+0.0451, +0.1752]\n"}
+,{"stream_name":"stdout","time":1409.884887718,"data":"  Δ A - A +120 s                                               +0.2009  [+0.1417, +0.2598]\n"}
+,{"stream_name":"stdout","time":1409.884891211,"data":"\n"}
+,{"stream_name":"stdout","time":1409.884895054,"data":"swap coverage {'native (sanity)': 0.0, 'same-word swap': 0.9597, 'different-word swap': 1.0, 'neighbours -\u003e same words elsewhere': 0.5286, 'neighbours -\u003e random words': 1.0} | scored rows dropped by shift 34\n"}
+,{"stream_name":"stdout","time":1409.8848992,"data":"[   145s] done\n"}
+,{"stream_name":"stdout","time":1413.019323298,"data":"\n"}
+,{"stream_name":"stdout","time":1413.019360357,"data":"== all: 587 scored rows\n"}
+,{"stream_name":"stdout","time":1413.019366188,"data":"model       B   B+30   even   zero      A   A+30 |             timelocked                overlap     overlap-timelocked\n"}
+,{"stream_name":"stdout","time":1413.019371409,"data":"inc     0.700  0.630  0.284  0.328  0.334  0.237 |   +0.070 [+0.00,+0.11]   +0.346 [+0.30,+0.41]   +0.276 [+0.21,+0.39]\n"}
+,{"stream_name":"stdout","time":1413.019376374,"data":"b0      0.683  0.552  0.263  0.348  0.359  0.220 |   +0.131 [+0.04,+0.19]   +0.289 [+0.22,+0.34]   +0.158 [+0.05,+0.28]\n"}
+,{"stream_name":"stdout","time":1413.019395252,"data":"b1      0.680  0.579  0.289  0.282  0.387  0.187 |   +0.102 [+0.04,+0.15]   +0.290 [+0.23,+0.34]   +0.188 [+0.10,+0.28]\n"}
+,{"stream_name":"stdout","time":1413.01939931,"data":"w1      0.686  0.592  0.327  0.309  0.380  0.226 |   +0.093 [+0.02,+0.15]   +0.265 [+0.20,+0.33]   +0.172 [+0.07,+0.29]\n"}
+,{"stream_name":"stdout","time":1413.019403253,"data":"ens4    0.723  0.616  0.282  0.356  0.395  0.220 |   +0.107 [+0.05,+0.16]   +0.334 [+0.28,+0.39]   +0.227 [+0.15,+0.31]\n"}
+,{"stream_name":"stdout","time":1413.01940718,"data":"\n"}
+,{"stream_name":"stdout","time":1413.019410671,"data":"== MOCHA: 21 scored rows\n"}
+,{"stream_name":"stdout","time":1413.019414555,"data":"model       B   B+30   even   zero      A   A+30 |             timelocked                overlap     overlap-timelocked\n"}
+,{"stream_name":"stdout","time":1413.019418525,"data":"inc     1.000  0.654  0.256  0.474  0.487  0.410 |   +0.346 [+0.11,+0.50]   +0.397 [+0.17,+0.67]   +0.051 [-0.28,+0.50]\n"}
+,{"stream_name":"stdout","time":1413.019422457,"data":"b0      0.962  0.532  0.218  0.474  0.814  0.308 |   +0.429 [+0.18,+0.63]   +0.314 [+0.10,+0.50]   -0.115 [-0.50,+0.30]\n"}
+,{"stream_name":"stdout","time":1413.019426405,"data":"b1      0.872  0.603  0.173  0.333  0.564  0.308 |   +0.269 [+0.10,+0.44]   +0.429 [+0.19,+0.69]   +0.160 [-0.22,+0.58]\n"}
+,{"stream_name":"stdout","time":1413.019430532,"data":"w1      0.846  0.660  0.308  0.250  0.487  0.519 |   +0.186 [-0.06,+0.48]   +0.353 [+0.14,+0.56]   +0.167 [-0.27,+0.57]\n"}
+,{"stream_name":"stdout","time":1413.019434565,"data":"ens4    0.962  0.705  0.192  0.397  0.526  0.308 |   +0.256 [+0.09,+0.39]   +0.513 [+0.33,+0.65]   +0.256 [-0.02,+0.56]\n"}
+,{"stream_name":"stdout","time":1413.019438499,"data":"\n"}
+,{"stream_name":"stdout","time":1413.019441946,"data":"== Sherlock: 149 scored rows\n"}
+,{"stream_name":"stdout","time":1413.019445903,"data":"model       B   B+30   even   zero      A   A+30 |             timelocked                overlap     overlap-timelocked\n"}
+,{"stream_name":"stdout","time":1413.019449857,"data":"inc     0.729  0.618  0.310  0.391  0.455  0.269 |   +0.110 [+0.02,+0.19]   +0.308 [+0.26,+0.45]   +0.198 [+0.10,+0.38]\n"}
+,{"stream_name":"stdout","time":1413.019453776,"data":"b0      0.750  0.659  0.362  0.475  0.413  0.261 |   +0.091 [-0.01,+0.18]   +0.298 [+0.22,+0.42]   +0.207 [+0.09,+0.38]\n"}
+,{"stream_name":"stdout","time":1413.019457736,"data":"b1      0.739  0.646  0.352  0.301  0.451  0.235 |   +0.093 [+0.01,+0.21]   +0.294 [+0.20,+0.41]   +0.202 [+0.03,+0.37]\n"}
+,{"stream_name":"stdout","time":1413.019462497,"data":"w1      0.762  0.647  0.419  0.412  0.482  0.289 |   +0.115 [+0.04,+0.18]   +0.228 [+0.17,+0.39]   +0.113 [+0.02,+0.32]\n"}
+,{"stream_name":"stdout","time":1413.01946643,"data":"ens4    0.784  0.662  0.344  0.485  0.486  0.240 |   +0.123 [+0.05,+0.20]   +0.318 [+0.26,+0.45]   +0.195 [+0.11,+0.36]\n"}
+,{"stream_name":"stdout","time":1413.019470362,"data":"\n"}
+,{"stream_name":"stdout","time":1413.019473809,"data":"== TIMIT: 417 scored rows\n"}
+,{"stream_name":"stdout","time":1413.019477623,"data":"model       B   B+30   even   zero      A   A+30 |             timelocked                overlap     overlap-timelocked\n"}
+,{"stream_name":"stdout","time":1413.019481623,"data":"inc     0.636  0.636  0.280  0.310  0.336  0.261 |   +0.000 [-0.06,+0.06]   +0.356 [+0.29,+0.42]   +0.356 [+0.25,+0.45]\n"}
+,{"stream_name":"stdout","time":1413.019485543,"data":"b0      0.624  0.522  0.251  0.321  0.357  0.227 |   +0.102 [+0.01,+0.18]   +0.271 [+0.19,+0.34]   +0.168 [+0.04,+0.30]\n"}
+,{"stream_name":"stdout","time":1413.019489531,"data":"b1      0.624  0.548  0.266  0.307  0.362  0.186 |   +0.077 [+0.01,+0.14]   +0.282 [+0.22,+0.35]   +0.205 [+0.09,+0.32]\n"}
+,{"stream_name":"stdout","time":1413.019496424,"data":"w1      0.623  0.564  0.289  0.311  0.348  0.216 |   +0.059 [-0.01,+0.13]   +0.275 [+0.21,+0.34]   +0.215 [+0.11,+0.32]\n"}
+,{"stream_name":"stdout","time":1413.019500508,"data":"ens4    0.668  0.595  0.267  0.349  0.366  0.230 |   +0.073 [+0.01,+0.13]   +0.329 [+0.26,+0.39]   +0.256 [+0.17,+0.36]\n"}
+,{"stream_name":"stderr","time":1415.486576784,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1415.486616448,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1415.802962191,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1415.802991218,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1416.714263284,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1417.870596624,"data":"[NbConvertApp] Writing 309822 bytes to __results__.html\n"}
+]

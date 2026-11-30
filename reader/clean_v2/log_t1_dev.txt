@@ -1,0 +1,12 @@
+t1 | offset -1 | identity of the target only   real 0.690 [0.664, 0.72]  shifted 0.690  diff +0.000 [0.0, 0.0]  n=5177
+t1 | offset -1 | MEG only                      real 0.331 [0.316, 0.349]  shifted 0.212  diff +0.119 [0.1, 0.139]  n=5177
+t1 | offset -1 | MEG + identity                real 0.661 [0.634, 0.691]  shifted 0.567  diff +0.094 [0.067, 0.121]  n=5177
+    offset -1: MEG adds over the target's identity -0.030 [-0.053, -0.006]
+t1 | offset +1 | identity of the target only   real 0.657 [0.636, 0.689]  shifted 0.657  diff +0.000 [0.0, 0.0]  n=4582
+t1 | offset +1 | MEG only                      real 0.307 [0.291, 0.333]  shifted 0.199  diff +0.108 [0.086, 0.137]  n=4582
+t1 | offset +1 | MEG + identity                real 0.616 [0.593, 0.66]  shifted 0.541  diff +0.076 [0.047, 0.111]  n=4582
+    offset +1: MEG adds over the target's identity -0.040 [-0.065, -0.008]
+t1 | offset +2 | identity of the target only   real 0.462 [0.431, 0.489]  shifted 0.462  diff +0.000 [0.0, 0.0]  n=4056
+t1 | offset +2 | MEG only                      real 0.274 [0.261, 0.294]  shifted 0.221  diff +0.052 [0.034, 0.071]  n=4056
+t1 | offset +2 | MEG + identity                real 0.471 [0.441, 0.5]  shifted 0.396  diff +0.076 [0.047, 0.11]  n=4056
+    offset +2: MEG adds over the target's identity +0.010 [-0.02, 0.038]

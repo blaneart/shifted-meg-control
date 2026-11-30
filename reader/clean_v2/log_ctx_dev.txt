@@ -1,0 +1,32 @@
+ctx | per-word head (reference)                real 0.423 [0.4, 0.447]  shifted 0.226  diff +0.198 [0.173, 0.225]  n=5368
+reader/clean_v2/analyze.py:115: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+  [no overlap, with position] step 1000 loss 2.804  eval real 0.469 shifted 0.297  53s
+  [no overlap, with position] step 2000 loss 2.735  eval real 0.465 shifted 0.304  104s
+  [no overlap, with position] step 3000 loss 2.546  eval real 0.475 shifted 0.287  155s
+  [no overlap, with position] step 4000 loss 2.364  eval real 0.467 shifted 0.294  206s
+  [no overlap, with position] step 5000 loss 2.343  eval real 0.474 shifted 0.300  257s
+  [no overlap, with position] step 6000 loss 2.435  eval real 0.475 shifted 0.303  308s
+ctx | no overlap, with position                real 0.475 [0.451, 0.5]  shifted 0.303  diff +0.173 [0.141, 0.2]  n=5368
+    real-minus-shifted vs head: {'delta': -0.0253, 'ci': [-0.049, -0.001]}  gap probe r real/shift 0.295/0.079
+ctx | no overlap, with position | whole 4-9    real 0.422 [0.393, 0.453]  shifted 0.295  diff +0.126 [0.082, 0.166]  n=1886
+reader/clean_v2/analyze.py:115: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+  [no overlap, no position] step 1000 loss 2.899  eval real 0.449 shifted 0.258  51s
+  [no overlap, no position] step 2000 loss 2.696  eval real 0.453 shifted 0.258  101s
+  [no overlap, no position] step 3000 loss 2.653  eval real 0.444 shifted 0.257  152s
+  [no overlap, no position] step 4000 loss 2.476  eval real 0.446 shifted 0.270  203s
+  [no overlap, no position] step 5000 loss 2.562  eval real 0.451 shifted 0.262  254s
+  [no overlap, no position] step 6000 loss 2.453  eval real 0.453 shifted 0.263  304s
+ctx | no overlap, no position                  real 0.453 [0.429, 0.477]  shifted 0.263  diff +0.190 [0.164, 0.213]  n=5368
+    real-minus-shifted vs head: {'delta': -0.0079, 'ci': [-0.028, 0.012]}  gap probe r real/shift 0.276/0.065
+ctx | no overlap, no position | whole 4-9      real 0.418 [0.39, 0.451]  shifted 0.255  diff +0.164 [0.127, 0.198]  n=1886
+  [ordinary (overlap), no position] step 1000 loss 2.878  eval real 0.465 shifted 0.235  50s
+  [ordinary (overlap), no position] step 2000 loss 2.400  eval real 0.514 shifted 0.281  101s
+  [ordinary (overlap), no position] step 3000 loss 2.170  eval real 0.512 shifted 0.301  151s
+  [ordinary (overlap), no position] step 4000 loss 1.992  eval real 0.509 shifted 0.294  202s
+  [ordinary (overlap), no position] step 5000 loss 1.930  eval real 0.516 shifted 0.295  252s
+  [ordinary (overlap), no position] step 6000 loss 1.819  eval real 0.520 shifted 0.296  302s
+ctx | ordinary (overlap), no position          real 0.520 [0.498, 0.548]  shifted 0.296  diff +0.224 [0.194, 0.253]  n=5368
+    real-minus-shifted vs head: {'delta': 0.0261, 'ci': [-0.001, 0.057]}  gap probe r real/shift 0.697/0.635
+ctx | ordinary (overlap), no position | whole 4-9 real 0.495 [0.459, 0.53]  shifted 0.310  diff +0.184 [0.137, 0.23]  n=1886

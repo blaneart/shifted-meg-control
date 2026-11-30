@@ -1,0 +1,41 @@
+[{"stream_name":"stdout","time":27.384897738,"data":"[    14s] validator: 301 sentences, 2019 rows, 621 scored | {'MOCHA': {'sent': 14, 'rows': 92, 'scored': 21}, 'Sherlock': {'sent': 67, 'rows': 448, 'scored': 154}, 'TIMIT': {'sent': 220, 'rows': 1479, 'scored': 446}}\n"}
+,{"stream_name":"stdout","time":31.074624215,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":54.283708441,"data":"[    41s] encoded MOCHATIMIT_2_1 shift 0 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":82.798908751,"data":"[    70s] encoded Sherlock1_11_2 shift 0 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":104.58103732,"data":"[    91s] encoded Sherlock1_12_2 shift 0 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":161.686049968,"data":"[   148s] encoded TIMIT_12_1 shift 0 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":222.116586593,"data":"[   209s] encoded TIMIT_13_1 shift 0 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":282.080485867,"data":"[   269s] encoded TIMIT_14_1 shift 0 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":284.047391448,"data":"[   271s] encoded MOCHATIMIT_2_1 shift 30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":291.511536953,"data":"[   278s] encoded Sherlock1_11_2 shift 30 even None: 290/296 rows\n"}
+,{"stream_name":"stdout","time":295.248569552,"data":"[   282s] encoded Sherlock1_12_2 shift 30 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":307.568519043,"data":"[   294s] encoded TIMIT_12_1 shift 30 even None: 465/474 rows\n"}
+,{"stream_name":"stdout","time":320.125591211,"data":"[   307s] encoded TIMIT_13_1 shift 30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":333.059376696,"data":"[   320s] encoded TIMIT_14_1 shift 30 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":334.848806785,"data":"[   322s] encoded MOCHATIMIT_2_1 shift -30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":342.181038072,"data":"[   329s] encoded Sherlock1_11_2 shift -30 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":346.0999566,"data":"[   333s] encoded Sherlock1_12_2 shift -30 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":358.250599255,"data":"[   345s] encoded TIMIT_12_1 shift -30 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":370.780945512,"data":"[   357s] encoded TIMIT_13_1 shift -30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":384.065666524,"data":"[   371s] encoded TIMIT_14_1 shift -30 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":385.855297712,"data":"[   373s] encoded MOCHATIMIT_2_1 shift 60 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":392.863114411,"data":"[   380s] encoded Sherlock1_11_2 shift 60 even None: 279/296 rows\n"}
+,{"stream_name":"stdout","time":396.495893489,"data":"[   383s] encoded Sherlock1_12_2 shift 60 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":408.245161543,"data":"[   395s] encoded TIMIT_12_1 shift 60 even None: 457/474 rows\n"}
+,{"stream_name":"stdout","time":420.256269017,"data":"[   407s] encoded TIMIT_13_1 shift 60 even None: 468/487 rows\n"}
+,{"stream_name":"stdout","time":433.165363067,"data":"[   420s] encoded TIMIT_14_1 shift 60 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":434.955442879,"data":"[   422s] encoded MOCHATIMIT_2_1 shift 120 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":441.914516422,"data":"[   429s] encoded Sherlock1_11_2 shift 120 even None: 274/296 rows\n"}
+,{"stream_name":"stdout","time":445.570735819,"data":"[   432s] encoded Sherlock1_12_2 shift 120 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":456.971727696,"data":"[   444s] encoded TIMIT_12_1 shift 120 even None: 443/474 rows\n"}
+,{"stream_name":"stdout","time":468.856330133,"data":"[   456s] encoded TIMIT_13_1 shift 120 even None: 463/487 rows\n"}
+,{"stream_name":"stdout","time":481.162253279,"data":"[   468s] encoded TIMIT_14_1 shift 120 even None: 476/518 rows\n"}
+,{"stream_name":"stdout","time":481.271793623,"data":"[   468s] cls head saved for aug_e\n"}
+,{"stream_name":"stdout","time":481.273780521,"data":"['step0_scores_aug_e.npz']\n"}
+,{"stream_name":"stderr","time":484.537106713,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":484.537151847,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":484.842468093,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":484.84254021,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":485.79342945,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":486.9691855,"data":"[NbConvertApp] Writing 298303 bytes to __results__.html\n"}
+]

@@ -1,0 +1,5 @@
+mean log gap by corpus: {'MOCHA': 0.284, 'Sherlock': 0.225, 'TIMIT': 0.253}
+r(corpus mean only, true gap) = 0.092
+inc B: r=0.94 within-corpus=0.94 | B_shift: r=0.93 within-corpus=0.93 | A: r=0.24 within-corpus=0.24 | A_shift: r=0.04 within-corpus=0.03
+w1 B: r=0.89 within-corpus=0.89 | B_shift: r=0.86 within-corpus=0.86 | A: r=0.22 within-corpus=0.20 | A_shift: r=0.05 within-corpus=0.02
+mean B: r=0.94 within-corpus=0.94 | B_shift: r=0.92 within-corpus=0.92 | A: r=0.27 within-corpus=0.25 | A_shift: r=0.07 within-corpus=0.03

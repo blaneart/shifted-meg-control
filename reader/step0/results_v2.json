@@ -1,0 +1,1171 @@
+{
+ "system": "w1 encoder + refit ctx (brain-only) + tables51 HMM",
+ "views": {
+  "TIMIT": {
+   "text": {
+    "bacc10": 0.2141,
+    "ci95": [
+     0.1642,
+     0.2475
+    ]
+   },
+   "timing": {
+    "bacc10": 0.4376,
+    "ci95": [
+     0.3708,
+     0.4893
+    ]
+   },
+   "B_zero": {
+    "bacc10": 0.3134,
+    "ci95": [
+     0.2775,
+     0.3737
+    ]
+   },
+   "B_random": {
+    "bacc10": 0.2778,
+    "ci95": [
+     0.2213,
+     0.3352
+    ]
+   },
+   "B_shift_even": {
+    "bacc10": 0.2894,
+    "ci95": [
+     0.2336,
+     0.3303
+    ]
+   },
+   "B_shift": {
+    "bacc10": 0.5644,
+    "ci95": [
+     0.4988,
+     0.621
+    ]
+   },
+   "A_shift": {
+    "bacc10": 0.2105,
+    "ci95": [
+     0.1768,
+     0.27
+    ]
+   },
+   "A": {
+    "bacc10": 0.3556,
+    "ci95": [
+     0.3041,
+     0.4153
+    ]
+   },
+   "B": {
+    "bacc10": 0.6335,
+    "ci95": [
+     0.5676,
+     0.6939
+    ]
+   },
+   "C_shift": {
+    "bacc10": 0.5753,
+    "ci95": [
+     0.5081,
+     0.6334
+    ]
+   },
+   "C": {
+    "bacc10": 0.6284,
+    "ci95": [
+     0.5564,
+     0.6877
+    ]
+   },
+   "B | native (sanity)": {
+    "bacc10": 0.6335,
+    "ci95": [
+     0.5676,
+     0.6939
+    ]
+   },
+   "C | native (sanity)": {
+    "bacc10": 0.6284,
+    "ci95": [
+     0.5564,
+     0.6877
+    ]
+   },
+   "B | same-word swap": {
+    "bacc10": 0.3878,
+    "ci95": [
+     0.316,
+     0.4358
+    ]
+   },
+   "C | same-word swap": {
+    "bacc10": 0.3936,
+    "ci95": [
+     0.32,
+     0.4304
+    ]
+   },
+   "B | different-word swap": {
+    "bacc10": 0.2939,
+    "ci95": [
+     0.2457,
+     0.3524
+    ]
+   },
+   "C | different-word swap": {
+    "bacc10": 0.279,
+    "ci95": [
+     0.2259,
+     0.3384
+    ]
+   },
+   "B | neighbours -> same words elsewhere": {
+    "bacc10": 0.3675,
+    "ci95": [
+     0.3183,
+     0.4379
+    ]
+   },
+   "C | neighbours -> same words elsewhere": {
+    "bacc10": 0.4298,
+    "ci95": [
+     0.3787,
+     0.4968
+    ]
+   },
+   "B | neighbours -> random words": {
+    "bacc10": 0.3157,
+    "ci95": [
+     0.2571,
+     0.366
+    ]
+   },
+   "C | neighbours -> random words": {
+    "bacc10": 0.3388,
+    "ci95": [
+     0.2654,
+     0.3819
+    ]
+   },
+   "diffs": {
+    "B - A (context gain)": {
+     "delta": 0.2705,
+     "ci95": [
+      0.1897,
+      0.3524
+     ]
+    },
+    "A - A +30 s (time-locked MEG, own window)": {
+     "delta": 0.1386,
+     "ci95": [
+      0.073,
+      0.1982
+     ]
+    },
+    "B - B +30 s (time-locked MEG, with context)": {
+     "delta": 0.0702,
+     "ci95": [
+      0.0024,
+      0.1389
+     ]
+    },
+    "B +30 s - B +30 s even (onset spacing via overlap)": {
+     "delta": 0.2769,
+     "ci95": [
+      0.2196,
+      0.3357
+     ]
+    },
+    "B +30 s even - B zero-MEG": {
+     "delta": -0.0424,
+     "ci95": [
+      -0.1094,
+      0.026
+     ]
+    },
+    "B random windows - B zero-MEG": {
+     "delta": -0.0447,
+     "ci95": [
+      -0.1157,
+      0.0187
+     ]
+    },
+    "B zero-MEG - text HMM": {
+     "delta": 0.1192,
+     "ci95": [
+      0.0624,
+      0.1787
+     ]
+    },
+    "C - B": {
+     "delta": -0.0072,
+     "ci95": [
+      -0.0524,
+      0.0427
+     ]
+    },
+    "C - timing HMM": {
+     "delta": 0.1907,
+     "ci95": [
+      0.1107,
+      0.2656
+     ]
+    },
+    "B | native (sanity) - B": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "B | same-word swap - B": {
+     "delta": -0.2513,
+     "ci95": [
+      -0.3269,
+      -0.1811
+     ]
+    },
+    "B | different-word swap - B": {
+     "delta": -0.3313,
+     "ci95": [
+      -0.4006,
+      -0.2612
+     ]
+    },
+    "B | neighbours -> same words elsewhere - B": {
+     "delta": -0.2529,
+     "ci95": [
+      -0.3191,
+      -0.1811
+     ]
+    },
+    "B | neighbours -> random words - B": {
+     "delta": -0.3156,
+     "ci95": [
+      -0.3802,
+      -0.2534
+     ]
+    },
+    "C | native (sanity) - C": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "C | same-word swap - C": {
+     "delta": -0.2437,
+     "ci95": [
+      -0.3187,
+      -0.1646
+     ]
+    },
+    "C | different-word swap - C": {
+     "delta": -0.3414,
+     "ci95": [
+      -0.403,
+      -0.2787
+     ]
+    },
+    "C | neighbours -> same words elsewhere - C": {
+     "delta": -0.1852,
+     "ci95": [
+      -0.2533,
+      -0.1166
+     ]
+    },
+    "C | neighbours -> random words - C": {
+     "delta": -0.2978,
+     "ci95": [
+      -0.3638,
+      -0.2319
+     ]
+    }
+   },
+   "n_scored": 436,
+   "n_sentences": 198
+  },
+  "MOCHA": {
+   "text": {
+    "bacc10": 0.2308,
+    "ci95": [
+     0.1111,
+     0.375
+    ]
+   },
+   "timing": {
+    "bacc10": 0.2692,
+    "ci95": [
+     0.1111,
+     0.3667
+    ]
+   },
+   "B_zero": {
+    "bacc10": 0.25,
+    "ci95": [
+     0.0909,
+     0.3557
+    ]
+   },
+   "B_random": {
+    "bacc10": 0.3462,
+    "ci95": [
+     0.2082,
+     0.4723
+    ]
+   },
+   "B_shift_even": {
+    "bacc10": 0.3077,
+    "ci95": [
+     0.0909,
+     0.5
+    ]
+   },
+   "B_shift": {
+    "bacc10": 0.6603,
+    "ci95": [
+     0.4259,
+     0.8409
+    ]
+   },
+   "A_shift": {
+    "bacc10": 0.5192,
+    "ci95": [
+     0.395,
+     0.675
+    ]
+   },
+   "A": {
+    "bacc10": 0.4872,
+    "ci95": [
+     0.3636,
+     0.6333
+    ]
+   },
+   "B": {
+    "bacc10": 0.8462,
+    "ci95": [
+     0.6667,
+     1.0
+    ]
+   },
+   "C_shift": {
+    "bacc10": 0.6026,
+    "ci95": [
+     0.3469,
+     0.7833
+    ]
+   },
+   "C": {
+    "bacc10": 0.8397,
+    "ci95": [
+     0.7082,
+     0.9697
+    ]
+   },
+   "B | native (sanity)": {
+    "bacc10": 0.8462,
+    "ci95": [
+     0.6667,
+     1.0
+    ]
+   },
+   "C | native (sanity)": {
+    "bacc10": 0.8397,
+    "ci95": [
+     0.7082,
+     0.9697
+    ]
+   },
+   "B | same-word swap": {
+    "bacc10": 0.7179,
+    "ci95": [
+     0.4889,
+     0.8637
+    ]
+   },
+   "C | same-word swap": {
+    "bacc10": 0.5769,
+    "ci95": [
+     0.3333,
+     0.6602
+    ]
+   },
+   "B | different-word swap": {
+    "bacc10": 0.3654,
+    "ci95": [
+     0.1944,
+     0.508
+    ]
+   },
+   "C | different-word swap": {
+    "bacc10": 0.1923,
+    "ci95": [
+     0.0,
+     0.2857
+    ]
+   },
+   "B | neighbours -> same words elsewhere": {
+    "bacc10": 0.7179,
+    "ci95": [
+     0.5556,
+     0.8636
+    ]
+   },
+   "C | neighbours -> same words elsewhere": {
+    "bacc10": 0.6987,
+    "ci95": [
+     0.525,
+     0.8561
+    ]
+   },
+   "B | neighbours -> random words": {
+    "bacc10": 0.3462,
+    "ci95": [
+     0.1667,
+     0.5
+    ]
+   },
+   "C | neighbours -> random words": {
+    "bacc10": 0.2692,
+    "ci95": [
+     0.1364,
+     0.4
+    ]
+   },
+   "diffs": {
+    "B - A (context gain)": {
+     "delta": 0.3477,
+     "ci95": [
+      0.1667,
+      0.5152
+     ]
+    },
+    "A - A +30 s (time-locked MEG, own window)": {
+     "delta": -0.0345,
+     "ci95": [
+      -0.2188,
+      0.1546
+     ]
+    },
+    "B - B +30 s (time-locked MEG, with context)": {
+     "delta": 0.1971,
+     "ci95": [
+      -0.0728,
+      0.4889
+     ]
+    },
+    "B +30 s - B +30 s even (onset spacing via overlap)": {
+     "delta": 0.3564,
+     "ci95": [
+      0.1427,
+      0.5667
+     ]
+    },
+    "B +30 s even - B zero-MEG": {
+     "delta": 0.0696,
+     "ci95": [
+      -0.0417,
+      0.1905
+     ]
+    },
+    "B random windows - B zero-MEG": {
+     "delta": 0.12,
+     "ci95": [
+      -0.0667,
+      0.3333
+     ]
+    },
+    "B zero-MEG - text HMM": {
+     "delta": -0.0279,
+     "ci95": [
+      -0.2,
+      0.1482
+     ]
+    },
+    "C - B": {
+     "delta": -0.0026,
+     "ci95": [
+      -0.1,
+      0.1072
+     ]
+    },
+    "C - timing HMM": {
+     "delta": 0.5932,
+     "ci95": [
+      0.41,
+      0.796
+     ]
+    },
+    "B | native (sanity) - B": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "B | same-word swap - B": {
+     "delta": -0.1589,
+     "ci95": [
+      -0.2778,
+      -0.0606
+     ]
+    },
+    "B | different-word swap - B": {
+     "delta": -0.4944,
+     "ci95": [
+      -0.6668,
+      -0.3142
+     ]
+    },
+    "B | neighbours -> same words elsewhere - B": {
+     "delta": -0.1275,
+     "ci95": [
+      -0.3125,
+      0.0556
+     ]
+    },
+    "B | neighbours -> random words - B": {
+     "delta": -0.5,
+     "ci95": [
+      -0.6667,
+      -0.3035
+     ]
+    },
+    "C | native (sanity) - C": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "C | same-word swap - C": {
+     "delta": -0.3274,
+     "ci95": [
+      -0.4908,
+      -0.1667
+     ]
+    },
+    "C | different-word swap - C": {
+     "delta": -0.662,
+     "ci95": [
+      -0.8446,
+      -0.5065
+     ]
+    },
+    "C | neighbours -> same words elsewhere - C": {
+     "delta": -0.1464,
+     "ci95": [
+      -0.2778,
+      0.0
+     ]
+    },
+    "C | neighbours -> random words - C": {
+     "delta": -0.5621,
+     "ci95": [
+      -0.6945,
+      -0.4249
+     ]
+    }
+   },
+   "n_scored": 21,
+   "n_sentences": 12
+  },
+  "Sherlock": {
+   "text": {
+    "bacc10": 0.1205,
+    "ci95": [
+     0.0429,
+     0.1694
+    ]
+   },
+   "timing": {
+    "bacc10": 0.4994,
+    "ci95": [
+     0.3689,
+     0.5465
+    ]
+   },
+   "B_zero": {
+    "bacc10": 0.4117,
+    "ci95": [
+     0.3513,
+     0.5024
+    ]
+   },
+   "B_random": {
+    "bacc10": 0.1731,
+    "ci95": [
+     0.1267,
+     0.2401
+    ]
+   },
+   "B_shift_even": {
+    "bacc10": 0.419,
+    "ci95": [
+     0.3085,
+     0.4581
+    ]
+   },
+   "B_shift": {
+    "bacc10": 0.6486,
+    "ci95": [
+     0.587,
+     0.7416
+    ]
+   },
+   "A_shift": {
+    "bacc10": 0.2906,
+    "ci95": [
+     0.2449,
+     0.3888
+    ]
+   },
+   "A": {
+    "bacc10": 0.4834,
+    "ci95": [
+     0.4226,
+     0.5994
+    ]
+   },
+   "B": {
+    "bacc10": 0.7631,
+    "ci95": [
+     0.6977,
+     0.8497
+    ]
+   },
+   "C_shift": {
+    "bacc10": 0.6715,
+    "ci95": [
+     0.5812,
+     0.7534
+    ]
+   },
+   "C": {
+    "bacc10": 0.7271,
+    "ci95": [
+     0.6527,
+     0.8119
+    ]
+   },
+   "B | native (sanity)": {
+    "bacc10": 0.7631,
+    "ci95": [
+     0.6977,
+     0.8497
+    ]
+   },
+   "C | native (sanity)": {
+    "bacc10": 0.7271,
+    "ci95": [
+     0.6527,
+     0.8119
+    ]
+   },
+   "B | same-word swap": {
+    "bacc10": 0.4879,
+    "ci95": [
+     0.3719,
+     0.5371
+    ]
+   },
+   "C | same-word swap": {
+    "bacc10": 0.4487,
+    "ci95": [
+     0.308,
+     0.494
+    ]
+   },
+   "B | different-word swap": {
+    "bacc10": 0.3395,
+    "ci95": [
+     0.2544,
+     0.406
+    ]
+   },
+   "C | different-word swap": {
+    "bacc10": 0.3118,
+    "ci95": [
+     0.2128,
+     0.3863
+    ]
+   },
+   "B | neighbours -> same words elsewhere": {
+    "bacc10": 0.3801,
+    "ci95": [
+     0.311,
+     0.469
+    ]
+   },
+   "C | neighbours -> same words elsewhere": {
+    "bacc10": 0.3524,
+    "ci95": [
+     0.2835,
+     0.4469
+    ]
+   },
+   "B | neighbours -> random words": {
+    "bacc10": 0.2889,
+    "ci95": [
+     0.1927,
+     0.3625
+    ]
+   },
+   "C | neighbours -> random words": {
+    "bacc10": 0.2418,
+    "ci95": [
+     0.1608,
+     0.3085
+    ]
+   },
+   "diffs": {
+    "B - A (context gain)": {
+     "delta": 0.2613,
+     "ci95": [
+      0.1662,
+      0.3555
+     ]
+    },
+    "A - A +30 s (time-locked MEG, own window)": {
+     "delta": 0.1995,
+     "ci95": [
+      0.0969,
+      0.3038
+     ]
+    },
+    "B - B +30 s (time-locked MEG, with context)": {
+     "delta": 0.1112,
+     "ci95": [
+      0.0404,
+      0.1735
+     ]
+    },
+    "B +30 s - B +30 s even (onset spacing via overlap)": {
+     "delta": 0.2778,
+     "ci95": [
+      0.1715,
+      0.3874
+     ]
+    },
+    "B +30 s even - B zero-MEG": {
+     "delta": -0.0402,
+     "ci95": [
+      -0.1384,
+      0.0573
+     ]
+    },
+    "B random windows - B zero-MEG": {
+     "delta": -0.2401,
+     "ci95": [
+      -0.3338,
+      -0.1423
+     ]
+    },
+    "B zero-MEG - text HMM": {
+     "delta": 0.3214,
+     "ci95": [
+      0.2287,
+      0.4149
+     ]
+    },
+    "C - B": {
+     "delta": -0.0422,
+     "ci95": [
+      -0.0649,
+      -0.0201
+     ]
+    },
+    "C - timing HMM": {
+     "delta": 0.2723,
+     "ci95": [
+      0.1884,
+      0.3621
+     ]
+    },
+    "B | native (sanity) - B": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "B | same-word swap - B": {
+     "delta": -0.3165,
+     "ci95": [
+      -0.4016,
+      -0.2339
+     ]
+    },
+    "B | different-word swap - B": {
+     "delta": -0.4395,
+     "ci95": [
+      -0.5371,
+      -0.3511
+     ]
+    },
+    "B | neighbours -> same words elsewhere - B": {
+     "delta": -0.3827,
+     "ci95": [
+      -0.492,
+      -0.2794
+     ]
+    },
+    "B | neighbours -> random words - B": {
+     "delta": -0.4937,
+     "ci95": [
+      -0.6034,
+      -0.3951
+     ]
+    },
+    "C | native (sanity) - C": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "C | same-word swap - C": {
+     "delta": -0.3256,
+     "ci95": [
+      -0.4157,
+      -0.2416
+     ]
+    },
+    "C | different-word swap - C": {
+     "delta": -0.4291,
+     "ci95": [
+      -0.5479,
+      -0.3187
+     ]
+    },
+    "C | neighbours -> same words elsewhere - C": {
+     "delta": -0.3648,
+     "ci95": [
+      -0.4639,
+      -0.2642
+     ]
+    },
+    "C | neighbours -> random words - C": {
+     "delta": -0.4958,
+     "ci95": [
+      -0.6042,
+      -0.3956
+     ]
+    }
+   },
+   "n_scored": 152,
+   "n_sentences": 58
+  },
+  "all": {
+   "text": {
+    "bacc10": 0.2441,
+    "ci95": [
+     0.1741,
+     0.2625
+    ]
+   },
+   "timing": {
+    "bacc10": 0.489,
+    "ci95": [
+     0.4118,
+     0.5217
+    ]
+   },
+   "B_zero": {
+    "bacc10": 0.3115,
+    "ci95": [
+     0.2826,
+     0.3735
+    ]
+   },
+   "B_random": {
+    "bacc10": 0.2666,
+    "ci95": [
+     0.2161,
+     0.3147
+    ]
+   },
+   "B_shift_even": {
+    "bacc10": 0.3269,
+    "ci95": [
+     0.2719,
+     0.368
+    ]
+   },
+   "B_shift": {
+    "bacc10": 0.5929,
+    "ci95": [
+     0.5311,
+     0.6447
+    ]
+   },
+   "A_shift": {
+    "bacc10": 0.2244,
+    "ci95": [
+     0.1947,
+     0.279
+    ]
+   },
+   "A": {
+    "bacc10": 0.3855,
+    "ci95": [
+     0.3426,
+     0.4403
+    ]
+   },
+   "B": {
+    "bacc10": 0.6927,
+    "ci95": [
+     0.6275,
+     0.7437
+    ]
+   },
+   "C_shift": {
+    "bacc10": 0.6194,
+    "ci95": [
+     0.5476,
+     0.664
+    ]
+   },
+   "C": {
+    "bacc10": 0.686,
+    "ci95": [
+     0.6191,
+     0.7314
+    ]
+   },
+   "B | native (sanity)": {
+    "bacc10": 0.6927,
+    "ci95": [
+     0.6275,
+     0.7437
+    ]
+   },
+   "C | native (sanity)": {
+    "bacc10": 0.686,
+    "ci95": [
+     0.6191,
+     0.7314
+    ]
+   },
+   "B | same-word swap": {
+    "bacc10": 0.4525,
+    "ci95": [
+     0.3732,
+     0.4859
+    ]
+   },
+   "C | same-word swap": {
+    "bacc10": 0.4463,
+    "ci95": [
+     0.3689,
+     0.4726
+    ]
+   },
+   "B | different-word swap": {
+    "bacc10": 0.32,
+    "ci95": [
+     0.2727,
+     0.3689
+    ]
+   },
+   "C | different-word swap": {
+    "bacc10": 0.3089,
+    "ci95": [
+     0.2549,
+     0.3601
+    ]
+   },
+   "B | neighbours -> same words elsewhere": {
+    "bacc10": 0.3916,
+    "ci95": [
+     0.3428,
+     0.4461
+    ]
+   },
+   "C | neighbours -> same words elsewhere": {
+    "bacc10": 0.442,
+    "ci95": [
+     0.3931,
+     0.498
+    ]
+   },
+   "B | neighbours -> random words": {
+    "bacc10": 0.2887,
+    "ci95": [
+     0.2488,
+     0.3414
+    ]
+   },
+   "C | neighbours -> random words": {
+    "bacc10": 0.3079,
+    "ci95": [
+     0.2571,
+     0.35
+    ]
+   },
+   "diffs": {
+    "B - A (context gain)": {
+     "delta": 0.2925,
+     "ci95": [
+      0.2237,
+      0.3654
+     ]
+    },
+    "A - A +30 s (time-locked MEG, own window)": {
+     "delta": 0.1556,
+     "ci95": [
+      0.0991,
+      0.2074
+     ]
+    },
+    "B - B +30 s (time-locked MEG, with context)": {
+     "delta": 0.0944,
+     "ci95": [
+      0.039,
+      0.1577
+     ]
+    },
+    "B +30 s - B +30 s even (onset spacing via overlap)": {
+     "delta": 0.2669,
+     "ci95": [
+      0.1995,
+      0.3342
+     ]
+    },
+    "B +30 s even - B zero-MEG": {
+     "delta": -0.0026,
+     "ci95": [
+      -0.074,
+      0.0569
+     ]
+    },
+    "B random windows - B zero-MEG": {
+     "delta": -0.06,
+     "ci95": [
+      -0.1258,
+      0.0001
+     ]
+    },
+    "B zero-MEG - text HMM": {
+     "delta": 0.102,
+     "ci95": [
+      0.0459,
+      0.171
+     ]
+    },
+    "C - B": {
+     "delta": -0.0082,
+     "ci95": [
+      -0.0411,
+      0.0278
+     ]
+    },
+    "C - timing HMM": {
+     "delta": 0.2067,
+     "ci95": [
+      0.1457,
+      0.2697
+     ]
+    },
+    "B | native (sanity) - B": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "B | same-word swap - B": {
+     "delta": -0.2493,
+     "ci95": [
+      -0.3109,
+      -0.187
+     ]
+    },
+    "B | different-word swap - B": {
+     "delta": -0.3629,
+     "ci95": [
+      -0.4232,
+      -0.2969
+     ]
+    },
+    "B | neighbours -> same words elsewhere - B": {
+     "delta": -0.2882,
+     "ci95": [
+      -0.3524,
+      -0.225
+     ]
+    },
+    "B | neighbours -> random words - B": {
+     "delta": -0.3874,
+     "ci95": [
+      -0.46,
+      -0.321
+     ]
+    },
+    "C | native (sanity) - C": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "C | same-word swap - C": {
+     "delta": -0.2516,
+     "ci95": [
+      -0.3124,
+      -0.1909
+     ]
+    },
+    "C | different-word swap - C": {
+     "delta": -0.3681,
+     "ci95": [
+      -0.4287,
+      -0.3062
+     ]
+    },
+    "C | neighbours -> same words elsewhere - C": {
+     "delta": -0.2308,
+     "ci95": [
+      -0.2875,
+      -0.1698
+     ]
+    },
+    "C | neighbours -> random words - C": {
+     "delta": -0.3713,
+     "ci95": [
+      -0.432,
+      -0.3066
+     ]
+    }
+   },
+   "n_scored": 609,
+   "n_sentences": 268
+  }
+ },
+ "labels": {
+  "text": "no MEG: text-bigram HMM",
+  "timing": "no MEG: HMM + onset-gap durations",
+  "B_zero": "ctx stage, all-zero MEG (position+length only)",
+  "B_random": "ctx stage, every window from another sentence",
+  "B_shift_even": "ctx stage, MEG +30 s, windows evenly spaced",
+  "B_shift": "ctx stage, MEG +30 s, real onset spacing",
+  "A_shift": "A: own window alone, MEG +30 s",
+  "A": "A: own window alone (ctx stage, 1 word)",
+  "B": "B: ctx stage, real MEG",
+  "C_shift": "C: B + HMM, MEG +30 s",
+  "C": "C: B + HMM (final A member)"
+ },
+ "swap_coverage": {
+  "native (sanity)": 0.0,
+  "same-word swap": 0.9597,
+  "different-word swap": 1.0,
+  "neighbours -> same words elsewhere": 0.5286,
+  "neighbours -> random words": 1.0
+ },
+ "scored_rows_dropped_by_shift": 12,
+ "seconds": 155
+}

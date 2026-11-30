@@ -1,0 +1,10 @@
+t3 | MEG names a vocabulary word correctly (top-1) 0.189; 0.323 of words are in the vocabulary -> exact neighbour identity available for about 0.061 of neighbours
+t3 | neighbours known with accuracy 0.00: text model alone 0.283  + MEG head 0.409  (MEG head alone 0.423)  tuned weight 0.1: 0.426
+t3 | neighbours known with accuracy 0.05: text model alone 0.297  + MEG head 0.412  (MEG head alone 0.423)  tuned weight 0.1: 0.427
+t3 | neighbours known with accuracy 0.10: text model alone 0.307  + MEG head 0.422  (MEG head alone 0.423)  tuned weight 0.1: 0.429
+t3 | neighbours known with accuracy 0.20: text model alone 0.347  + MEG head 0.437  (MEG head alone 0.423)  tuned weight 0.5: 0.442
+t3 | neighbours known with accuracy 0.40: text model alone 0.485  + MEG head 0.500  (MEG head alone 0.423)  tuned weight 1: 0.500
+t3 | neighbours known with accuracy 0.60: text model alone 0.615  + MEG head 0.603  (MEG head alone 0.423)  tuned weight 1: 0.603
+t3 | neighbours known with accuracy 0.80: text model alone 0.732  + MEG head 0.724  (MEG head alone 0.423)  tuned weight 1: 0.724
+t3 | neighbours known with accuracy 1.00: text model alone 0.874  + MEG head 0.859  (MEG head alone 0.423)  tuned weight 1: 0.859
+.venv/bin/python reader/clean_v2/analyze.py reader/clean_v2/latents/c2_d100 t  40.04s user 11.34s system 63% cpu 1:20.62 total

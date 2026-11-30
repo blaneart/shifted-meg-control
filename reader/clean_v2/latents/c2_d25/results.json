@@ -1,0 +1,234 @@
+{
+ "head@dev": {
+  "head | all vocabulary words": {
+   "real": 0.3217,
+   "real_ci": [
+    0.305,
+    0.342
+   ],
+   "shift": 0.2103,
+   "shift_ci": [
+    0.194,
+    0.231
+   ],
+   "diff": 0.1114,
+   "diff_ci": [
+    0.094,
+    0.131
+   ],
+   "n": 5368,
+   "sentences": 1643
+  },
+  "head | words in sentences": {
+   "real": 0.3217,
+   "real_ci": [
+    0.305,
+    0.342
+   ],
+   "shift": 0.2103,
+   "shift_ci": [
+    0.194,
+    0.231
+   ],
+   "diff": 0.1114,
+   "diff_ci": [
+    0.094,
+    0.131
+   ],
+   "n": 5368,
+   "sentences": 1643
+  },
+  "head | whole 4-9-word sentences": {
+   "real": 0.3043,
+   "real_ci": [
+    0.277,
+    0.33
+   ],
+   "shift": 0.227,
+   "shift_ci": [
+    0.206,
+    0.25
+   ],
+   "diff": 0.0773,
+   "diff_ci": [
+    0.043,
+    0.11
+   ],
+   "n": 1886,
+   "sentences": 891
+  },
+  "head | MOCHATIMIT": {
+   "real": 0.3103,
+   "real_ci": [
+    0.271,
+    0.375
+   ],
+   "shift": 0.2018,
+   "shift_ci": [
+    0.169,
+    0.259
+   ],
+   "diff": 0.1086,
+   "diff_ci": [
+    0.05,
+    0.171
+   ],
+   "n": 504,
+   "sentences": 214
+  },
+  "head | Sherlock1": {
+   "real": 0.3323,
+   "real_ci": [
+    0.312,
+    0.376
+   ],
+   "shift": 0.2357,
+   "shift_ci": [
+    0.197,
+    0.267
+   ],
+   "diff": 0.0966,
+   "diff_ci": [
+    0.067,
+    0.154
+   ],
+   "n": 1292,
+   "sentences": 191
+  },
+  "head | TIMIT": {
+   "real": 0.3146,
+   "real_ci": [
+    0.297,
+    0.338
+   ],
+   "shift": 0.2164,
+   "shift_ci": [
+    0.197,
+    0.241
+   ],
+   "diff": 0.0982,
+   "diff_ci": [
+    0.075,
+    0.121
+   ],
+   "n": 3572,
+   "sentences": 1238
+  }
+ },
+ "head@test": {
+  "head | all vocabulary words": {
+   "real": 0.2956,
+   "real_ci": [
+    0.281,
+    0.313
+   ],
+   "shift": 0.1992,
+   "shift_ci": [
+    0.188,
+    0.212
+   ],
+   "diff": 0.0964,
+   "diff_ci": [
+    0.075,
+    0.118
+   ],
+   "n": 3897,
+   "sentences": 808
+  },
+  "head | words in sentences": {
+   "real": 0.2956,
+   "real_ci": [
+    0.281,
+    0.313
+   ],
+   "shift": 0.1992,
+   "shift_ci": [
+    0.188,
+    0.212
+   ],
+   "diff": 0.0964,
+   "diff_ci": [
+    0.075,
+    0.118
+   ],
+   "n": 3897,
+   "sentences": 808
+  },
+  "head | whole 4-9-word sentences": {
+   "real": 0.2822,
+   "real_ci": [
+    0.257,
+    0.325
+   ],
+   "shift": 0.1848,
+   "shift_ci": [
+    0.165,
+    0.217
+   ],
+   "diff": 0.0974,
+   "diff_ci": [
+    0.061,
+    0.14
+   ],
+   "n": 908,
+   "sentences": 374
+  },
+  "head | MOCHATIMIT": {
+   "real": 0.2771,
+   "real_ci": [
+    0.234,
+    0.327
+   ],
+   "shift": 0.1877,
+   "shift_ci": [
+    0.163,
+    0.238
+   ],
+   "diff": 0.0894,
+   "diff_ci": [
+    0.015,
+    0.141
+   ],
+   "n": 518,
+   "sentences": 218
+  },
+  "head | Sherlock1": {
+   "real": 0.3775,
+   "real_ci": [
+    0.353,
+    0.434
+   ],
+   "shift": 0.2295,
+   "shift_ci": [
+    0.199,
+    0.261
+   ],
+   "diff": 0.1479,
+   "diff_ci": [
+    0.112,
+    0.219
+   ],
+   "n": 1354,
+   "sentences": 165
+  },
+  "head | TheMoth": {
+   "real": 0.2572,
+   "real_ci": [
+    0.234,
+    0.286
+   ],
+   "shift": 0.1812,
+   "shift_ci": [
+    0.166,
+    0.201
+   ],
+   "diff": 0.076,
+   "diff_ci": [
+    0.045,
+    0.108
+   ],
+   "n": 2025,
+   "sentences": 425
+  }
+ }
+}

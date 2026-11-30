@@ -1,0 +1,6 @@
+t2 | all words          | word vectors         rank real 0.547 [0.516, 0.577]  shifted 0.512  diff +0.035 [0.006, 0.062]  (352 sentences; 0.5 = chance)
+t2 | all words          | 50-way word outputs  rank real 0.549 [0.517, 0.579]  shifted 0.521  diff +0.028 [-0.004, 0.059]  (352 sentences; 0.5 = chance)
+    all words: vectors minus word outputs {'delta': -0.002, 'ci': [-0.019, 0.015]}
+t2 | content words only | word vectors         rank real 0.533 [0.496, 0.571]  shifted 0.514  diff +0.019 [-0.014, 0.049]  (274 sentences; 0.5 = chance)
+t2 | content words only | 50-way word outputs  rank real 0.531 [0.494, 0.569]  shifted 0.520  diff +0.011 [-0.018, 0.042]  (274 sentences; 0.5 = chance)
+    content words only: vectors minus word outputs {'delta': 0.0023, 'ci': [-0.018, 0.022]}

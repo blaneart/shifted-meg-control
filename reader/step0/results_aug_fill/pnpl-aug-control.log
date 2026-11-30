@@ -1,0 +1,74 @@
+[{"stream_name":"stdout","time":24.383500499,"data":"[    13s] validator: 301 sentences, 2019 rows, 621 scored | {'MOCHA': {'sent': 14, 'rows': 92, 'scored': 21}, 'Sherlock': {'sent': 67, 'rows': 448, 'scored': 154}, 'TIMIT': {'sent': 220, 'rows': 1479, 'scored': 446}}\n"}
+,{"stream_name":"stdout","time":26.890346653,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":49.943017454,"data":"[    39s] encoded MOCHATIMIT_2_1 shift 0 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":82.183134268,"data":"[    71s] encoded Sherlock1_11_2 shift 0 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":106.493273811,"data":"[    95s] encoded Sherlock1_12_2 shift 0 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":172.515739703,"data":"[   161s] encoded TIMIT_12_1 shift 0 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":240.908889689,"data":"[   230s] encoded TIMIT_13_1 shift 0 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":307.386367529,"data":"[   296s] encoded TIMIT_14_1 shift 0 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":309.491125197,"data":"[   298s] encoded MOCHATIMIT_2_1 shift 30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":317.594808149,"data":"[   306s] encoded Sherlock1_11_2 shift 30 even None: 290/296 rows\n"}
+,{"stream_name":"stdout","time":321.745616015,"data":"[   310s] encoded Sherlock1_12_2 shift 30 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":334.980041447,"data":"[   324s] encoded TIMIT_12_1 shift 30 even None: 465/474 rows\n"}
+,{"stream_name":"stdout","time":348.04280283,"data":"[   337s] encoded TIMIT_13_1 shift 30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":361.680120057,"data":"[   350s] encoded TIMIT_14_1 shift 30 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":363.804567072,"data":"[   352s] encoded MOCHATIMIT_2_1 shift -30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":371.842315223,"data":"[   361s] encoded Sherlock1_11_2 shift -30 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":376.00503689,"data":"[   365s] encoded Sherlock1_12_2 shift -30 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":389.197143193,"data":"[   378s] encoded TIMIT_12_1 shift -30 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":402.274960462,"data":"[   391s] encoded TIMIT_13_1 shift -30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":416.019289701,"data":"[   405s] encoded TIMIT_14_1 shift -30 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":417.975379778,"data":"[   407s] encoded MOCHATIMIT_2_1 shift 60 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":425.30301263,"data":"[   414s] encoded Sherlock1_11_2 shift 60 even None: 279/296 rows\n"}
+,{"stream_name":"stdout","time":429.190983739,"data":"[   418s] encoded Sherlock1_12_2 shift 60 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":441.48959156,"data":"[   430s] encoded TIMIT_12_1 shift 60 even None: 457/474 rows\n"}
+,{"stream_name":"stdout","time":453.878547086,"data":"[   443s] encoded TIMIT_13_1 shift 60 even None: 468/487 rows\n"}
+,{"stream_name":"stdout","time":467.127228962,"data":"[   456s] encoded TIMIT_14_1 shift 60 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":469.036496387,"data":"[   458s] encoded MOCHATIMIT_2_1 shift 120 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":476.167182886,"data":"[   465s] encoded Sherlock1_11_2 shift 120 even None: 274/296 rows\n"}
+,{"stream_name":"stdout","time":480.057716022,"data":"[   469s] encoded Sherlock1_12_2 shift 120 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":491.530188895,"data":"[   480s] encoded TIMIT_12_1 shift 120 even None: 443/474 rows\n"}
+,{"stream_name":"stdout","time":503.881330329,"data":"[   493s] encoded TIMIT_13_1 shift 120 even None: 463/487 rows\n"}
+,{"stream_name":"stdout","time":516.512413459,"data":"[   505s] encoded TIMIT_14_1 shift 120 even None: 476/518 rows\n"}
+,{"stream_name":"stdout","time":516.646152994,"data":"[   505s] cls head saved for aug_e\n"}
+,{"stream_name":"stdout","time":524.201630099,"data":"[     8s] validator: 301 sentences, 2019 rows, 621 scored | {'MOCHA': {'sent': 14, 'rows': 92, 'scored': 21}, 'Sherlock': {'sent': 67, 'rows': 448, 'scored': 154}, 'TIMIT': {'sent': 220, 'rows': 1479, 'scored': 446}}\n"}
+,{"stream_name":"stdout","time":524.304459207,"data":"sensor geometry from mne layout: (306, 2)\n"}
+,{"stream_name":"stdout","time":526.977258432,"data":"[    10s] encoded MOCHATIMIT_2_1 shift 0 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":533.592019102,"data":"[    17s] encoded Sherlock1_11_2 shift 0 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":536.981998541,"data":"[    20s] encoded Sherlock1_12_2 shift 0 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":548.89710205,"data":"[    32s] encoded TIMIT_12_1 shift 0 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":560.831689005,"data":"[    44s] encoded TIMIT_13_1 shift 0 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":573.506795947,"data":"[    57s] encoded TIMIT_14_1 shift 0 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":575.34524341,"data":"[    59s] encoded MOCHATIMIT_2_1 shift 30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":581.848915914,"data":"[    65s] encoded Sherlock1_11_2 shift 30 even None: 290/296 rows\n"}
+,{"stream_name":"stdout","time":585.031447538,"data":"[    68s] encoded Sherlock1_12_2 shift 30 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":596.313133452,"data":"[    80s] encoded TIMIT_12_1 shift 30 even None: 465/474 rows\n"}
+,{"stream_name":"stdout","time":608.255751703,"data":"[    92s] encoded TIMIT_13_1 shift 30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":620.638807561,"data":"[   104s] encoded TIMIT_14_1 shift 30 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":622.56296865,"data":"[   106s] encoded MOCHATIMIT_2_1 shift -30 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":629.253947923,"data":"[   113s] encoded Sherlock1_11_2 shift -30 even None: 296/296 rows\n"}
+,{"stream_name":"stdout","time":632.663449816,"data":"[   116s] encoded Sherlock1_12_2 shift -30 even None: 152/152 rows\n"}
+,{"stream_name":"stdout","time":644.477784095,"data":"[   128s] encoded TIMIT_12_1 shift -30 even None: 474/474 rows\n"}
+,{"stream_name":"stdout","time":656.298758404,"data":"[   140s] encoded TIMIT_13_1 shift -30 even None: 487/487 rows\n"}
+,{"stream_name":"stdout","time":669.031754224,"data":"[   152s] encoded TIMIT_14_1 shift -30 even None: 518/518 rows\n"}
+,{"stream_name":"stdout","time":670.902609363,"data":"[   154s] encoded MOCHATIMIT_2_1 shift 60 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":677.620470514,"data":"[   161s] encoded Sherlock1_11_2 shift 60 even None: 279/296 rows\n"}
+,{"stream_name":"stdout","time":680.880208111,"data":"[   164s] encoded Sherlock1_12_2 shift 60 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":692.124746788,"data":"[   175s] encoded TIMIT_12_1 shift 60 even None: 457/474 rows\n"}
+,{"stream_name":"stdout","time":703.45688656,"data":"[   187s] encoded TIMIT_13_1 shift 60 even None: 468/487 rows\n"}
+,{"stream_name":"stdout","time":715.651893877,"data":"[   199s] encoded TIMIT_14_1 shift 60 even None: 502/518 rows\n"}
+,{"stream_name":"stdout","time":717.507337158,"data":"[   201s] encoded MOCHATIMIT_2_1 shift 120 even None: 92/92 rows\n"}
+,{"stream_name":"stdout","time":723.77592412,"data":"[   207s] encoded Sherlock1_11_2 shift 120 even None: 274/296 rows\n"}
+,{"stream_name":"stdout","time":726.959433585,"data":"[   210s] encoded Sherlock1_12_2 shift 120 even None: 146/152 rows\n"}
+,{"stream_name":"stdout","time":737.737538224,"data":"[   221s] encoded TIMIT_12_1 shift 120 even None: 443/474 rows\n"}
+,{"stream_name":"stdout","time":748.99809265,"data":"[   232s] encoded TIMIT_13_1 shift 120 even None: 463/487 rows\n"}
+,{"stream_name":"stdout","time":760.921467529,"data":"[   244s] encoded TIMIT_14_1 shift 120 even None: 476/518 rows\n"}
+,{"stream_name":"stdout","time":761.052873,"data":"[   244s] cls head saved for aug_e_fill\n"}
+,{"stream_name":"stdout","time":761.054675417,"data":"['step0_scores_aug_e.npz', 'step0_scores_aug_e_fill.npz']\n"}
+,{"stream_name":"stderr","time":764.784019802,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":764.784069863,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":765.161216329,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":765.161251403,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":766.204359596,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":767.614448736,"data":"[NbConvertApp] Writing 299128 bytes to __results__.html\n"}
+]
