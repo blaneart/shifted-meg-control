@@ -1,7 +1,6 @@
 # Shifted-MEG control for sentence-level word decoders
 
-Code and per-row results for the PNPL 2026 workshop write-up *How much of a sentence-level MEG word decoder is
-brain? A shifted-signal control applied to a PNPL 2026 entry*.
+Code and per-row results for the PNPL 2026 workshop write-up *Shifted MEG, intact timing: a control for sentence-level MEG word decoders applied to a PNPL 2026 entry*.
 
 A sentence-level decoder that reads one window per word can recover the gaps between word onsets from the samples
 that neighbouring windows share. The control here measures how much of a trained model's score depends on that. The
