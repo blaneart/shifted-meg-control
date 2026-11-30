@@ -1,0 +1,25 @@
+README.md
+  s_f708081cba24da::t_3eb3dae97e1d9e 31
+reader/step0/make_figure.py
+  s_f708081cba24da::t_24bacb7630cd5e 14
+reader/step0/review_recheck_2026-11-28/gap_identity_ceiling.py
+  s_f708081cba24da::t_7f8843d6de107b 1-34
+reader/step0/review_recheck_2026-11-28/gap_identity_ceiling_output.txt
+  s_f708081cba24da::t_ff91e4d637a8a3 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "15de6ee7eeb112ea5474695acd721d7ed22a974f",
+  "prompts": {},
+  "sessions": {
+    "s_f708081cba24da": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "05b4dccd-8044-4f86-8b89-782620403077",
+        "model": "unknown"
+      },
+      "human_author": "Artem Blanar <artem.blanar@front.com>"
+    }
+  }
+}
