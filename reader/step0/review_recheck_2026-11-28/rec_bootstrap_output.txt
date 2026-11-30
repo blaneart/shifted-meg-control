@@ -1,0 +1,11 @@
+recordings: {'MOCHATIMIT_2_1': np.int64(21), 'Sherlock1_11_2': np.int64(101), 'Sherlock1_12_2': np.int64(48), 'TIMIT_12_1': np.int64(135), 'TIMIT_13_1': np.int64(132), 'TIMIT_14_1': np.int64(150)}
+dLocked: +0.107  recording-bootstrap 95% [+0.057, +0.164]
+dSpacing: +0.334  recording-bootstrap 95% [+0.260, +0.377]
+Shift-Zero: +0.260  recording-bootstrap 95% [+0.203, +0.266]
+dSpacing - dLocked recording-bootstrap 95% [+0.141, +0.286]
+  without MOCHATIMIT_2_1: dLocked +0.095 dSpacing +0.334
+  without Sherlock1_11_2: dLocked +0.116 dSpacing +0.312
+  without Sherlock1_12_2: dLocked +0.082 dSpacing +0.337
+  without TIMIT_12_1: dLocked +0.105 dSpacing +0.326
+  without TIMIT_13_1: dLocked +0.122 dSpacing +0.365
+  without TIMIT_14_1: dLocked +0.111 dSpacing +0.323

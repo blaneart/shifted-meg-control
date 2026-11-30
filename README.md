@@ -28,7 +28,7 @@ Zero) is the part that comes from onset spacing.
 | `reader/step0/kernel_aug/` | The same control for a per-word model with a different architecture (`multitask.py` is its training script) |
 | `reader/clean_word/score.py` | Scores saved single-window outputs, with and without the text bigram |
 | `reader/step0/results_*`, `results_v2.json`, `scores_v2.npz` | Result tables, logs and per-row scores for every condition |
-| `reader/step0/review_recheck_2026-11-28/` | Post-decoder ensemble scores, frozen-weight and within-corpus gap probes, recomputed from the saved per-row scores, with their outputs |
+| `reader/step0/review_recheck_2026-11-28/` | Post-decoder ensemble scores, frozen-weight and within-corpus gap probes, recording-level bootstrap, recomputed from the saved per-row scores, with their outputs |
 | `reader/clean_v2/` | Follow-up round: protocol written before the runs, results, analysis script, logs |
 | `reader/clean_v2/corpus_fingerprint*.py` | Post-hoc corpus identification and within-corpus shuffle baseline (Table 3; need the model vectors, not included) |
 | `vocabseq/`, `holdout_fusion/`, `final_brainonly/assets/` | The parts of the competition entry the control imports: window cutting, encoder and context-stage loading, bigram tables |
