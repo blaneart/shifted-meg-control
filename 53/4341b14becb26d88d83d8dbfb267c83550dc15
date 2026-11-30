@@ -1,0 +1,23 @@
+README.md
+  s_f708081cba24da::t_e8c7a3e4268684 31
+reader/step0/review_recheck_2026-11-28/rec_bootstrap.py
+  s_f708081cba24da::t_fc97a2df769051 1-31
+reader/step0/review_recheck_2026-11-28/rec_bootstrap_output.txt
+  s_f708081cba24da::t_5f4f5069a86d77 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "534341b14becb26d88d83d8dbfb267c83550dc15",
+  "prompts": {},
+  "sessions": {
+    "s_f708081cba24da": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "05b4dccd-8044-4f86-8b89-782620403077",
+        "model": "unknown"
+      },
+      "human_author": "Artem Blanar <artem.blanar@front.com>"
+    }
+  }
+}
