@@ -1,0 +1,145 @@
+final_brainonly/assets/ctx_fold.py
+  s_97990220a1e22e::t_df422c9103d4a2 1-1088
+holdout_fusion/fusion.py
+  s_97990220a1e22e::t_3fd4e6304fb8c5 1-141
+holdout_fusion/fusion51.py
+  s_97990220a1e22e::t_4af40b932d7c0d 1-69
+prep/prep.py
+  s_97990220a1e22e::t_b90bb473b0040a 1-100
+reader/clean_v2/PROTOCOL.md
+  s_97990220a1e22e::t_116608e1f9e208 1-80
+reader/clean_v2/RESULTS.md
+  s_24dcac4db11d6c::t_f7001b0303e6d1 1-175
+reader/clean_v2/analyze.py
+  s_97990220a1e22e::t_c5ea748ffc4264 1-506
+reader/clean_v2/arms.json
+  s_97990220a1e22e::t_05bede47fdc8e8 1-220
+reader/clean_v2/corpus_fingerprint.py
+  s_24dcac4db11d6c::t_bd0a4da84b87a7 1-26
+reader/clean_v2/corpus_fingerprint_extra.py
+  s_24dcac4db11d6c::t_1ea05c1720c92c 1-26
+reader/clean_v2/latents/c2_d100/results.json
+  s_97990220a1e22e::t_1cce4a126183a8 1-1590
+reader/clean_v2/latents/c2_d100_last/results.json
+  s_97990220a1e22e::t_fa414185f22af5 1-234
+reader/clean_v2/latents/c2_d25/results.json
+  s_97990220a1e22e::t_c6ee25cd85c3cd 1-234
+reader/clean_v2/latents/c2_d50/results.json
+  s_97990220a1e22e::t_e79a29dc7e9220 1-234
+reader/clean_v2/latents/c2_long/results.json
+  s_97990220a1e22e::t_095565b00899fc 1-234
+reader/clean_v2/log_ctx_dev.txt
+  s_97990220a1e22e::t_8cd799c4b66ad6 1-32
+reader/clean_v2/log_ctx_test.txt
+  s_97990220a1e22e::t_ecaae46f904970 1-32
+reader/clean_v2/log_head_dev_c2_d100_last.txt
+  s_97990220a1e22e::t_ced0c82ec32443 1-6
+reader/clean_v2/log_head_dev_c2_long.txt
+  s_97990220a1e22e::t_ec61a5866355f0 1-6
+reader/clean_v2/log_head_test.txt
+  s_97990220a1e22e::t_a633aa3538cc3f 1-6
+reader/clean_v2/log_head_test_c2_d100_last.txt
+  s_97990220a1e22e::t_81bc54108f22b2 1-6
+reader/clean_v2/log_head_test_c2_d25.txt
+  s_97990220a1e22e::t_7bef0a5305a951 1-6
+reader/clean_v2/log_head_test_c2_d50.txt
+  s_97990220a1e22e::t_027905f92cc841 1-6
+reader/clean_v2/log_head_test_c2_long.txt
+  s_97990220a1e22e::t_c2f6047cad925f 1-6
+reader/clean_v2/log_t1_dev.txt
+  s_97990220a1e22e::t_d60e7ff993ca2b 1-12
+reader/clean_v2/log_t1_test.txt
+  s_97990220a1e22e::t_259f75140084bd 1-12
+reader/clean_v2/log_t2_test.txt
+  s_97990220a1e22e::t_ab013e43e91295 1-6
+reader/clean_v2/log_t3_dev_weighted.txt
+  s_97990220a1e22e::t_75fa77082c1a0b 1-10
+reader/clean_v2/log_t3_test.txt
+  s_97990220a1e22e::t_cd73c81d1386bd 1-9
+reader/clean_v2/log_t3_test_weighted.txt
+  s_97990220a1e22e::t_91090df55127ab 1-9
+reader/clean_word/score.py
+  s_97990220a1e22e::t_483e09607c6294 1-63
+reader/step0/duration_probe.py
+  s_97990220a1e22e::t_e57ef8b3a50119 1-86
+reader/step0/kernel/run.py
+  s_97990220a1e22e::t_9ae2ce8e67cc51 1-99
+reader/step0/kernel_aug/multitask.py
+  s_97990220a1e22e::t_f628206df683c6 1-432
+reader/step0/kernel_aug/run.py
+  s_97990220a1e22e::t_134a44d9542b24 1-83
+reader/step0/make_figure.py
+  s_24dcac4db11d6c::t_03fe4f5f6ea1dd 1-47
+reader/step0/results_aug/duration_probe.json
+  s_97990220a1e22e::t_0cf18dfaf1b3ed 1-78
+reader/step0/results_aug/pnpl-aug-control.log
+  s_97990220a1e22e::t_7c98548c03aea8 1-41
+reader/step0/results_aug/results.json
+  s_97990220a1e22e::t_d2753df3e4c456 1-496
+reader/step0/results_aug_fill/pnpl-aug-control.log
+  s_97990220a1e22e::t_d769badcb01222 1-74
+reader/step0/results_aug_fill/results.json
+  s_97990220a1e22e::t_b186f74b0a3e43 1-486
+reader/step0/results_step0b/duration_probe.json
+  s_97990220a1e22e::t_cfca5b810452c6 1-452
+reader/step0/results_step0b/pnpl-reader-step0b.log
+  s_97990220a1e22e::t_5826f7754f3735 1-1095
+reader/step0/results_step0b/step0_results_b0.json
+  s_97990220a1e22e::t_918ee334eb8adc 1-1513
+reader/step0/results_step0b/step0_results_b1.json
+  s_97990220a1e22e::t_3aadc42e9486c3 1-1513
+reader/step0/results_step0b/step0_results_inc.json
+  s_97990220a1e22e::t_77666a0a74c395 1-1513
+reader/step0/results_step0b/step0_results_w1.json
+  s_97990220a1e22e::t_063b7339c91e22 1-1513
+reader/step0/results_step0b/step0b_results.json
+  s_97990220a1e22e::t_a96261666d8494 1-3101
+reader/step0/results_v2.json
+  s_97990220a1e22e::t_e8aab1fc59c663 1-1171
+reader/step0/review_recheck_2026-11-28/gap_corpus.py
+  s_24dcac4db11d6c::t_2c932d22f2b99c 1-24
+reader/step0/review_recheck_2026-11-28/gap_corpus_output.txt
+  s_24dcac4db11d6c::t_cd0d94e6b2b075 1-5
+reader/step0/review_recheck_2026-11-28/output.txt
+  s_24dcac4db11d6c::t_1afe237649cc31 1-34
+reader/step0/review_recheck_2026-11-28/recheck.py
+  s_24dcac4db11d6c::t_e17469201783d8 1-90
+reader/step0/review_recheck_2026-11-28/recheck_v2.py
+  s_24dcac4db11d6c::t_a80d941750d7ee 1-9
+reader/step0/step0.py
+  s_97990220a1e22e::t_f16c9bc5f7ffb4 1-331
+vocabseq/core.py
+  s_97990220a1e22e::t_cab7acc021c5e0 1-276
+vocabseq/ctx_train.py
+  s_97990220a1e22e::t_69708b68e4a5df 1-495
+.gitignore
+  s_97990220a1e22e::t_fa5d98a357d5f2 1-2
+LICENSE
+  s_97990220a1e22e::t_e3f9b75fdb85ff 1-21
+README.md
+  s_97990220a1e22e::t_5b9a91698f9e77 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9fb03e82a64e41325dbf90e6152e7df170515b2d",
+  "prompts": {},
+  "sessions": {
+    "s_24dcac4db11d6c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db7d44a5-6383-42e8-bb49-786018887668",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Artem Blanar <artem.blanar@front.com>"
+    },
+    "s_97990220a1e22e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d85640a6-8dba-4da6-920a-a6aa53ca31a3",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Artem Blanar <artem.blanar@front.com>"
+    }
+  }
+}
