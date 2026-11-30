@@ -1,0 +1,3 @@
+rows 1612 | training tokens 701520 | types 21215
+identity (all types) r = 0.77 | 50 words + OOV r = 0.69 | identity + position/length r = 0.77
+for comparison, ensemble outputs: Real r = 0.94, Shift r = 0.92

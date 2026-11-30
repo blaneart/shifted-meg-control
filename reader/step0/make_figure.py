@@ -11,7 +11,7 @@ HERE = Path(__file__).parent
 R = json.load(open(HERE / "results_step0b/step0b_results.json"))["views"]["all"]
 P = json.load(open(HERE / "results_step0b/duration_probe.json"))["non-final words"]["models"]
 P.setdefault("ens4", P.get("mean"))                      # duration_probe.py now names the four-model mean "mean"
-MODELS = [("inc", "3 s subj. 0\n(inc)"), ("b0", "3 s broad 0\n(b0)"), ("b1", "3 s broad 1\n(b1)"), ("w1", "1 s broad\n(w1)"), ("ens4", "Ensemble\n(mean of 4)")]
+MODELS = [("inc", "3 s\nsubj. 0\n(inc)"), ("b0", "3 s\nbroad 0\n(b0)"), ("b1", "3 s\nbroad 1\n(b1)"), ("w1", "1 s\nbroad\n(w1)"), ("ens4", "Ensemble\nmean\nof four")]
 CONDS = [("B", "Real (real MEG)", "#2a78d6", "o"), ("B_shift", "Shift (+30 s)", "#eb6834", "s"),
          ("B_shift_even", "Shift-even (+30 s)", "#1baf7a", "^"), ("B_zero", "Zero", "#eda100", "D")]
 INK, MUTED, GRID = "#0b0b0b", "#52514e", "#e4e3df"
